@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 96" width="816" height="96" fill="currentColor">
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path color="#7a4e00" d="M328 32h4v1h-4zm0-2h8.5v1h-8.5zm3 3h1v31h-1zm0 31h5.5v1h-5.5zm2-31h1v29h-1zm0-1h3.5v1h-3.5zm0 30h3.5v1h-3.5z"/>
+<path color="#8c5a00" d="M336 62h8.5v1h-8.5zm0 2h8.5v1h-8.5z"/>
+<path color="#9f6600" d="M344 32h4v1h-4zm0 30h4v1h-4zm0 2h6v1h-6zm0-34h8.5v1h-8.5zm3 3h1v29h-1zm2 0h1v31h-1zm0-1h3.5v1h-3.5z"/>
+<path color="#a56a00" d="M472 31h5v1h-5zm0 32h5v1h-5zm4-31h1v8.5h-1zm0 24h1v7h-1z"/>
+<path color="#b47900" d="M352 63h5v1h-5zm4-31h1v31h-1zm0-1h4.5v1h-4.5z"/>
+<path color="#bb8317" d="M464 47h5v1h-5zm0-16h8.5v1h-8.5zm0 32h8.5v1h-8.5zm4-23h1v7h-1zm0 8h1v8.5h-1z"/>
+<path color="#cc9100" d="M360 31h5v1h-5zm4 1h1v31h-1zm0 31h4.5v1h-4.5z"/>
+<path color="#d39e2b" d="M460 32h1v15h-1zm0 16h1v15h-1zm0-17h4.5v1h-4.5zm0 16h4.5v1h-4.5zm0 16h4.5v1h-4.5z"/>
+<path color="#e3a800" d="M368 63h5v1h-5zm4-31h1v31h-1zm0-1h4.5v1h-4.5z"/>
+<path color="#eab93b" d="M448 31h5v1h-5zm0 32h5v1h-5zm4-31h1v31h-1z"/>
+<path color="#f6bc1a" d="M376 31h8.5v1h-8.5zm0 32h8.5v1h-8.5zm4-31h1v31h-1z"/>
+<path color="#f9ce50" d="M440 31h8.5v1h-8.5zm0 32h8.5v1h-8.5zm4-31h1v31h-1z"/>
+<path color="#ffcd43" d="M388 32h1v31h-1zm0-1h4.5v1h-4.5zm0 32h4.5v1h-4.5z"/>
+<path color="#ffda6a" d="M392 31h8.5v1h-8.5zm0 32h8.5v1h-8.5z"/>
+<path color="#ffdb69" d="M432 63h8.5v1h-8.5zm4-31h1v8.5h-1zm0-1h4.5v1h-4.5z"/>
+<path color="#ffe380" d="M424 31h5v1h-5zm0 32h5v1h-5zm4-31h1v31h-1z"/>
+<path color="#ffe689" d="M400 31h5v1h-5zm0 32h5v1h-5zm4-31h1v8.5h-1zm0 24h1v7h-1z"/>
+<path color="#ffec96" d="M416 31h8.5v1h-8.5zm0 32h8.5v1h-8.5z"/>
+<path color="#fff2a4" d="M412 32h1v31h-1zm0-1h4.5v1h-4.5zm0 32h4.5v1h-4.5z"/>
+<rect x=".5" y=".5" width="815" height="95" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

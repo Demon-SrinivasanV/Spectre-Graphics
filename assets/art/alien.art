@@ -1,0 +1,29 @@
+title: Little Green Alien
+group: characters
+base #b6ff8a,#4fd05a,#1f8f3c vertical
+body #123f1a,#0b2a12 vertical
+fill oval 8 6 3 2 #020602
+fill oval 18 6 3 2 #020602
+oval 8 6 4 2 #d8ffe8
+oval 18 6 4 2 #d8ffe8
+---
+         _.------._
+      .-'          `-.
+     /                \
+    |                  |
+    |  .--.      .--.  |
+    | /    \    /    \ |
+     \\     |  |     //
+      \`---'    `---'/
+       \            /
+        `.   __   .'
+          `-.__.-'
+         ___|  |___
+        /          \
+       / /|      |\ \
+      / / |      | \ \
+     (_/  |      |  \_)
+          |  ||  |
+          |  ||  |
+         _|  ||  |_
+        (____)(____)

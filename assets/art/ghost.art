@@ -1,0 +1,30 @@
+title: Spectre
+group: ghosts
+base #ffffff,#bfe9ff,#7fb8ff vertical
+body #26344f,#141c30 vertical
+charsin 6 5 14 3 "@" #10131c
+fill rect 7 6 4 1 #e9f6ff
+fill rect 15 6 4 1 #e9f6ff
+rect 6 5 6 3 #ffffff
+rect 14 5 6 3 #ffffff
+charsin 6 6 14 1 "@" #10131c
+charsin 9 11 8 1 "()" #ff8fb0
+charsin 8 9 10 3 "o" #ff8fb0
+---
+         ________
+      .-'        `-.
+    .'              `.
+   /                  \
+  |                    |
+  |    .--.    .--.    |
+  |   ( @@ )  ( @@ )   |
+  |    `--'    `--'    |
+ .|                    |.
+/ |        .--.        | \
+\_|       (    )       |_/
+  |        `--'        |
+  |                    |
+  |                    |
+  |    .        .      |
+  |   / \  /\  / \  /\ |
+   \_/   \/  \/   \/  \|

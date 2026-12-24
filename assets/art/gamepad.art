@@ -1,0 +1,20 @@
+title: Game Pad
+group: objects
+base #d8dcec,#8f94ae vertical
+body #2a2d3f,#1b1d2b vertical
+charsin 30 3 14 7 "ABXYO()" #ff5a6a,#5ad8ff,#ffe14a,#7dff8a letter
+rect 6 4 11 6 #ffffff
+charsin 14 8 18 4 "()@" #7fa8ff
+---
+        ___                       ___
+     .-'___`---------------------'___`-.
+    /     _          ____         (Y)   \
+   |    _| |_     [__]  [__]    (X) (B)  |
+   |   |_   _|                    (A)    |
+   |     |_|    .--.      .--.           |
+   |           ( @@ )    ( @@ )          |
+   |            `--'      `--'           |
+   |       .-----------------------.     |
+    \     /                         \    /
+     \   /                           \  /
+      `-'                             `'

@@ -1,0 +1,23 @@
+title: Owl
+group: animals
+base #e8c48a,#a87a42,#6a4520 vertical
+body #3f2a12,#291a0a vertical
+charsin 0 2 24 4 "O" #ffe14a
+charsin 0 3 24 4 "V" #ff9a2e
+rect 0 14 40 1 #8fbf5a,#7a5a30 horizontal
+charsin 5 7 14 6 "v" #f5dfb5
+---
+     /\_________/\
+    /  _       _  \
+   |  / \  ^  / \  |
+   | | O | | | O | |
+   |  \_/  V  \_/  |
+   |\             /|
+   | \  v v v v  / |
+   | | v v v v v | |
+   | | v v v v v | |
+    \ \ v v v v / /
+     \ \ v v v / /
+      `.\_____/.'
+        ""   ""
+ ========mm===mm=========

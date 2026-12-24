@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 240" width="336" height="240" fill="currentColor">
+<title>spectre -c ocean -m diag -a Boo</title>
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,d09GRgABAAAAAAjkAAoAAAAACyAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAAA9AAAAFYAAABWjQiwgmNtYXAAAAFMAAAAhwAAAPAB1nqIZ2x5ZgAAAdQAAATFAAAFuEgGSABoZWFkAAAGnAAAADYAAAA2B/8A4GhoZWEAAAbUAAAAIQAAACQIuAIUaG10eAAABvgAAABBAAAARFHhCxxsb2NhAAAHPAAAAEAAAABIAAAzUG1heHAAAAd8AAAAHwAAACAASAJ9bmFtZQAAB5wAAAEpAAACSjQxTedwb3N0AAAIyAAAABwAAAAg/4EAWwABBNEBkAAFAAAFMwWZAAABHgUzBZkAAAPXAGYCEgAAAgsGCQMIBAICBOcAJv/SAPn7AgAAKAAAAABQZkVkAEAALSXPBhT+FAGaB20B42AAAd//3wAAAAB42mzMS0qGYBTH4UdfoQsFDtqCQxeRK0lExIEg4rCdFHRZSTtw0qjNnMje4XfgGZzf4I9SUuBBcotd5en8a0ml1emNJrPV3hwR5DqcdbH91fiOr/iMj3iPt3iNl59HhUt3B54BN2izAl1Wos8SBoyoMGVXmLNrLFjz5oYd9zTHP/XvAKPAI74AeNpklH1MU9cfxr/fcw8Ff/7GuNBb4nDIbVcI4mpsuVVkos6XaGe2KUY6dKxRZGhkwsxmtBIkTSmICMrGinEMmak4mSObg1YW3zVT3DpfilvROUaMgzk1WwSN7WFpS5Vk9597kpM85/s8z+ccIFDIGmhhxAHgIBIgjhd5tciLhRR8m7gE323WEBn96O/3ZakQ+hDz8RZXRCzAAaAoiJhPxvmHieUAAAcOAFoS4YEo4CEJAHmdVi+lJ6u48EItahWCXBaZiIKcpiKW3G9vaGq9/+ceS/lHzIDHbj+yWOoPsiH2mC0kF/w3zTV7qkgByyouLcl3nP+2qkmucDd3uwEIWEf6qYqaYTykAqBKKRPkCp1WP12azqukaFQpk6V0fSZKmsBepJSFOq0iPhHJ8Vn7P9+6wX4EXa7Mb7YfvvTkn2GsqM87ubKgy1h9blZyEtGVFK8tvnosdYm/3JH/zqmWrtMvVmzRpztTUpYt09aP5gBnRvqpmpphAoA6GlVJwMeAqFXEC5oxw1C14dNlzMd6UY106d7XF9e//eWxrjaTfW5GWhrOQDnKccbkKafmzvztJ3dfZlZQm4B5pJ/GyuQQAxODKY46InxMrE6rQLliNE6ljMt1OjWN+d0DgxfX7mXPV1qt1dVWayV3mcx7fLcmOwczUUAep+ew8T3eG9c8vd6wvpGaQQjqC+LotELYh04bGxnKjRp9/SeOGE8WrTuzkj1hXkx60DPspLsrrW0xJC9X1vn9jIzOtDTMwDj8P85hv55rOdS+L3gGW0Rjn/YTHDZ0TJycqJTJKVIi6rT6WWSMsXhJx+Xaym27aivLbM57d5Y4slc3z/u4coq96Ozg4NkNDVOdJMN9/brb/YuX3fQx38SEDs2Ulvao0rxVOBMjMQpnrsjdHcrwawA6XyaHcfBcgFReFERJ5EXUCSoEvI5FvvewiPXhJKeTmnxTa2u5V8m8gVC3RQB0IzWDEgCD4ExAFR+ywI9Z6ITgJjmgXGewbWyVFr6Z2ZphWJxx8KC4ZvaStdy9RQsus1v+zaT8r03m2/4yUv6gOPCnJtMrsxeGOQKgCdQMcYGm/ytOE1zrS8qrnc5prZsOHyIdfgPp+GRX52G/jZpaTWv6gl6rRvrpomDW8QAYDlpKT07RxvIxJBQwKdxZV7ezpq6uZmB4aHBgaIi75e3x9PZ6erz72BX2O+tjV/FlnISJqBnl8DhbQZdTc4hD9dOhQprJY0vFzS5XgMM7f1wsaMQHNmvFjh0VVluN/4Lsf7XZOew8G2T32YUcfNjj7fVcu+F9+p6sB6AWagYeAENX55n5eGrJ3Lq4rcPl0pywzP9Qz23RTP75kv8qNfVuLlO+FNYAz0g/lVEzpARoDt+/gBFBLnvGmpQ+lWhQStfrtAruhzeas0vNqzoNVTV3r2R3rH/3u+VbKx5GLfhsj/diroNmHNVolma/ZlBFv7Cv1NGlUh2XpDVvbZ9GoifVl+3/SgydawGgURFNoe5EQeTlikwUAk8PH4CNFGALy8v7wN3n/oJ5MC2iiZ2u9TdvW13v6CamWswKaMhG2mg33RagVB+j1uu08TQmQqZSpshwmr3R3oha9mOjvdF+lJxsNxrb/XPajUb4dwA19MRQAAAAAAEAAAACXrjKqFibXw889QAfCAAAAAAA08Ir+AAAAADTwiv4+4r9AQW+CDkAAAAIAAAAAQAAAAB42mJgZGBgz/0ny8DAcvF3138R1n0MjAyoQBAwAI5UBdMAAAB42mK5yJDBcpExheUiwzKWiwytLBcZDrNcZKhGwptYLjLkQsU7WS4y7GO5yJjFcpHhKstFhmaWiwxsgAEAINwXRAAAAHjaBMAxAYQwDADAa5s4+PFFMDIgAQHIiQjEVEBFIAQBHGDDiUnbaTftpV/0h/FjFGMRf6KIRR5kkfMbAAl9CHx42mJgZGBgEGTiYdBmyGZgY2BiQAasDCyAAQAQtQDIAHjadM+/b9RAFMTxj0lAkCIFRXTlFhQgITtAh2ggNEjQEJTe8e3dmVxsyz8CkfjbI3QrB6RI183bnTdvvnhq5UB2+Ax3zDqzcDfrR46zk1kfWGQvZn1okX2Y9WPPsx+zfuIku888tsn+ODMZBSu91rXgs+in0oVJcK7UGATftBqt4JNW60ouONPq3OrV1jYp66XKK8Fbp069E1y6TXu10WDUi0rXXgu+aFQp66OtreD7v6whTdEg6t2IlnJHDzpWNqnlOjmDMuUHtUbQmVzaqlWCZaIs09+Rc52omhv9Z9zdXJtsU9Y+1773i9R2UKc5ePPAee/bEY467xUKy5npxiQ3aE16lWil1Se6XCMaFX6pXakViWS3+1uus9EpfE20UWMQ/w4AAZFcPwAAAHjaYmBmYGBgYGD4X8cQxcDAwMiABgADACsqAdw=)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.t1{color:#66d8ee;animation:t1 4s linear infinite}@keyframes t1{0%,to{color:#00618f}2.08%{color:#005b89}14.58%{color:#007fac}33.33%{color:#01aed6}35.42%{color:#16b4da}43.75%{color:#4ccae6}56.25%{color:#8aeaf6}72.92%{color:#ddfeff}75%{color:#d9fdfe}91.67%{color:#85e8f6}97.92%{color:#66d8ee}99.99%{color:#66d8ee}}
+.t2{color:#70def1;animation:t2 4s linear infinite}@keyframes t2{0%,to{color:#006694}4.17%{color:#005b89}18.75%{color:#0084b1}35.42%{color:#01aed6}37.5%{color:#15b3da}45.83%{color:#4ccae6}58.33%{color:#8aeaf6}75%{color:#ddfeff}77.08%{color:#d9fdfe}81.25%{color:#c6f8fc}93.75%{color:#85e8f6}97.92%{color:#70def1}99.99%{color:#70def1}}
+.t3{color:#7be3f3;animation:t3 4s linear infinite}@keyframes t3{0%,to{color:#006c9a}6.25%{color:#005b89}20.83%{color:#0084b1}37.5%{color:#00aed6}39.58%{color:#15b3da}47.92%{color:#4ccae6}60.42%{color:#89eaf6}77.08%{color:#ddfeff}79.17%{color:#dafdfe}97.92%{color:#7be3f3}99.99%{color:#7be3f3}}
+.t4{color:#85e9f6;animation:t4 4s linear infinite}@keyframes t4{0%,to{color:#0072a0}8.33%{color:#005b89}22.92%{color:#0084b1}39.58%{color:#00aed6}41.67%{color:#15b3da}47.92%{color:#40c4e3}62.5%{color:#89eaf6}79.17%{color:#ddfeff}81.25%{color:#dafdfe}97.92%{color:#85e9f6}99.99%{color:#85e9f6}}
+.t5{color:#91ebf7;animation:t5 4s linear infinite}@keyframes t5{0%,to{color:#0078a6}10.42%{color:#005b89}22.92%{color:#007eab}41.67%{color:#00aed6}43.75%{color:#15b3da}52.08%{color:#4bcae6}64.58%{color:#89eaf6}81.25%{color:#ddfeff}83.33%{color:#dafdfe}97.92%{color:#91ebf7}99.99%{color:#91ebf7}}
+.t6{color:#9deef8;animation:t6 4s linear infinite}@keyframes t6{0%,to{color:#007fac}12.5%{color:#005b89}25%{color:#007eab}43.75%{color:#00add6}45.83%{color:#14b3d9}54.17%{color:#4bcae6}66.67%{color:#88e9f6}72.92%{color:#abf1f9}83.33%{color:#ddfeff}85.42%{color:#dafefe}97.92%{color:#9deef8}99.99%{color:#9deef8}}
+.t7{color:#c7f9fc;animation:t7 4s linear infinite}@keyframes t7{0%,to{color:#0095bf}20.83%{color:#005c8a}52.08%{color:#00add5}54.17%{color:#13b3d9}62.5%{color:#4bc9e6}75%{color:#87e9f6}89.58%{color:#d2fcfe}91.67%{color:#dbfeff}93.75%{color:#dbfeff}97.92%{color:#c7f9fc}99.99%{color:#c7f9fc}}
+.t8{color:#d1fbfe;animation:t8 4s linear infinite}@keyframes t8{0%,to{color:#009ac4}22.92%{color:#005c8a}54.17%{color:#00add5}56.25%{color:#13b3d9}64.58%{color:#4ac9e6}77.08%{color:#87e9f6}91.67%{color:#d2fcfe}93.75%{color:#dbfeff}95.83%{color:#dbfeff}97.92%{color:#d1fbfe}99.99%{color:#d1fbfe}}
+.t9{color:#dbfeff;animation:t9 4s linear infinite}@keyframes t9{0%,to{color:#00a0c9}25%{color:#005c8a}39.58%{color:#0083b0}56.25%{color:#00add5}64.58%{color:#3ec3e3}68.75%{color:#55cee9}79.17%{color:#87e9f6}93.75%{color:#d2fcfe}95.83%{color:#dbfeff}97.92%{color:#dbfeff}99.99%{color:#dbfeff}}
+.t10{color:#dbfeff;animation:t10 4s linear infinite}@keyframes t10{0%,to{color:#00a5ce}14.58%{color:#0080ad}27.08%{color:#005c8a}41.67%{color:#0083b0}58.33%{color:#00add5}60.42%{color:#12b2d9}68.75%{color:#4ac9e6}81.25%{color:#87e9f6}97.92%{color:#dbfeff}99.99%{color:#dbfeff}}
+.t11{color:#d1fbfe;animation:t11 4s linear infinite}@keyframes t11{0%,to{color:#00aad2}16.67%{color:#0080ad}29.17%{color:#005c8a}43.75%{color:#0083b0}60.42%{color:#00add5}68.75%{color:#3ec3e3}83.33%{color:#87e9f6}97.92%{color:#d1fbfe}99.99%{color:#d1fbfe}}
+.t12{color:#c7f9fc;animation:t12 4s linear infinite}@keyframes t12{0%,to{color:#07b0d7}2.08%{color:#00aad3}18.75%{color:#0080ad}31.25%{color:#005c8a}62.5%{color:#00add5}64.58%{color:#12b2d9}72.92%{color:#49c8e5}85.42%{color:#87e9f6}97.92%{color:#c7f9fc}99.99%{color:#c7f9fc}}
+.t13{color:#9deef8;animation:t13 4s linear infinite}@keyframes t13{0%,to{color:#44c6e4}6.25%{color:#1bb6db}8.33%{color:#09b0d7}10.42%{color:#00abd3}27.08%{color:#0081ae}39.58%{color:#005d8b}43.75%{color:#006492}54.17%{color:#0082af}70.83%{color:#00acd4}79.17%{color:#3cc2e2}93.75%{color:#85e9f6}97.92%{color:#9deef8}99.99%{color:#9deef8}}
+.t14{color:#91ebf7;animation:t14 4s linear infinite}@keyframes t14{0%,to{color:#50cce8}4.17%{color:#38c1e1}10.42%{color:#09b0d7}12.5%{color:#00abd3}29.17%{color:#0081ae}41.67%{color:#005d8b}43.75%{color:#005e8c}56.25%{color:#0082af}72.92%{color:#00acd4}81.25%{color:#3cc2e2}95.83%{color:#85e9f6}97.92%{color:#91ebf7}99.99%{color:#91ebf7}}
+.t15{color:#85e9f6;animation:t15 4s linear infinite}@keyframes t15{0%,to{color:#5bd2eb}4.17%{color:#45c7e4}10.42%{color:#1bb6db}12.5%{color:#09b0d7}14.58%{color:#00abd3}31.25%{color:#0081ae}43.75%{color:#005d8b}45.83%{color:#005e8c}58.33%{color:#0082af}75%{color:#00acd4}85.42%{color:#48c8e5}97.92%{color:#85e9f6}}
+.t16{color:#7be3f3;animation:t16 4s linear infinite}@keyframes t16{0%,to{color:#65d7ee}6.25%{color:#45c7e4}12.5%{color:#1cb6db}14.58%{color:#0ab0d8}16.67%{color:#00abd3}33.33%{color:#0081ae}45.83%{color:#005d8b}47.92%{color:#005e8c}60.42%{color:#0082af}77.08%{color:#00acd4}87.5%{color:#48c8e5}97.92%{color:#7be3f3}}
+.t17{color:#70def1;animation:t17 4s linear infinite}@keyframes t17{0%,to{color:#6fddf1}8.33%{color:#46c7e5}16.67%{color:#0ab0d8}18.75%{color:#00abd3}35.42%{color:#0081ae}47.92%{color:#005d8b}50%{color:#005e8c}62.5%{color:#0082af}79.17%{color:#00acd4}89.58%{color:#48c8e5}97.92%{color:#70def1}}
+.t18{color:#66d8ee;animation:t18 4s linear infinite}@keyframes t18{0%,to{color:#79e2f3}10.42%{color:#46c7e5}18.75%{color:#0ab0d8}20.83%{color:#00abd3}37.5%{color:#0081ae}50%{color:#005e8c}52.08%{color:#005e8c}64.58%{color:#0082af}81.25%{color:#00acd4}91.67%{color:#47c7e5}97.92%{color:#66d8ee}}
+.t19{color:#7ae3f3;animation:t19 4s linear infinite}@keyframes t19{0%,to{color:#006c99}6.25%{color:#005b89}18.75%{color:#007fac}37.5%{color:#01aed6}39.58%{color:#16b4da}47.92%{color:#4dcae7}60.42%{color:#8aeaf6}77.08%{color:#deffff}81.25%{color:#cffbfd}97.92%{color:#7ae3f3}99.99%{color:#7ae3f3}}
+.t20{color:#85e8f6;animation:t20 4s linear infinite}@keyframes t20{0%,to{color:#00729f}8.33%{color:#005b89}20.83%{color:#007fac}39.58%{color:#01aed6}41.67%{color:#16b4da}50%{color:#4dcae7}62.5%{color:#8aeaf6}70.83%{color:#b7f4fa}79.17%{color:#ddfeff}81.25%{color:#d9fdfe}97.92%{color:#85e8f6}99.99%{color:#85e8f6}}
+.t21{color:#b2f3fa;animation:t21 4s linear infinite}@keyframes t21{0%,to{color:#0089b6}16.67%{color:#005b89}31.25%{color:#0084b1}47.92%{color:#00aed6}50%{color:#15b3da}56.25%{color:#40c4e3}70.83%{color:#89eaf6}87.5%{color:#ddfeff}89.58%{color:#dafdfe}97.92%{color:#b2f3fa}99.99%{color:#b2f3fa}}
+.t22{color:#bdf6fb;animation:t22 4s linear infinite}@keyframes t22{0%,to{color:#008fba}18.75%{color:#005b89}31.25%{color:#007eab}50%{color:#00aed6}52.08%{color:#15b3da}60.42%{color:#4bcae6}72.92%{color:#89eaf6}89.58%{color:#ddfeff}91.67%{color:#dafdfe}97.92%{color:#bdf6fb}99.99%{color:#bdf6fb}}
+.t23{color:#d0fbfe;animation:t23 4s linear infinite}@keyframes t23{0%,to{color:#009ac4}22.92%{color:#005c8a}54.17%{color:#00add6}56.25%{color:#14b3d9}64.58%{color:#4bcae6}75%{color:#7ee5f4}87.5%{color:#bff7fb}93.75%{color:#dcfeff}95.83%{color:#dafefe}97.92%{color:#d0fbfe}99.99%{color:#d0fbfe}}
+.t24{color:#dafefe;animation:t24 4s linear infinite}@keyframes t24{0%,to{color:#009fc9}25%{color:#005c8a}56.25%{color:#00add6}58.33%{color:#14b3d9}66.67%{color:#4bc9e6}79.17%{color:#88e9f6}95.83%{color:#dcfeff}97.92%{color:#dafefe}99.99%{color:#dafefe}}
+.t25{color:#b4f3fa;animation:t25 4s linear infinite}@keyframes t25{0%,to{color:#26bbde}4.17%{color:#06afd7}6.25%{color:#00aad2}22.92%{color:#0080ad}35.42%{color:#005c8a}50%{color:#0083b0}66.67%{color:#00add5}75%{color:#3ec3e3}89.58%{color:#87e9f6}97.92%{color:#b4f3fa}99.99%{color:#b4f3fa}}
+.t26{color:#a9f1f9;animation:t26 4s linear infinite}@keyframes t26{0%,to{color:#36c0e1}6.25%{color:#06afd7}8.33%{color:#00aad2}25%{color:#0080ad}37.5%{color:#005c8a}52.08%{color:#0083b0}68.75%{color:#00add5}77.08%{color:#3ec3e3}91.67%{color:#87e9f6}97.92%{color:#a9f1f9}99.99%{color:#a9f1f9}}
+.t27{color:#92ebf7;animation:t27 4s linear infinite}@keyframes t27{0%,to{color:#4fcbe7}4.17%{color:#37c1e1}8.33%{color:#1ab5db}10.42%{color:#07b0d7}12.5%{color:#00aad3}29.17%{color:#0080ad}41.67%{color:#005c8a}72.92%{color:#00acd5}81.25%{color:#3dc3e2}97.92%{color:#92ebf7}99.99%{color:#92ebf7}}
+.t28{color:#86e9f6;animation:t28 4s linear infinite}@keyframes t28{0%,to{color:#5ad1eb}6.25%{color:#37c1e1}12.5%{color:#07b0d7}14.58%{color:#00aad3}31.25%{color:#0080ad}43.75%{color:#005d8b}47.92%{color:#006492}56.25%{color:#007daa}75%{color:#00acd5}83.33%{color:#3dc3e2}97.92%{color:#86e9f6}}
+.t29{color:#53cde8;animation:t29 4s linear infinite}@keyframes t29{0%,to{color:#8febf7}14.58%{color:#45c7e4}20.83%{color:#1cb6db}22.92%{color:#0ab0d8}25%{color:#00abd3}41.67%{color:#0081ae}54.17%{color:#005d8b}56.25%{color:#005e8c}68.75%{color:#0082af}85.42%{color:#00acd4}93.75%{color:#3bc2e2}97.92%{color:#53cde8}99.99%{color:#53cde8}}
+.t30{color:#48c8e5;animation:t30 4s linear infinite}@keyframes t30{0%,to{color:#9aedf8}4.17%{color:#83e8f5}16.67%{color:#46c7e5}22.92%{color:#1cb6db}25%{color:#0ab0d8}27.08%{color:#00abd3}43.75%{color:#0081ae}56.25%{color:#005d8b}58.33%{color:#005e8c}70.83%{color:#0082af}87.5%{color:#00acd4}97.92%{color:#48c8e5}99.99%{color:#48c8e5}}
+.t31{color:#90ebf7;animation:t31 4s linear infinite}@keyframes t31{0%,to{color:#0078a5}10.42%{color:#005c8a}22.92%{color:#007fac}41.67%{color:#02afd6}43.75%{color:#17b4da}50%{color:#42c5e4}64.58%{color:#8beaf6}81.25%{color:#deffff}89.58%{color:#bbf5fb}97.92%{color:#90ebf7}99.99%{color:#90ebf7}}
+.t32{color:#9bedf8;animation:t32 4s linear infinite}@keyframes t32{0%,to{color:#007eab}12.5%{color:#005b89}25%{color:#007fac}43.75%{color:#02afd6}45.83%{color:#17b4da}54.17%{color:#4dcae7}66.67%{color:#8beaf6}83.33%{color:#deffff}85.42%{color:#d8fdfe}97.92%{color:#9bedf8}99.99%{color:#9bedf8}}
+.t33{color:#a6f0f9;animation:t33 4s linear infinite}@keyframes t33{0%,to{color:#0083b0}14.58%{color:#005b89}27.08%{color:#007fac}45.83%{color:#01aed6}47.92%{color:#16b4da}56.25%{color:#4dcae7}68.75%{color:#8aeaf6}85.42%{color:#deffff}89.58%{color:#cffbfd}97.92%{color:#a6f0f9}99.99%{color:#a6f0f9}}
+.t34{color:#b1f3fa;animation:t34 4s linear infinite}@keyframes t34{0%,to{color:#0089b5}16.67%{color:#005b89}29.17%{color:#007fac}47.92%{color:#01aed6}50%{color:#16b4da}58.33%{color:#4dcae7}70.83%{color:#8aeaf6}79.17%{color:#b7f4fa}87.5%{color:#ddfeff}89.58%{color:#d9fdfe}97.92%{color:#b1f3fa}99.99%{color:#b1f3fa}}
+.t35{color:#bbf5fb;animation:t35 4s linear infinite}@keyframes t35{0%,to{color:#008eba}18.75%{color:#005b89}31.25%{color:#007fac}50%{color:#01aed6}52.08%{color:#16b4da}60.42%{color:#4ccae6}72.92%{color:#8aeaf6}89.58%{color:#ddfeff}91.67%{color:#d9fdfe}97.92%{color:#bbf5fb}99.99%{color:#bbf5fb}}
+.t36{color:#c6f8fc;animation:t36 4s linear infinite}@keyframes t36{0%,to{color:#0094bf}20.83%{color:#005b89}35.42%{color:#0084b1}52.08%{color:#01aed6}54.17%{color:#15b3da}62.5%{color:#4ccae6}75%{color:#8aeaf6}91.67%{color:#ddfeff}93.75%{color:#d9fdfe}97.92%{color:#c6f8fc}99.99%{color:#c6f8fc}}
+.t37{color:#ddfeff;animation:t37 4s linear infinite}@keyframes t37{0%,to{color:#00a4cd}14.58%{color:#007fac}27.08%{color:#005b89}39.58%{color:#007eab}58.33%{color:#00aed6}60.42%{color:#15b3da}68.75%{color:#4bcae6}81.25%{color:#89eaf6}97.92%{color:#ddfeff}99.99%{color:#ddfeff}}
+.t38{color:#d3fcfe;animation:t38 4s linear infinite}@keyframes t38{0%,to{color:#00a9d2}16.67%{color:#007fac}29.17%{color:#005b89}41.67%{color:#007eab}60.42%{color:#00add6}62.5%{color:#14b3d9}70.83%{color:#4bcae6}83.33%{color:#88e9f6}97.92%{color:#d3fcfe}99.99%{color:#d3fcfe}}
+.t39{color:#9feef8;animation:t39 4s linear infinite}@keyframes t39{0%,to{color:#43c5e4}6.25%{color:#18b5da}8.33%{color:#04afd7}10.42%{color:#00aad2}27.08%{color:#007fac}39.58%{color:#005c8a}54.17%{color:#0083b0}70.83%{color:#00add5}72.92%{color:#13b3d9}79.17%{color:#3ec3e3}93.75%{color:#87e9f6}97.92%{color:#9feef8}99.99%{color:#9feef8}}
+.t40{color:#93ebf7;animation:t40 4s linear infinite}@keyframes t40{0%,to{color:#4ecbe7}8.33%{color:#19b5db}10.42%{color:#06afd7}12.5%{color:#00aad2}31.25%{color:#007aa7}41.67%{color:#005c8a}56.25%{color:#0083b0}72.92%{color:#00add5}81.25%{color:#3ec3e3}97.92%{color:#93ebf7}99.99%{color:#93ebf7}}
+.t41{color:#7ce4f4;animation:t41 4s linear infinite}@keyframes t41{0%,to{color:#64d7ed}6.25%{color:#44c6e4}12.5%{color:#19b5db}14.58%{color:#06afd7}16.67%{color:#00aad2}33.33%{color:#0080ad}45.83%{color:#005c8a}60.42%{color:#0083b0}77.08%{color:#00add5}85.42%{color:#3ec3e3}97.92%{color:#7ce4f4}}
+.t42{color:#72dff1;animation:t42 4s linear infinite}@keyframes t42{0%,to{color:#6ddcf0}8.33%{color:#44c6e4}16.67%{color:#07b0d7}18.75%{color:#00aad3}35.42%{color:#0080ad}47.92%{color:#005c8a}79.17%{color:#00add5}87.5%{color:#3dc3e2}91.67%{color:#54cee9}97.92%{color:#72dff1}}
+.t43{color:#3cc2e2;animation:t43 4s linear infinite}@keyframes t43{0%,to{color:#a5eff8}6.25%{color:#83e7f5}18.75%{color:#45c7e4}25%{color:#1bb6db}27.08%{color:#09b0d7}29.17%{color:#00abd3}45.83%{color:#0081ae}58.33%{color:#005d8b}60.42%{color:#005e8c}72.92%{color:#0082af}89.58%{color:#00acd4}97.92%{color:#3cc2e2}99.99%{color:#3cc2e2}}
+.t44{color:#2cbcdf;animation:t44 4s linear infinite}@keyframes t44{0%,to{color:#b0f2f9}8.33%{color:#83e7f5}20.83%{color:#45c7e4}27.08%{color:#1bb6db}29.17%{color:#09b0d7}31.25%{color:#00abd3}47.92%{color:#0081ae}60.42%{color:#005d8b}62.5%{color:#005e8c}75%{color:#0082af}91.67%{color:#00acd4}97.92%{color:#2cbcdf}99.99%{color:#2cbcdf}}
+.t45{color:#a5f0f9;animation:t45 4s linear infinite}@keyframes t45{0%,to{color:#0083b0}14.58%{color:#005c8a}27.08%{color:#007fac}43.75%{color:#00aad2}45.83%{color:#04afd7}47.92%{color:#18b5da}54.17%{color:#42c5e4}68.75%{color:#8ceaf6}85.42%{color:#dfffff}97.92%{color:#a5f0f9}99.99%{color:#a5f0f9}}
+.t46{color:#b0f2fa;animation:t46 4s linear infinite}@keyframes t46{0%,to{color:#0088b5}16.67%{color:#005c8a}29.17%{color:#007fac}47.92%{color:#02afd6}50%{color:#17b4da}56.25%{color:#42c5e4}70.83%{color:#8beaf6}87.5%{color:#dfffff}97.92%{color:#b0f2fa}99.99%{color:#b0f2fa}}
+.t47{color:#d9fdfe;animation:t47 4s linear infinite}@keyframes t47{0%,to{color:#009ec8}10.42%{color:#0084b1}25%{color:#005b89}37.5%{color:#007fac}56.25%{color:#01aed6}58.33%{color:#16b4da}66.67%{color:#4dcae7}79.17%{color:#8aeaf6}93.75%{color:#d4fcfe}95.83%{color:#ddfeff}97.92%{color:#d9fdfe}99.99%{color:#d9fdfe}}
+.t48{color:#ddfeff;animation:t48 4s linear infinite}@keyframes t48{0%,to{color:#00a3cc}12.5%{color:#0084b1}27.08%{color:#005b89}39.58%{color:#007fac}58.33%{color:#01aed6}60.42%{color:#16b4da}68.75%{color:#4ccae6}81.25%{color:#8aeaf6}97.92%{color:#ddfeff}99.99%{color:#ddfeff}}
+.t49{color:#cafafd;animation:t49 4s linear infinite}@keyframes t49{0%,to{color:#01aed6}18.75%{color:#007fac}31.25%{color:#005b89}45.83%{color:#0084b1}62.5%{color:#00aed6}64.58%{color:#15b3da}72.92%{color:#4ccae6}85.42%{color:#89eaf6}97.92%{color:#cafafd}99.99%{color:#cafafd}}
+.t50{color:#bff7fb;animation:t50 4s linear infinite}@keyframes t50{0%,to{color:#16b4da}2.08%{color:#01aed6}20.83%{color:#007fac}33.33%{color:#005b89}47.92%{color:#0084b1}64.58%{color:#00aed6}66.67%{color:#15b3da}72.92%{color:#40c4e3}87.5%{color:#89eaf6}97.92%{color:#bff7fb}99.99%{color:#bff7fb}}
+.t51{color:#87e9f6;animation:t51 4s linear infinite}@keyframes t51{0%,to{color:#58d0ea}6.25%{color:#34bfe1}10.42%{color:#18b5da}12.5%{color:#04afd7}14.58%{color:#00aad2}31.25%{color:#007fac}43.75%{color:#005c8a}58.33%{color:#0083b0}75%{color:#00add5}77.08%{color:#13b3d9}83.33%{color:#3fc4e3}97.92%{color:#87e9f6}}
+.t52{color:#7de4f4;animation:t52 4s linear infinite}@keyframes t52{0%,to{color:#62d6ed}6.25%{color:#43c5e4}12.5%{color:#18b5da}14.58%{color:#04afd7}16.67%{color:#00aad2}33.33%{color:#007fac}45.83%{color:#005c8a}60.42%{color:#0083b0}77.08%{color:#00add5}79.17%{color:#13b3d9}85.42%{color:#3fc4e3}97.92%{color:#7de4f4}}
+.t53{color:#69daef;animation:t53 4s linear infinite}@keyframes t53{0%,to{color:#77e1f3}10.42%{color:#43c5e4}16.67%{color:#19b5db}18.75%{color:#06afd7}20.83%{color:#00aad2}39.58%{color:#007aa7}50%{color:#005c8a}81.25%{color:#00add5}89.58%{color:#3ec3e3}}
+.t54{color:#5fd4ec;animation:t54 4s linear infinite}@keyframes t54{0%,to{color:#81e6f5}12.5%{color:#44c6e4}18.75%{color:#19b5db}20.83%{color:#06afd7}22.92%{color:#00aad2}39.58%{color:#0080ad}52.08%{color:#005c8a}83.33%{color:#00add5}91.67%{color:#3ec3e3}97.92%{color:#5fd4ec}}
+.t55{color:#1fb8dc;animation:t55 4s linear infinite}@keyframes t55{0%,to{color:#b9f5fa}10.42%{color:#82e7f5}20.83%{color:#50cce7}29.17%{color:#1ab5db}31.25%{color:#07b0d7}33.33%{color:#00abd3}50%{color:#0080ad}62.5%{color:#005d8b}66.67%{color:#006492}75%{color:#007daa}93.75%{color:#00acd5}97.92%{color:#1fb8dc}99.99%{color:#1fb8dc}}
+.t56{color:#0fb2d8;animation:t56 4s linear infinite}@keyframes t56{0%,to{color:#c3f8fc}10.42%{color:#8eebf7}22.92%{color:#50cce7}31.25%{color:#1bb6db}33.33%{color:#09b0d7}35.42%{color:#00abd3}52.08%{color:#0081ae}64.58%{color:#005d8b}68.75%{color:#006492}79.17%{color:#0082af}95.83%{color:#00acd4}97.92%{color:#0fb2d8}99.99%{color:#0fb2d8}}
+.t57{color:#baf5fb;animation:t57 4s linear infinite}@keyframes t57{0%,to{color:#008db9}18.75%{color:#005c8a}31.25%{color:#007fac}47.92%{color:#00aad2}50%{color:#04afd7}52.08%{color:#18b5da}58.33%{color:#43c5e4}70.83%{color:#80e6f5}77.08%{color:#a3eff8}89.58%{color:#dfffff}97.92%{color:#baf5fb}99.99%{color:#baf5fb}}
+.t58{color:#c4f8fc;animation:t58 4s linear infinite}@keyframes t58{0%,to{color:#0093be}20.83%{color:#005c8a}33.33%{color:#007fac}50%{color:#00aad2}52.08%{color:#04afd7}54.17%{color:#18b5da}60.42%{color:#43c5e4}75%{color:#8ceaf6}91.67%{color:#dfffff}97.92%{color:#c4f8fc}99.99%{color:#c4f8fc}}
+.t59{color:#cefbfd;animation:t59 4s linear infinite}@keyframes t59{0%,to{color:#0099c3}22.92%{color:#005c8a}35.42%{color:#007fac}52.08%{color:#00aad2}54.17%{color:#04afd7}56.25%{color:#18b5da}62.5%{color:#42c5e4}77.08%{color:#8ceaf6}93.75%{color:#dfffff}97.92%{color:#cefbfd}99.99%{color:#cefbfd}}
+.t60{color:#d8fdfe;animation:t60 4s linear infinite}@keyframes t60{0%,to{color:#009ec7}25%{color:#005c8a}37.5%{color:#007fac}56.25%{color:#02afd6}58.33%{color:#17b4da}62.5%{color:#34bfe1}68.75%{color:#58d0ea}79.17%{color:#8beaf6}95.83%{color:#dfffff}97.92%{color:#d8fdfe}99.99%{color:#d8fdfe}}
+.t61{color:#deffff;animation:t61 4s linear infinite}@keyframes t61{0%,to{color:#00a3cc}27.08%{color:#005c8a}39.58%{color:#007fac}58.33%{color:#02afd6}60.42%{color:#17b4da}66.67%{color:#42c5e4}81.25%{color:#8beaf6}97.92%{color:#deffff}99.99%{color:#deffff}}
+.t62{color:#d4fcfe;animation:t62 4s linear infinite}@keyframes t62{0%,to{color:#00a8d1}16.67%{color:#007eab}29.17%{color:#005b89}41.67%{color:#007fac}60.42%{color:#02afd6}62.5%{color:#17b4da}70.83%{color:#4dcae7}83.33%{color:#8beaf6}97.92%{color:#d4fcfe}99.99%{color:#d4fcfe}}
+.t63{color:#abf1f9;animation:t63 4s linear infinite}@keyframes t63{0%,to{color:#32bfe0}4.17%{color:#15b3da}6.25%{color:#01aed6}22.92%{color:#0084b1}37.5%{color:#005b89}52.08%{color:#0084b1}68.75%{color:#01aed6}70.83%{color:#15b3da}77.08%{color:#40c4e3}91.67%{color:#8aeaf6}97.92%{color:#abf1f9}99.99%{color:#abf1f9}}
+.t64{color:#a0eef8;animation:t64 4s linear infinite}@keyframes t64{0%,to{color:#40c4e3}6.25%{color:#16b4da}8.33%{color:#01aed6}27.08%{color:#007fac}39.58%{color:#005b89}54.17%{color:#0084b1}70.83%{color:#00aed6}72.92%{color:#15b3da}79.17%{color:#40c4e3}93.75%{color:#89eaf6}97.92%{color:#a0eef8}99.99%{color:#a0eef8}}
+.t65{color:#95ecf7;animation:t65 4s linear infinite}@keyframes t65{0%,to{color:#4dcae7}8.33%{color:#16b4da}10.42%{color:#01aed6}29.17%{color:#007fac}41.67%{color:#005b89}56.25%{color:#0084b1}72.92%{color:#00aed6}75%{color:#15b3da}81.25%{color:#40c4e3}97.92%{color:#95ecf7}99.99%{color:#95ecf7}}
+.t66{color:#89eaf6;animation:t66 4s linear infinite}@keyframes t66{0%,to{color:#57d0ea}6.25%{color:#33bfe1}10.42%{color:#16b4da}12.5%{color:#01aed6}31.25%{color:#007fac}43.75%{color:#005b89}56.25%{color:#007eab}75%{color:#00aed6}77.08%{color:#15b3da}83.33%{color:#3fc4e3}97.92%{color:#89eaf6}}
+.t67{color:#7ee5f4;animation:t67 4s linear infinite}@keyframes t67{0%,to{color:#62d6ed}6.25%{color:#41c5e3}12.5%{color:#17b4da}14.58%{color:#02afd6}33.33%{color:#007fac}45.83%{color:#005b89}58.33%{color:#007eab}77.08%{color:#00add6}79.17%{color:#14b3d9}85.42%{color:#3fc4e3}97.92%{color:#7ee5f4}}
+.t68{color:#73e0f2;animation:t68 4s linear infinite}@keyframes t68{0%,to{color:#6bdbf0}8.33%{color:#42c5e4}14.58%{color:#17b4da}16.67%{color:#02afd6}35.42%{color:#007fac}47.92%{color:#005c8a}79.17%{color:#00add6}81.25%{color:#14b3d9}89.58%{color:#4bcae6}97.92%{color:#73e0f2}}
+.t69{color:#4ac9e6;animation:t69 4s linear infinite}@keyframes t69{0%,to{color:#97ecf7}4.17%{color:#80e6f5}16.67%{color:#43c5e4}22.92%{color:#18b5da}25%{color:#04afd7}27.08%{color:#00aad2}43.75%{color:#007fac}56.25%{color:#005c8a}87.5%{color:#00add5}89.58%{color:#13b3d9}97.92%{color:#4ac9e6}99.99%{color:#4ac9e6}}
+.t70{color:#3ec3e3;animation:t70 4s linear infinite}@keyframes t70{0%,to{color:#a3eff8}6.25%{color:#81e6f5}18.75%{color:#43c5e4}25%{color:#19b5db}27.08%{color:#06afd7}29.17%{color:#00aad2}47.92%{color:#007aa7}58.33%{color:#005c8a}89.58%{color:#00add5}97.92%{color:#3ec3e3}99.99%{color:#3ec3e3}}
+.t71{color:#2fbee0;animation:t71 4s linear infinite}@keyframes t71{0%,to{color:#aef2f9}8.33%{color:#81e6f5}20.83%{color:#44c6e4}27.08%{color:#19b5db}29.17%{color:#06afd7}31.25%{color:#00aad2}47.92%{color:#0080ad}60.42%{color:#005c8a}91.67%{color:#00add5}97.92%{color:#2fbee0}99.99%{color:#2fbee0}}
+.t72{color:#20b8dd;animation:t72 4s linear infinite}@keyframes t72{0%,to{color:#b9f5fa}10.42%{color:#81e6f5}22.92%{color:#44c6e4}29.17%{color:#19b5db}31.25%{color:#06afd7}33.33%{color:#00aad2}50%{color:#0080ad}62.5%{color:#005c8a}93.75%{color:#00add5}97.92%{color:#20b8dd}99.99%{color:#20b8dd}}
+.t73{color:#12b2d9;animation:t73 4s linear infinite}@keyframes t73{0%,to{color:#c3f8fc}12.5%{color:#82e7f5}25%{color:#44c6e4}33.33%{color:#07b0d7}35.42%{color:#00aad3}52.08%{color:#0080ad}64.58%{color:#005c8a}95.83%{color:#00add5}97.92%{color:#12b2d9}99.99%{color:#12b2d9}}
+.t74{color:#00acd5;animation:t74 4s linear infinite}@keyframes t74{0%,to{color:#ccfafd}14.58%{color:#82e7f5}27.08%{color:#44c6e4}33.33%{color:#1ab5db}35.42%{color:#07b0d7}37.5%{color:#00aad3}54.17%{color:#0080ad}66.67%{color:#005c8a}97.92%{color:#00acd5}99.99%{color:#00acd5}}
+.b{shape-rendering:crispEdges}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path fill="#1a1a28" d="M0 31V8a8 8 0 0 1 8-8h320a8 8 0 0 1 8 8v23z"/>
+<path class="b t1" d="M64 88h8.5v16.5h-8.5z"/>
+<path class="b t2" d="M72 88h8.5v16.5h-8.5z"/>
+<path class="b t3" d="M80 88h8.5v16.5h-8.5z"/>
+<path class="b t4" d="M88 88h8.5v16.5h-8.5z"/>
+<path class="b t5" d="M96 88h8.5v16.5h-8.5z"/>
+<path class="b t6" d="M104 88h8.5v16.5h-8.5z"/>
+<path class="b t7" d="M136 88h8.5v16.5h-8.5z"/>
+<path class="b t8" d="M144 88h8.5v16.5h-8.5z"/>
+<path class="b t9" d="M152 88h8.5v16.5h-8.5z"/>
+<path class="b t10" d="M160 88h8.5v16.5h-8.5z"/>
+<path class="b t11" d="M168 88h8.5v16.5h-8.5z"/>
+<path class="b t12" d="M176 88h8.5v16.5h-8.5z"/>
+<path class="b t13" d="M208 88h8.5v16.5h-8.5z"/>
+<path class="b t14" d="M216 88h8.5v16.5h-8.5z"/>
+<path class="b t15" d="M224 88h8.5v16.5h-8.5z"/>
+<path class="b t16" d="M232 88h8.5v16.5h-8.5z"/>
+<path class="b t17" d="M240 88h8.5v16.5h-8.5z"/>
+<path class="b t18" d="M248 88h8.5v16.5h-8.5z"/>
+<path class="b t19" d="M64 104h8.5v16.5h-8.5z"/>
+<path class="b t20" d="M72 104h8.5v16.5h-8.5z"/>
+<path class="b t21" d="M104 104h8.5v16.5h-8.5z"/>
+<path class="b t22" d="M112 104h8.5v16.5h-8.5z"/>
+<path class="b t23" d="M128 104h8.5v16.5h-8.5z"/>
+<path class="b t24" d="M136 104h8.5v16.5h-8.5z"/>
+<path class="b t25" d="M176 104h8.5v16.5h-8.5z"/>
+<path class="b t26" d="M184 104h8.5v16.5h-8.5z"/>
+<path class="b t27" d="M200 104h8.5v16.5h-8.5z"/>
+<path class="b t28" d="M208 104h8.5v16.5h-8.5z"/>
+<path class="b t29" d="M248 104h8.5v16.5h-8.5z"/>
+<path class="b t30" d="M256 104h8.5v16.5h-8.5z"/>
+<path class="b t31" d="M64 120h8.5v16.5h-8.5z"/>
+<path class="b t32" d="M72 120h8.5v16.5h-8.5z"/>
+<path class="b t33" d="M80 120h8.5v16.5h-8.5z"/>
+<path class="b t34" d="M88 120h8.5v16.5h-8.5z"/>
+<path class="b t35" d="M96 120h8.5v16.5h-8.5z"/>
+<path class="b t36" d="M104 120h8.5v16.5h-8.5z"/>
+<path class="b t37" d="M128 120h8.5v16.5h-8.5z"/>
+<path class="b t38" d="M136 120h8.5v16.5h-8.5z"/>
+<path class="b t39" d="M176 120h8.5v16.5h-8.5z"/>
+<path class="b t40" d="M184 120h8.5v16.5h-8.5z"/>
+<path class="b t41" d="M200 120h8.5v16.5h-8.5z"/>
+<path class="b t42" d="M208 120h8.5v16.5h-8.5z"/>
+<path class="b t43" d="M248 120h8.5v16.5h-8.5z"/>
+<path class="b t44" d="M256 120h8.5v16.5h-8.5z"/>
+<path class="b t45" d="M64 136h8.5v16.5h-8.5z"/>
+<path class="b t46" d="M72 136h8.5v16.5h-8.5z"/>
+<path class="b t47" d="M104 136h8.5v16.5h-8.5z"/>
+<path class="b t48" d="M112 136h8.5v16.5h-8.5z"/>
+<path class="b t49" d="M128 136h8.5v16.5h-8.5z"/>
+<path class="b t50" d="M136 136h8.5v16.5h-8.5z"/>
+<path class="b t51" d="M176 136h8.5v16.5h-8.5z"/>
+<path class="b t52" d="M184 136h8.5v16.5h-8.5z"/>
+<path class="b t53" d="M200 136h8.5v16.5h-8.5z"/>
+<path class="b t54" d="M208 136h8.5v16.5h-8.5z"/>
+<path class="b t55" d="M248 136h8.5v16.5h-8.5z"/>
+<path class="b t56" d="M256 136h8.5v16.5h-8.5z"/>
+<path class="b t57" d="M64 152h8.5v16.5h-8.5z"/>
+<path class="b t58" d="M72 152h8.5v16.5h-8.5z"/>
+<path class="b t59" d="M80 152h8.5v16.5h-8.5z"/>
+<path class="b t60" d="M88 152h8.5v16.5h-8.5z"/>
+<path class="b t61" d="M96 152h8.5v16.5h-8.5z"/>
+<path class="b t62" d="M104 152h8.5v16.5h-8.5z"/>
+<path class="b t63" d="M136 152h8.5v16.5h-8.5z"/>
+<path class="b t64" d="M144 152h8.5v16.5h-8.5z"/>
+<path class="b t65" d="M152 152h8.5v16.5h-8.5z"/>
+<path class="b t66" d="M160 152h8.5v16.5h-8.5z"/>
+<path class="b t67" d="M168 152h8.5v16.5h-8.5z"/>
+<path class="b t68" d="M176 152h8.5v16.5h-8.5z"/>
+<path class="b t69" d="M208 152h8.5v16.5h-8.5z"/>
+<path class="b t70" d="M216 152h8.5v16.5h-8.5z"/>
+<path class="b t71" d="M224 152h8.5v16.5h-8.5z"/>
+<path class="b t72" d="M232 152h8.5v16.5h-8.5z"/>
+<path class="b t73" d="M240 152h8.5v16.5h-8.5z"/>
+<path class="b t74" d="M248 152h8.5v16.5h-8.5z"/>
+<text color="#28c840" x="40" y="21">●</text>
+<text color="#8ad8ff" x="128 136 200 208 264 272" y="21">-c-m-a</text>
+<text color="#c8a8ff" x="64 72 80 88 96 104 112" y="21">spectre</text>
+<text color="#e8e8f4" x="152 160 168 176 184 224 232 240 248 288 296 304" y="21">oceandiagBoo</text>
+<text color="#febc2e" x="24" y="21">●</text>
+<text color="#ff5f57" x="8" y="21">●</text>
+<rect x=".5" y=".5" width="335" height="239" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

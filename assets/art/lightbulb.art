@@ -1,0 +1,24 @@
+title: Bright Idea
+group: objects
+base #fff9c0,#ffd84a,#ff9a2e radial
+body #5a4a10,#3a2c08 radial
+rect 8 13 12 6 #c8ccd8,#7f8498 vertical
+fill rect 9 13 10 5 #2c2f3c
+---
+       \    |    /
+    `.   .-----.   .'
+      .-'       `-.
+  -- /   .---.     \ --
+    |   /     \     |
+ -- |  |  | |  |    | --
+    |   \ \ / /     |
+     \   \ V /     /
+  .'  `.  | |    .'  `.
+    /   \ | |   /   \
+         || |  |
+         || |  |
+         |_____|
+         |=====|
+         |=====|
+         |=====|
+          `---'

@@ -1,0 +1,24 @@
+title: Cat
+group: animals
+base #ffcf9a,#e08a4a,#a8561f vertical
+body #4a2810,#2f1808 vertical
+charsin 8 4 12 1 "()o" #7dff9a
+charsin 5 5 20 1 "=" #ffffff
+charsin 12 5 4 2 "(_)'-" #ff9ab0
+rect 21 9 12 6 #e08a4a,#a8561f vertical
+---
+      ,_         _,
+      |'\.-"""-./'|
+      |           |
+     /             \
+    |   (o)   (o)   |
+    |  ==   _   ==  |
+     \     (_)     /
+      `._   '   _.'
+      /  `"""""`  \
+     |             |      .-.
+     |  |       |  |     (   \
+     |  |       |  |      )   |
+     |  |       |  |   _.'   /
+     (__)__.-.__(__)--'   _.'
+         `-' `-'  `-----''

@@ -1,0 +1,24 @@
+title: Jack-o'-Lantern
+group: spooky
+base #ffb347,#ff7a1a,#c24a08 vertical
+body #5a2406,#3a1604 vertical
+rect 12 0 10 4 #7fc24a,#3f7a2a vertical
+charsin 0 4 40 12 "#" #fff27a,#ffb52e vertical
+fill rect 13 0 6 4 #1d3a14
+fill rect 11 10 9 1 #6a4a08
+---
+               ___
+              /  /
+             |  |
+       _.---.|__|.---._
+     .'   .'  |  `.    `.
+    /    /  __|___ \     \
+   |    /\ /##/\##\  \    |
+  |    |  /##/  \##\  |    |
+  |    |  ---  ^ ---  |    |
+  |    |  _   ###   _ |    |
+  |    |  \#\/\#/\/#/ |    |
+   \    \  \########/ /    /
+    \    \  `------' /    /
+     `.   `.   |   .'   .'
+       `-.__`--^--'__.-'

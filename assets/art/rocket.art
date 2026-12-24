@@ -1,0 +1,34 @@
+title: Rocket
+group: space
+base #ffffff,#c8d4e8,#8fa0c0 vertical
+body #2a3145,#1a1f2e vertical
+rect 8 0 9 5 #ff7a5a,#d8302e vertical
+fill rect 9 1 7 4 #5a1610
+charsin 8 6 10 4 "()_O'" #5ad8ff
+rect 0 11 6 6 #ff7a5a,#c0282e vertical
+rect 19 11 6 6 #ff7a5a,#c0282e vertical
+rect 5 17 16 6 #fff3a0,#ffb52e,#ff4a1c vertical
+---
+            /\
+           /  \
+          /    \
+         /      \
+        /________\
+        |        |
+        |  .--.  |
+        | ( () ) |
+        |  `--'  |
+        |   U    |
+        |   S    |
+       /|   A    |\
+      / |        | \
+     /  |        |  \
+    /   |        |   \
+   |   /|________|\   |
+   |__/  \______/  \__|
+          )(  )(
+         (  )(  )
+          )(  )(
+         ( .`' .)
+           ` .'
+            `

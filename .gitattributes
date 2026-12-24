@@ -1,0 +1,11 @@
+# Fonts and drawings must stay exactly as they are, whatever the system.
+assets/** -text
+assets/spectre.pak binary
+Console_Graphics_v1.java -text
+
+# So must what tools/docs writes and reads.
+README.md text eol=lf
+docs/** text eol=lf
+docs/**/*.svg text eol=lf linguist-generated
+tools/docs/studio.cast -text
+*.go text eol=lf

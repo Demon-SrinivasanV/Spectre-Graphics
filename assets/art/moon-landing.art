@@ -1,0 +1,23 @@
+title: Night Landing
+group: space
+base #ffffff,#8fb4ff,#ffe7a0 confetti
+rect 0 11 64 5 #d8d8e0,#7f7f90 vertical
+body #0b0b14
+rect 18 2 23 8 #ffe08a,#c98a1c vertical
+rect 47 5 12 7 #ffffff,#a0b0d0 vertical
+charsin 40 2 24 6 "=#" #ff5a5a
+---
+     .        *           .              *        .
+  *       .          .            .           .       *
+               .          ____                 .
+      .                  /    \        .   |#====.
+           *         .  | (__) |           |=====`
+                       _|______|_          |     .-.
+   .          .       |  ||  ||  |         |    ( O )
+                    __|__||__||__|__       |    /|_|\
+        .          /   /  \  /  \   \      |     | |
+                  /   /    \/    \   \     |     | |
+_________________/___/____________\___\____|_____/_\______
+  .   o    .  ( )      .    O     .     o     .    ( )   .
+      O   .        o    .       .    O      .   o      .
+  .       .   .       .     o       .     .        .

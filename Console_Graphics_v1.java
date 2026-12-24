@@ -1,6 +1,6 @@
 // package com.github.Spectre_Graphics;
 import java.io.*;
-public class Console_Graphics // Author and Sponsor: Demon-SrinivasanV  @GitHub
+public class Console_Graphics_v1 // Author and Sponsor: Demon-SrinivasanV  @GitHub
 {
     static byte anime;
     static void A(byte i)

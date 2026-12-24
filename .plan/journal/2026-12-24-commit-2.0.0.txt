@@ -1,0 +1,129 @@
+[Spectre Graphics] ==> [2.0.0: Fonts, Art, Motion]
+
+Spectre Graphics 2.0.0, written anew in Go. Owner, 12-23: "This should now become a one stop shop for any and all terminal related art and fonts", "You are allowed to do an entire rewrite" and "Keep the arts and add color, enhance and add more art pieces also". Version 1 was one Java file with one font and 15 drawings.
+
+One file. Owner: "I was hoping that the entire project will be in 1 file that I can execute". It is. The program spectre carries every font, drawing and scene inside itself, needs no other file and never goes online. Started without a word, it opens the studio. Every kind of system has its own such file, since each has its own program format; one command builds them for 41 systems. The source uses Go's standard library and nothing else.
+
+Fonts. 4,059: FIGlet and TOIlet fonts, the colour fonts of the bulletin boards of the 1990s, outline, pen and pixel fonts, and the user's own font files. All of them come in any size, and the case of the letters can be changed.
+
+Colour. 168 gradients and 33 ways to lay them: across, down, around, by letter, by word, by line, still or streaming. Single letters and words can have colours of their own. A terminal that shows fewer colours gets 256, 16 or none.
+
+Art and motion. The 15 drawings of version 1 are all here, now in colour. With them come 63 new drawings, 38 pictures computed on the spot, 1,648 sprites and 535 system logos. 129 scenes, 100 text effects and 141 spinners move, in the terminal and in saved files.
+
+Studio and saving. In the studio, text, font, size, colour, effect and frame are chosen with the keys while the result is on the screen; on leaving it prints the design and the command that makes it. Whatever a command shows can be saved in 22 formats, lists and spinners included: pictures, films, web pages, scripts, and source code for eight languages.
+
+README. Owner: "Make it artistic and beautiful to use please", "please add animations and examples of many or all types and fonts" and "if possible all are actual ascii from our library and not just a gif". Nothing in it is a screenshot. 87 fonts and six drawings stand there as plain text that can be copied. Everything else is an SVG picture made of real characters: sharp at any size, and moving where the original moves. A ghost floats beside the name. Three more pages show the fonts, the art and the motion.
+
+Version 1 stays. Owner: "for posterity sake keep the original java file". It is Console_Graphics_v1.java now, and only its class name changed.
+
+Whose work it is. The fonts, the sprites and the logos were made by many people over almost sixty years. The credits name them and their licences, and spectre credits prints them. Most TheDraw fonts, some FIGlet fonts, the Commodore 64 fonts and the 15 drawings of version 1 never had a formal licence, and who drew those 15 is not known. The credits say so, and that anything will be changed or taken out when its maker asks.
+
+Checked 12-24: all 70 tests pass on a Mac, as an Apple silicon and as an Intel program, and with Go 1.21, the oldest version go.mod promises; the race detector finds nothing. The program compiles for all 41 systems. FIGlet fonts come out as from figlet itself in 912 renderings (9 more were left out: their fonts have rows of uneven length, which figlet shears and spectre straightens), and TheDraw fonts as from tdfiglet in all 1,071 files compared. Every command in README.md was run, and every number in it was compared with the program. The install line for macOS and Linux was tried on the Mac against the release files on a local server; that program then ran in an empty folder with nothing set up, and left nothing behind. A banner saved as sh, C, Go, Java, JavaScript, Python and Ruby prints the same to the last byte. Not run yet: the Windows and Linux programs, the two workflows, and what is saved for PowerShell, Rust and C#. The first push runs the tests on Linux, macOS and Windows. The install lines in README.md work once the tag v2.0.0 is pushed, because that publishes the files.
+
+>> .gitattributes, .gitignore
+New. Fonts, drawings and the Java file stay byte for byte the same on every system; .DS_Store and built programs stay out.
+
+>> .github > workflows > release.yml, test.yml
+New. A tag such as v2.0.0 builds the program for 41 systems and publishes them; every push to main is tested on Linux, macOS and Windows, and with Go 1.21.
+
+>> .plan > journal > 2026-12-24-commit-2.0.0.txt
+New. This text.
+
+>> .vscode > settings.json
+New. The gold window colours.
+
+>> Console_Graphics_v1.java
+Version 1, renamed from Console_Graphics.java and kept; the class name follows the file name.
+
+>> README.md
+Written anew: the ghost and the title, installing on each system, the first minute, fonts, colour, depth, frames, looks, art, motion, the studio, saving, recipes, the whole manual, credits.
+
+>> assets > CREDITS.md, assets.go, spectre.pak, spinners.txt
+New. Who made what and on which terms, with the licence texts; the archive of fonts, sprites and logos that is built into the program (6,351 entries, 7.7 MB); the spinners.
+
+>> assets > art
+New. 78 drawings in colour, 15 of them from version 1.
+
+>> assets > own > classic.flf
+New. The letters of version 1 as a FIGlet font.
+
+>> cmd > spectre > main.go
+New. Where the program starts.
+
+>> docs
+New. The 72 pictures of README.md, drawn and saved by spectre itself.
+
+>> docs > ART.md, FONTS.md, MOTION.md
+New. The catalogue: every font family, the art, and everything that moves.
+
+>> docs > art, fonts, motion
+New. The 147 pictures of those three pages.
+
+>> go.mod
+New. Go 1.21 or later, no dependencies.
+
+>> internal > app > app.go, cmd_more.go, cmd_show.go, help.go, looks.go, names.go, options.go, piece.go, play.go, studio.go
+New. The command itself: 30 commands and their options, help and completion, 48 ready-made looks, the player and the studio.
+
+>> internal > app > app_test.go
+New. Runs every example of the help and every command of README.md and docs, compares the numbers written there with the program, and saves what each command shows.
+
+>> internal > art > art.go, art_test.go, computed.go
+New. Drawings, sprites and logos in any size; 38 computed pictures; a test that the 15 drawings of version 1 stay.
+
+>> internal > col > col.go, col_test.go, gradients.go, names.go
+New. Colours mixed in OKLab, so that gradients stay clean; the 168 gradients; the step down to 256 and 16 colours.
+
+>> internal > deco > box.go, bubble.go, deco.go, deco_test.go
+New. 32 frames, speech bubbles, shadows, extruded sides, outlines, reflections and turns.
+
+>> internal > font > all_test.go, broken_test.go, reference_test.go, webfont_test.go
+New. Every font draws in every size; damaged files do no harm; the comparison with figlet and tdfiglet; cut fonts keep their outlines.
+
+>> internal > font > cff.go, fig.go, finish.go, font.go, layout.go, pixel.go, registry.go, scale.go, stroke.go, tdf.go, ttf.go, webfont.go
+New. Reads FIGlet, TOIlet, TheDraw, pixel, pen, TrueType and OpenType fonts; sets, wraps and scales text; finds fonts; cuts the small font that a saved SVG carries.
+
+>> internal > fx > fx.go, fx_test.go, in.go, loop.go
+New. The 100 text effects: those that build a text up or take it apart, and those that run on.
+
+>> internal > grid > encode.go, encode_test.go, grid.go, width.go
+New. The canvas of coloured characters that everything is drawn on, and the shortest way to send what changed to the terminal.
+
+>> internal > pack > pack.go, pack_test.go
+New. Reads and writes the archive of fonts and art.
+
+>> internal > paint > field.go, markup.go, paint.go, paint_test.go
+New. The 33 ways to lay a gradient; colours by letter, word or line; colour tags inside a text.
+
+>> internal > pix > ansi.go, convert.go, export.go, gif.go, load.go, proto.go, render.go, svg.go
+New. Between pictures and characters: photos as terminal art, ANSI files and recordings, the 22 formats, moving SVG.
+
+>> internal > pix > export_test.go, reel_test.go, svg_test.go
+New. Every format is written and read back; a saved SVG is played and compared frame by frame.
+
+>> internal > raster > raster.go, raster_test.go
+New. From pixels to blocks, braille, lines and plain ASCII.
+
+>> internal > scene > demo.go, games.go, logo.go, more.go, nature.go, nature2.go, scene.go, scene_test.go, sim.go, solid.go, space.go, toys.go
+New. The 129 scenes: weather, animals, space, solids, simulations, games, the classics of the demo scene and of the terminal, and the ghost of the logo.
+
+>> internal > spin > spin.go, spin_test.go
+New. The spinners, on their own or while another command runs.
+
+>> internal > style > style.go, style_test.go
+New. 71 ways to write plain text in other Unicode letters, to paste anywhere.
+
+>> internal > term > detect.go, ioctl_bsd.go, ioctl_linux.go, screen.go, term_test.go, tty_other.go, tty_unix.go, tty_windows.go
+New. What the terminal can show, its size, its keys, and drawing without flicker, on each system.
+
+>> spectre.go, spectre_test.go
+New. The same for Go programs, as a package to import.
+
+>> tools > docs > catalogue.go, main.go, pages_test.go, readme.go, studio.cast
+New. Draws all pictures and text samples of README.md and docs again with one command; checks every link; the recording of the studio.
+
+>> tools > pack > main.go, picks.txt
+New. Builds the archive of fonts and art; the favourites.
+
+>> tools > release > main.go
+New. Builds and packs the program for 41 systems, with checksums.

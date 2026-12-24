@@ -1,0 +1,21 @@
+title: Sleeping Cat
+group: animals
+base #f0e6da,#b8a898,#7f7264 vertical
+body #37302a,#25201b vertical
+charsin 24 0 14 4 "zZ" #7fd0ff,#3f7fd0 horizontal
+charsin 24 6 14 2 "w=" #ff9ab0
+charsin 24 6 14 1 "-" #ffffff
+---
+                                z
+                             Z
+                               z
+             _.--"""--._
+          .-'           `-.   /\__/\
+        .'                 `-'      \
+       /                      -  -   |
+      |    _                 = ww =  |
+      |   ( `.                      /
+       \   `. `-._________     __.-'
+        `.   `-._________ `---'_)_)
+          `-._                 _.-'
+              `"""-----------""

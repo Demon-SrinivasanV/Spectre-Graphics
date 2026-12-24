@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 176" width="816" height="176" fill="currentColor">
+<style>
+.b{shape-rendering:crispEdges}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path class="b" color="#00e436" d="M600 40h48.5v32.5h-48.5zm0 48h48.5v32.5h-48.5zm0-64h88.5v16.5h-88.5zm0 48h88.5v16.5h-88.5z"/>
+<path class="b" color="#1d2b53" d="M144 72h8.5v16.5h-8.5zm0 64h80.5v16.5h-80.5zm16-48h40.5v16.5h-40.5zm56-16h8.5v16.5h-8.5zm0-16h32.5v16.5h-32.5zm0 64h32.5v16.5h-32.5zm24-80h8.5v16.5h-8.5zm0 64h8.5v16.5h-8.5zm48 32h48.5v16.5h-48.5zm40-32h8.5v32.5h-8.5zm0-16h16.5v16.5h-16.5zm24 48h48.5v16.5h-48.5zm40-80h8.5v80.5h-8.5zm48 16h16.5v16.5h-16.5zm24 48h8.5v16.5h-8.5zm8-80h8.5v16.5h-8.5zm8 96h48.5v16.5h-48.5zm40-16h24.5v16.5h-24.5zm16-32h8.5v32.5h-8.5zm0-16h32.5v16.5h-32.5zm24-32h8.5v32.5h-8.5zm48 96h88.5v16.5h-88.5zm40-48h48.5v16.5h-48.5zm40-48h8.5v48.5h-8.5zm0 80h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff004d" d="M152 40h24.5v32.5h-24.5zm0 32h64.5v16.5h-64.5zm0-48h88.5v16.5h-88.5zm40 80h24.5v16.5h-24.5zm8-16h40.5v16.5h-40.5z"/>
+<path class="b" color="#ffa300" d="M280 56h48.5v16.5h-48.5zm0 32h48.5v32.5h-48.5zm0-16h112.5v16.5h-112.5zm24-32h24.5v16.5h-24.5zm0-16h64.5v16.5h-64.5zm40 16h24.5v16.5h-24.5zm0 16h48.5v16.5h-48.5zm0 32h48.5v32.5h-48.5z"/>
+<path class="b" color="#ffec27" d="M432 24h40.5v32.5h-40.5zm16 32h24.5v16.5h-24.5zm8 16h80.5v32.5h-80.5zm16 32h48.5v16.5h-48.5zm48-48h24.5v16.5h-24.5zm0-32h40.5v32.5h-40.5z"/>
+<path class="b" color="#00e436" d="M600 120h88.5v8.5h-88.5zm48-80h40.5v8.5h-40.5zm0 24h40.5v8.5h-40.5zm0 48h40.5v8.5h-40.5z"/>
+<path class="b" color="#ff004d" d="M136 48h16.5v16.5h-16.5zm0 64h56.5v8.5h-56.5zm0 8h80.5v8.5h-80.5zm40-56h40.5v8.5h-40.5zm0-24h64.5v8.5h-64.5zm40 64h24.5v8.5h-24.5z"/>
+<path class="b" color="#ffa300" d="M280 48h24.5v8.5h-24.5zm0 72h48.5v8.5h-48.5zm48-80h16.5v8.5h-16.5zm0 24h16.5v8.5h-16.5zm16 56h48.5v8.5h-48.5zm24-72h24.5v8.5h-24.5z"/>
+<path class="b" color="#ffec27" d="M432 56h16.5v8.5h-16.5zm24 48h16.5v8.5h-16.5zm16-40h48.5v8.5h-48.5zm0 56h48.5v8.5h-48.5zm48-16h16.5v8.5h-16.5zm24-48h16.5v8.5h-16.5z"/>
+<rect x=".5" y=".5" width="815" height="175" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

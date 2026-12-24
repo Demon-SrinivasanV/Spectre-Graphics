@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1216 176" width="1216" height="176" fill="currentColor">
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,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)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<text color="#5a5f7a" x="824 856 920 952 984 1048 1080" y="37">#######</text><text color="#5a5f7a" x="824 856 920 952 984 1048 1080" y="53">#######</text><text color="#5a5f7a" x="824 856 920 952 984 1048 1080" y="69">#######</text><text color="#5a5f7a" x="824 856 920 952 984 1048 1080" y="85">#######</text>
+<text color="#6a0f1a" x="624" y="69">)</text>
+<text color="#6f101b" x="608" y="37">_</text>
+<text color="#72101c" x="600" y="37">o</text>
+<text color="#75111c" x="592" y="37">_</text>
+<text color="#77121d" x="584" y="37">o</text>
+<text color="#7a121d" x="576" y="37">_</text>
+<text color="#7d131e" x="568" y="37">o</text>
+<text color="#7f131e" x="560" y="37">_</text>
+<text color="#8a88a8" x="328 336 344 352 360 368 936 944 952 960 968" y="165">guitarpiano</text>
+<text color="#8d1621" x="520" y="69">_</text>
+<text color="#901622" x="512" y="69">_</text>
+<text color="#931722" x="504" y="69">_</text>
+<text color="#961723" x="496" y="69">_</text>
+<text color="#981723" x="488" y="69">_</text>
+<text color="#9b1824" x="480" y="69">_</text>
+<text color="#9e1924" x="472" y="69">_</text>
+<text color="#a11925" x="464" y="69">_</text>
+<text color="#a41925" x="456" y="69">_</text>
+<text color="#a71a26" x="448" y="69">_</text>
+<text color="#a91b26" x="440" y="69">_</text>
+<text color="#ac1b27" x="432" y="69">_</text>
+<text color="#af1c28" x="424" y="69">_</text>
+<text color="#af824a" x="520" y="101">~</text>
+<text color="#b07a3f" x="800 808 816 824 832 840 848 856 864 872 880 888 896 904 912 920 928 936 944 952 960 968 976 984 992 1000 1008 1016 1024 1032 1040 1048 1056 1064 1072 1080 1088 1096 1104 1112 1120" y="21">_________________________________________</text><text color="#b07a3f" x="792 816 832 848 864 888 912 928 944 960 976 992 1016 1040 1056 1072 1088 1112" y="37">||||||||||||||||||</text>
+<text color="#b1844c" x="512" y="101">~</text>
+<text color="#b21c28" x="416" y="69">_</text>
+<text color="#b3864e" x="504 504" y="85 101">|~</text>
+<text color="#b51d29" x="408" y="69">_</text>
+<text color="#b58850" x="496" y="101">~</text>
+<text color="#b68a52" x="488" y="101">~</text>
+<text color="#b81d29" x="400" y="69">_</text>
+<text color="#b88c54" x="480" y="101">~</text>
+<text color="#ba8f56" x="472 472" y="85 101">|~</text>
+<text color="#bb1e2a" x="392" y="69">_</text>
+<text color="#bc9158" x="464" y="101">~</text>
+<text color="#be1e2a" x="384" y="69">_</text>
+<text color="#be935a" x="456" y="101">~</text>
+<text color="#c01f2b" x="376" y="69">_</text>
+<text color="#c0955d" x="448" y="101">~</text>
+<text color="#c1975f" x="440 440" y="85 101">|~</text>
+<text color="#c39961" x="432" y="101">~</text>
+<text color="#c41f2b" x="368" y="69">_</text>
+<text color="#c59b63" x="424" y="101">~</text>
+<text color="#c7202c" x="360" y="69">_</text>
+<text color="#c79d65" x="416" y="101">~</text>
+<text color="#c9222d" x="352" y="69">_</text>
+<text color="#c99f67" x="408 408" y="85 101">|~</text>
+<text color="#ca242e" x="344" y="69">_</text>
+<text color="#caa169" x="400" y="101">~</text>
+<text color="#cbd3e9" x="792 800 808 816 824 832 840 848 856 864 872 880 888 896 904 912 920 928 936 944 952 960 968 976 984 992 1000 1008 1016 1024 1032 1040 1048 1056 1064 1072 1080 1088 1096 1104 1112" y="149">|___|___|___|___|___|___|___|___|___|___|</text>
+<text color="#cc2830" x="336" y="69">_</text>
+<text color="#cca46b" x="392" y="101">~</text>
+<text color="#ce2a31" x="328" y="69">_</text>
+<text color="#cea66d" x="384" y="101">~</text>
+<text color="#cf2d32" x="320" y="69">_</text>
+<text color="#cf922b" x="552 560 568 576 584 592 600 608" y="117">`-o-o-o'</text>
+<text color="#d0a86f" x="376" y="101">~</text>
+<text color="#d12f33" x="312" y="69">_</text>
+<text color="#d1d8ec" x="792 824 856 888 920 952 984 1016 1048 1080 1112" y="133">|||||||||||</text>
+<text color="#d2aa71" x="368 368" y="85 101">|~</text>
+<text color="#d33235" x="304" y="69">_</text>
+<text color="#d43436" x="296" y="69">_</text>
+<text color="#d4ac73" x="360" y="101">~</text>
+<text color="#d63738" x="288" y="69">_</text>
+<text color="#d6ae75" x="352" y="101">~</text>
+<text color="#d7b177" x="344" y="101">~</text>
+<text color="#d7ddef" x="792 824 856 888 920 952 984 1016 1048 1080 1112" y="117">|||||||||||</text>
+<text color="#d83939" x="280" y="69">_</text>
+<text color="#d93b3a" x="272" y="69">_</text>
+<text color="#d9b379" x="336" y="101">~</text>
+<text color="#daa344" x="528 536 544 608" y="101">~~\/</text>
+<text color="#db3d3c" x="264 264" y="69 101">_~</text>
+<text color="#dbb57b" x="328 328" y="85 101">|~</text>
+<text color="#dd403d" x="256 256" y="69 101">_~</text>
+<text color="#ddb77d" x="320" y="101">~</text>
+<text color="#dde2f1" x="792 816 824 832 848 856 864 888 912 920 928 944 952 960 976 984 992 1016 1040 1048 1056 1072 1080 1088 1112" y="101">|'-''-'|'-''-''-'|'-''-'|</text>
+<text color="#de423e" x="248 248 248" y="69 85 101">\|/</text>
+<text color="#dfb980" x="312" y="101">~</text>
+<text color="#e04440" x="240 240" y="53 117">.'</text>
+<text color="#e1bb82" x="304" y="101">~</text>
+<text color="#e24641" x="232 232" y="53 117">`.</text>
+<text color="#e2bd84" x="296" y="101">~</text>
+<text color="#e34842" x="224 224" y="37 133">_'</text>
+<text color="#e3e7f4" x="792 816 832 848 864 888 912 928 944 960 976 992 1016 1040 1056 1072 1088 1112" y="85">||||||||||||||||||</text>
+<text color="#e4b459" x="528 560 576 592 616" y="85">|===/</text>
+<text color="#e4c086" x="288 288" y="85 101">|~</text>
+<text color="#e54a44" x="216 216 216" y="37 85 133">.|-</text>
+<text color="#e6c288" x="280" y="101">~</text>
+<text color="#e74d45" x="208 208 208 208" y="37 69 101 133">-\/.</text>
+<text color="#e84e47" x="200 200 200 200 200" y="37 53 85 117 133">`.]'_</text>
+<text color="#e8c48a" x="272" y="101">~</text>
+<text color="#e9edf6" x="792 816 832 848 864 888 912 928 944 960 976 992 1016 1040 1056 1072 1088 1112" y="69">||||||||||||||||||</text>
+<text color="#ea5148" x="192 192 192 192" y="21 53 117 149">_--'</text>
+<text color="#eb5249" x="184 184 184 184" y="21 53 117 149">.--.</text>
+<text color="#ed544b" x="176 176 176 176" y="21 53 117 149">---_</text>
+<text color="#ef574c" x="168 168 168 168 168" y="21 53 85 117 149">-.[`_</text>
+<text color="#efc66d" x="528 536 544 568 584 600" y="69">__/===</text>
+<text color="#eff2f9" x="792 816 832 848 864 888 912 928 944 960 976 992 1016 1040 1056 1072 1088 1112" y="53">||||||||||||||||||</text>
+<text color="#f0584d" x="160 160 160 160" y="21 69 101 149">-/\_</text>
+<text color="#f0f0f8" x="176 184 192 256 264 272 280 296 304 312 320 336 344 352 360 376 384 392 400 416 424 432 448 456 464 480 488 496 512 520" y="85">==============================</text>
+<text color="#f25a4f" x="152 152 152" y="21 85 149">.|.</text>
+<text color="#f45d50" x="144 144" y="21 149">_-</text>
+<text color="#f55e52" x="136 136" y="21 149">_-</text>
+<text color="#f76053" x="128 128" y="21 149">_`</text>
+<text color="#f86254" x="120 120" y="37 133">'.</text>
+<text color="#fa6456" x="112 112" y="37 133">--</text>
+<text color="#fad780" x="552 616" y="53">/\</text>
+<text color="#fc6657" x="104 104" y="37 133">.`</text>
+<text color="#fd6859" x="96 96" y="53 117">/\</text>
+<text color="#ff6a5a" x="88 88 88" y="69 85 101">|||</text>
+<text color="#ffe08a" x="128 120 128" y="53 85 117">oOo</text>
+<rect x=".5" y=".5" width="1215" height="175" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

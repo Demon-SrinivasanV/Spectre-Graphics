@@ -1,0 +1,17 @@
+title: Dice
+group: objects
+base #ffffff,#c8ccd8 vertical
+body #3a3f54,#262a3a vertical
+charsin 0 0 60 14 "o" #ff4a5a
+---
+           .-----------.
+          /  o      o /|        ________
+         /     o     / |       /\   o   \
+        /  o      o /  |      /  \       \
+       .-----------.  o|     / o  \   o   \
+       |  o     o  |   |    /    o \_______\
+       |           |o  |    \  o   /  o  o /
+       |     o     |   /     \    /       /
+       |           |  /       \  /  o  o /
+       |  o     o  | /         \/_______/
+       '-----------'

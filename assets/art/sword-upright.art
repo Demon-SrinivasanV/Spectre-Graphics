@@ -1,0 +1,27 @@
+title: Excalibur
+group: fantasy
+base #ffffff,#b8d4ff,#7fa0d8 vertical
+rect 0 12 24 3 #ffe08a,#c98a1c horizontal
+rect 8 15 8 5 #b0522e,#6a2a14 vertical
+charsin 0 12 24 9 "@" #ff3c5a
+---
+           /\
+          /  \
+          |  |
+          | ||
+          | ||
+          | ||
+          | ||
+          | ||
+          | ||
+          | ||
+          | ||
+          | ||
+   .------'  '------.
+   |@  ===  @  === @|
+   '------.  .------'
+          |//|
+          |//|
+          |//|
+          |//|
+          (@@)

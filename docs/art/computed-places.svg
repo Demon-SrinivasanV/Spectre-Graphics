@@ -1,0 +1,548 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 240" width="1040" height="240" fill="currentColor">
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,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)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.b{shape-rendering:crispEdges}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path class="b" color="#0c0b18" d="M16 168h56.5v16.5h-56.5zm0-32h72.5v32.5h-72.5zm0 48h72.5v32.5h-72.5zm64-16h8.5v16.5h-8.5zm24 16h8.5v16.5h-8.5zm0-32h48.5v16.5h-48.5zm0 16h112.5v16.5h-112.5zm0 32h112.5v16.5h-112.5zm16-16h96.5v16.5h-96.5zm40-32h24.5v16.5h-24.5zm32 0h24.5v16.5h-24.5zm40-16h8.5v16.5h-8.5zm0 48h24.5v16.5h-24.5zm0-32h88.5v32.5h-88.5zm0 48h88.5v16.5h-88.5zm16-64h24.5v16.5h-24.5zm16 48h8.5v16.5h-8.5zm8-80h8.5v32.5h-8.5zm8 32h8.5v16.5h-8.5zm0 48h40.5v16.5h-40.5zm16-48h24.5v16.5h-24.5z"/>
+<path class="b" color="#0d0d28" d="M16 24h320.5v16.5h-320.5z"/>
+<path class="b" color="#13052a" d="M696 8h256.5v16.5h-256.5zm264 0h56.5v16.5h-56.5z"/>
+<path class="b" color="#14062a" d="M696 184h8.5v16.5h-8.5zm0 16h152.5v16.5h-152.5zm40-16h112.5v16.5h-112.5zm128 0h112.5v16.5h-112.5zm0 16h152.5v16.5h-152.5zm144-16h8.5v16.5h-8.5z"/>
+<path class="b" color="#150d1f" d="M352 168h8.5v16.5h-8.5zm0 16h272.5v16.5h-272.5zm0 16h320.5v16.5h-320.5zm64-32h24.5v16.5h-24.5zm128 0h24.5v16.5h-24.5zm96 16h32.5v16.5h-32.5z"/>
+<path class="b" color="#160f2c" d="M16 40h128.5v16.5h-128.5zm136 0h184.5v16.5h-184.5z"/>
+<path class="b" color="#180f21" d="M440 168h8.5v16.5h-8.5z"/>
+<path class="b" color="#190a31" d="M712 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#1b0a34" d="M696 120h16.5v16.5h-16.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#1b1122" d="M360 168h8.5v16.5h-8.5zm264 16h8.5v16.5h-8.5z"/>
+<path class="b" color="#1c0832" d="M696 24h120.5v16.5h-120.5zm200 0h120.5v16.5h-120.5z"/>
+<path class="b" color="#1d1223" d="M536 168h8.5v16.5h-8.5z"/>
+<path class="b" color="#1d1230" d="M72 56h72.5v16.5h-72.5zm80 0h16.5v16.5h-16.5zm88 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#1f0831" d="M696 168h48.5v16.5h-48.5zm72 0h80.5v16.5h-80.5zm96 0h80.5v16.5h-80.5zm104 0h48.5v16.5h-48.5z"/>
+<path class="b" color="#1f0b39" d="M728 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#1f0b3a" d="M1008 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#1f1a38" d="M80 120h8.5v16.5h-8.5zm8 32h16.5v64.5h-16.5zm0-16h64.5v16.5h-64.5zm8-16h56.5v16.5h-56.5zm64 0h8.5v16.5h-8.5zm0 16h64.5v16.5h-64.5zm16-16h64.5v16.5h-64.5zm24-16h40.5v16.5h-40.5zm16-16h8.5v16.5h-8.5zm0 96h8.5v16.5h-8.5zm0-32h16.5v32.5h-16.5zm0 48h16.5v16.5h-16.5zm32-80h24.5v16.5h-24.5zm32 0h24.5v16.5h-24.5zm40 48h16.5v48.5h-16.5zm8-16h8.5v16.5h-8.5z"/>
+<path class="b" color="#201425" d="M368 168h8.5v16.5h-8.5zm200 0h32.5v16.5h-32.5zm64 16h8.5v16.5h-8.5z"/>
+<path class="b" color="#221526" d="M408 168h8.5v16.5h-8.5zm192 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#240d41" d="M1000 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#240d42" d="M736 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#250b3b" d="M696 40h104.5v16.5h-104.5zm216 0h104.5v16.5h-104.5z"/>
+<path class="b" color="#250d43" d="M984 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#251435" d="M72 72h96.5v16.5h-96.5zm168 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#260d44" d="M968 120h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#270a33" d="M704 184h8.5v16.5h-8.5zm296 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#270d45" d="M976 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#2b1b2c" d="M376 168h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#2e1739" d="M112 88h24.5v16.5h-24.5zm32 0h24.5v16.5h-24.5zm96 0h40.5v16.5h-40.5zm48 0h40.5v16.5h-40.5z"/>
+<path class="b" color="#2e1c2e" d="M384 168h8.5v16.5h-8.5z"/>
+<path class="b" color="#2f0d43" d="M696 56h96.5v16.5h-96.5zm224 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#301d2f" d="M448 168h8.5v16.5h-8.5zm160 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#311e30" d="M528 168h8.5v16.5h-8.5zm136 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#331f31" d="M392 168h8.5v16.5h-8.5z"/>
+<path class="b" color="#340d3a" d="M728 184h8.5v16.5h-8.5zm248 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#34104d" d="M712 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#342032" d="M360 152h32.5v16.5h-32.5zm96 16h72.5v16.5h-72.5zm96-16h32.5v16.5h-32.5zm64 16h48.5v16.5h-48.5z"/>
+<path class="b" color="#35114e" d="M960 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#35193d" d="M112 104h24.5v16.5h-24.5zm32 0h24.5v16.5h-24.5zm96 0h32.5v16.5h-32.5zm48 0h40.5v16.5h-40.5z"/>
+<path class="b" color="#38104c" d="M696 72h32.5v16.5h-32.5zm40 0h56.5v16.5h-56.5zm184 0h72.5v16.5h-72.5zm80 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#3a2435" d="M352 152h8.5v16.5h-8.5zm40 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#3a2a58" d="M16 56h56.5v32.5h-56.5zm0 64h64.5v16.5h-64.5zm0-32h96.5v32.5h-96.5zm120 0h8.5v32.5h-8.5zm16 48h8.5v16.5h-8.5zm16-48h24.5v16.5h-24.5zm0 16h32.5v16.5h-32.5zm0-48h72.5v32.5h-72.5zm32 32h16.5v16.5h-16.5zm24 0h16.5v16.5h-16.5zm16 32h8.5v16.5h-8.5zm40-32h8.5v32.5h-8.5zm24 32h32.5v16.5h-32.5zm16 16h16.5v16.5h-16.5zm8-48h8.5v32.5h-8.5z"/>
+<path class="b" color="#3d1253" d="M696 104h16.5v16.5h-16.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#3d2736" d="M520 152h16.5v16.5h-16.5z"/>
+<path class="b" color="#402837" d="M536 152h16.5v16.5h-16.5z"/>
+<path class="b" color="#411356" d="M744 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#421354" d="M696 88h96.5v16.5h-96.5zm224 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#453735" d="M816 24h8.5v16.5h-8.5zm72 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#491248" d="M744 168h8.5v16.5h-8.5zm216 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#49155b" d="M728 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#4a2f3c" d="M584 152h8.5v16.5h-8.5zm72 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#4b155c" d="M736 104h56.5v16.5h-56.5zm184 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#4c313d" d="M632 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#4f2763" d="M352 8h48.5v16.5h-48.5zm184 0h136.5v16.5h-136.5z"/>
+<path class="b" color="#501761" d="M952 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#502763" d="M528 8h8.5v16.5h-8.5z"/>
+<path class="b" color="#502863" d="M400 8h32.5v16.5h-32.5zm96 0h32.5v16.5h-32.5z"/>
+<path class="b" color="#512864" d="M432 8h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#512964" d="M440 8h48.5v16.5h-48.5z"/>
+<path class="b" color="#513440" d="M400 152h8.5v16.5h-8.5zm248 0h8.5v16.5h-8.5zm16 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#521555" d="M696 136h16.5v16.5h-16.5zm24 0h16.5v16.5h-16.5zm24 0h24.5v16.5h-24.5zm32 0h16.5v16.5h-16.5zm24 0h24.5v16.5h-24.5zm32 0h16.5v16.5h-16.5zm32 0h16.5v16.5h-16.5zm24 0h24.5v16.5h-24.5zm32 0h16.5v16.5h-16.5zm24 0h24.5v16.5h-24.5zm32 0h16.5v16.5h-16.5zm24 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#521763" d="M752 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#533641" d="M408 152h8.5v16.5h-8.5zm16 0h24.5v16.5h-24.5z"/>
+<path class="b" color="#541557" d="M848 136h16.5v16.5h-16.5z"/>
+<path class="b" color="#541865" d="M760 120h40.5v16.5h-40.5zm152 0h40.5v16.5h-40.5z"/>
+<path class="b" color="#553742" d="M640 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#571658" d="M792 136h8.5v16.5h-8.5zm120 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#571659" d="M712 136h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5zm32 0h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5zm32 0h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#573843" d="M480 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#593a44" d="M416 152h8.5v16.5h-8.5zm72 0h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5zm112 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#5b3b45" d="M376 136h56.5v16.5h-56.5zm72 16h32.5v16.5h-32.5zm16-16h16.5v16.5h-16.5zm32 16h16.5v16.5h-16.5zm0-16h176.5v16.5h-176.5zm96 16h32.5v16.5h-32.5zm32-32h8.5v16.5h-8.5z"/>
+<path class="b" color="#5f3e46" d="M456 136h8.5v16.5h-8.5zm24 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#62195b" d="M752 168h8.5v16.5h-8.5zm200 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#624148" d="M368 136h8.5v16.5h-8.5z"/>
+<path class="b" color="#65434b" d="M632 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#664349" d="M432 136h8.5v16.5h-8.5zm144-16h8.5v16.5h-8.5z"/>
+<path class="b" color="#69464a" d="M584 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#6c1b62" d="M760 168h8.5v16.5h-8.5zm184 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#6d1b62" d="M720 184h8.5v16.5h-8.5zm264 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#6f4b4d" d="M448 136h8.5v16.5h-8.5zm120-16h8.5v16.5h-8.5zm48 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#701c64" d="M704 152h16.5v16.5h-16.5zm56 0h24.5v16.5h-24.5zm48 0h40.5v16.5h-40.5zm56 0h40.5v16.5h-40.5zm64 0h24.5v16.5h-24.5zm64 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#711c64" d="M712 184h8.5v16.5h-8.5zm280 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#711c65" d="M848 168h16.5v16.5h-16.5z"/>
+<path class="b" color="#721c65" d="M728 152h8.5v16.5h-8.5zm248 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#72603f" d="M152 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#726a50" d="M192 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#73553e" d="M800 40h8.5v16.5h-8.5zm104 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#751d67" d="M752 152h8.5v16.5h-8.5zm200 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#75504f" d="M352 136h16.5v16.5h-16.5zm88 0h8.5v16.5h-8.5zm152-16h16.5v16.5h-16.5z"/>
+<path class="b" color="#761d69" d="M848 184h16.5v16.5h-16.5z"/>
+<path class="b" color="#7b5451" d="M608 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#7c1f6e" d="M848 200h16.5v16.5h-16.5z"/>
+<path class="b" color="#7d1f6d" d="M744 152h8.5v16.5h-8.5zm216 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#812071" d="M696 152h8.5v16.5h-8.5zm312 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#822071" d="M792 152h8.5v16.5h-8.5zm120 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#832073" d="M800 152h8.5v16.5h-8.5zm104 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#83336e" d="M352 24h24.5v16.5h-24.5zm200 0h120.5v16.5h-120.5z"/>
+<path class="b" color="#835a55" d="M520 120h8.5v16.5h-8.5zm40 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#842173" d="M736 152h8.5v16.5h-8.5zm232 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#84336e" d="M376 24h16.5v16.5h-16.5zm168 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#84346e" d="M392 24h8.5v16.5h-8.5zm136 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#85346f" d="M400 24h16.5v16.5h-16.5zm112 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#855e5c" d="M392 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#86356f" d="M416 24h16.5v16.5h-16.5zm88 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#872175" d="M720 152h8.5v16.5h-8.5zm64 0h8.5v16.5h-8.5zm136 0h8.5v16.5h-8.5zm64 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#87356f" d="M496 24h8.5v16.5h-8.5z"/>
+<path class="b" color="#873670" d="M432 24h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#883670" d="M440 24h8.5v16.5h-8.5zm40 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#883770" d="M448 24h32.5v16.5h-32.5z"/>
+<path class="b" color="#885e57" d="M528 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#8b6058" d="M408 120h112.5v16.5h-112.5zm24-16h32.5v16.5h-32.5zm104 16h24.5v16.5h-24.5zm40-16h24.5v16.5h-24.5z"/>
+<path class="b" color="#8c2379" d="M848 152h16.5v16.5h-16.5z"/>
+<path class="b" color="#8e645d" d="M400 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#926862" d="M640 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#933468" d="M800 120h8.5v16.5h-8.5zm104 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#93675f" d="M568 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#9b6e65" d="M464 104h8.5v16.5h-8.5zm136 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#9e726d" d="M384 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#a06c44" d="M792 56h8.5v16.5h-8.5zm120 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#a2746b" d="M424 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#a37bb7" d="M992 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#a6776d" d="M560 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#a7475e" d="M792 104h8.5v16.5h-8.5zm120 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#a97a70" d="M352 120h16.5v16.5h-16.5zm120-16h8.5v16.5h-8.5z"/>
+<path class="b" color="#b7792b" d="M88 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#b77e34" d="M224 136h8.5v16.5h-8.5z"/>
+<path class="b" color="#b7833b" d="M168 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#b78478" d="M368 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#b78845" d="M224 184h8.5v16.5h-8.5z"/>
+<path class="b" color="#b78c4b" d="M320 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#ba3978" d="M352 40h16.5v16.5h-16.5zm216 0h104.5v16.5h-104.5z"/>
+<path class="b" color="#ba8672" d="M648 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#bb3978" d="M560 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#bb3a78" d="M368 40h16.5v16.5h-16.5zm176 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#bc3b78" d="M384 40h8.5v16.5h-8.5zm152 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#bd3b79" d="M392 40h8.5v16.5h-8.5zm136 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#bd897b" d="M552 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#be3c79" d="M400 40h8.5v16.5h-8.5zm120 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#be446b" d="M808 120h96.5v16.5h-96.5z"/>
+<path class="b" color="#be8978" d="M440 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#bf3d79" d="M408 40h8.5v16.5h-8.5zm104 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#c03e7a" d="M416 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c08c7c" d="M376 120h8.5v16.5h-8.5z"/>
+<path class="b" color="#c13e7a" d="M504 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c18b78" d="M608 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#c18b79" d="M416 104h8.5v16.5h-8.5zm32-16h8.5v16.5h-8.5zm32 16h8.5v16.5h-8.5z"/>
+<path class="b" color="#c18c7b" d="M528 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#c23f7b" d="M424 40h8.5v16.5h-8.5zm72 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#c3407b" d="M432 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c4417b" d="M488 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c48e79" d="M656 120h16.5v16.5h-16.5z"/>
+<path class="b" color="#c48e7c" d="M544 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#c48e7e" d="M536 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#c5417c" d="M440 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c5427c" d="M480 40h8.5v16.5h-8.5z"/>
+<path class="b" color="#c58c6c" d="M352 104h56.5v16.5h-56.5zm0-16h80.5v16.5h-80.5zm280 16h24.5v16.5h-24.5z"/>
+<path class="b" color="#c58c6e" d="M408 104h8.5v16.5h-8.5zm48-16h8.5v16.5h-8.5zm168 16h8.5v16.5h-8.5z"/>
+<path class="b" color="#c58d71" d="M432 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#c58d72" d="M520 104h8.5v16.5h-8.5zm96 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#c6427c" d="M448 40h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#c6437d" d="M456 40h16.5v16.5h-16.5z"/>
+<path class="b" color="#c98f6f" d="M656 104h16.5v16.5h-16.5z"/>
+<path class="b" color="#c99074" d="M488 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#caae4a" d="M824 24h8.5v16.5h-8.5zm56 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#d49979" d="M464 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#d65674" d="M576 56h96.5v16.5h-96.5z"/>
+<path class="b" color="#d75674" d="M352 56h8.5v16.5h-8.5zm216 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#d75774" d="M360 56h8.5v16.5h-8.5zm200 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#d85774" d="M368 56h8.5v16.5h-8.5zm184 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#d85875" d="M376 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#d89c7b" d="M512 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#d95875" d="M544 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#da5975" d="M384 56h8.5v16.5h-8.5zm152 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#db5a76" d="M392 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#dc5a76" d="M528 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#dd5b76" d="M400 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#de5c76" d="M520 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#df734a" d="M792 88h128.5v16.5h-128.5z"/>
+<path class="b" color="#dfa281" d="M496 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#e05d77" d="M408 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#e05e78" d="M512 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#e06260" d="M800 104h40.5v16.5h-40.5zm48 0h64.5v16.5h-64.5z"/>
+<path class="b" color="#e36079" d="M416 56h8.5v16.5h-8.5zm88 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#e3a584" d="M504 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#e6627a" d="M424 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#e6637a" d="M496 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#e6a887" d="M424 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#e87567" d="M584 72h88.5v16.5h-88.5z"/>
+<path class="b" color="#e8dafe" d="M952 8h8.5v16.5h-8.5z"/>
+<path class="b" color="#e97567" d="M576 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#e97667" d="M568 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ea657b" d="M432 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#ea657c" d="M488 56h8.5v16.5h-8.5z"/>
+<path class="b" color="#ea7667" d="M360 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ea7668" d="M560 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#eaad88" d="M472 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#eb7768" d="M552 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#eb806f" d="M352 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ec7869" d="M544 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ec8170" d="M368 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ed687d" d="M440 56h8.5v16.5h-8.5zm40 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#ee7a69" d="M536 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f06a7e" d="M448 56h8.5v16.5h-8.5zm24 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#f08b77" d="M376 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f16b7f" d="M456 56h16.5v16.5h-16.5z"/>
+<path class="b" color="#f17c6b" d="M528 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f18c77" d="M384 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f38d78" d="M392 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f4ccff" d="M728 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f57f6c" d="M520 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f58f79" d="M400 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f7ae8e" d="M432 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f7c14d" d="M808 40h8.5v16.5h-8.5zm88 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#f7d755" d="M832 24h8.5v16.5h-8.5zm40 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#f9836e" d="M512 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#f9917a" d="M408 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#fa8597" d="M840 104h8.5v16.5h-8.5z"/>
+<path class="b" color="#fa9252" d="M592 88h32.5v16.5h-32.5zm48 0h32.5v16.5h-32.5z"/>
+<path class="b" color="#fa975e" d="M632 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fa9a64" d="M624 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fb9252" d="M584 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fb9352" d="M576 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fc9352" d="M568 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fc9b64" d="M560 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fca88b" d="M416 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcaa40" d="M272 184h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcab41" d="M184 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcc269" d="M152 152h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcc36b" d="M240 136h8.5v16.5h-8.5z"/>
+<path class="b" color="#fccb7b" d="M72 168h8.5v16.5h-8.5z"/>
+<path class="b" color="#fccf81" d="M112 184h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcd68f" d="M256 184h8.5v16.5h-8.5z"/>
+<path class="b" color="#fcdf9e" d="M272 136h8.5v16.5h-8.5z"/>
+<path class="b" color="#fce6ab" d="M288 136h8.5v16.5h-8.5z"/>
+<path class="b" color="#fd8771" d="M504 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#fda16f" d="M552 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#fe995a" d="M544 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff8d74" d="M496 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff9477" d="M488 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff993f" d="M792 72h128.5v16.5h-128.5z"/>
+<path class="b" color="#f95" d="M536 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff9b7b" d="M480 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff9c57" d="M528 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ff9e7f" d="M440 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa07d" d="M448 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa15a" d="M520 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa17e" d="M472 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa37f" d="M456 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa47f" d="M464 72h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffa75d" d="M512 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffb062" d="M504 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffb147" d="M800 56h112.5v16.5h-112.5z"/>
+<path class="b" color="#ffbc68" d="M496 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffc74f" d="M816 40h80.5v16.5h-80.5z"/>
+<path class="b" color="#ffcb70" d="M488 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffd081" d="M480 88h8.5v16.5h-8.5z"/>
+<path class="b" color="#ffde57" d="M840 24h32.5v16.5h-32.5z"/>
+<path class="b" color="#fff4d0" d="M144 40h8.5v32.5h-8.5z"/>
+<path class="b" color="#0a0c26" d="M16 24h320.5v8.5h-320.5z"/>
+<path class="b" color="#0c0b18" d="M72 168h8.5v8.5h-8.5zm40 16h8.5v8.5h-8.5zm40-32h8.5v8.5h-8.5zm32 0h8.5v8.5h-8.5zm56-16h8.5v8.5h-8.5zm16 48h8.5v8.5h-8.5zm16-48h8.5v8.5h-8.5zm0 48h8.5v8.5h-8.5zm16-48h8.5v8.5h-8.5z"/>
+<path class="b" color="#0e0426" d="M696 8h320.5v8.5h-320.5z"/>
+<path class="b" color="#110e2a" d="M16 40h16.5v8.5h-16.5zm24 0h40.5v8.5h-40.5zm48 0h248.5v8.5h-248.5z"/>
+<path class="b" color="#14062a" d="M704 184h24.5v8.5h-24.5zm16-16h48.5v8.5h-48.5zm72 0h56.5v8.5h-56.5zm72 0h56.5v8.5h-56.5zm80 0h48.5v8.5h-48.5zm40 16h24.5v8.5h-24.5z"/>
+<path class="b" color="#17072e" d="M696 24h144.5v8.5h-144.5zm176 0h16.5v8.5h-16.5zm24 0h120.5v8.5h-120.5z"/>
+<path class="b" color="#180f21" d="M448 184h8.5v8.5h-8.5zm160 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#19102e" d="M16 56h120.5v8.5h-120.5zm136 0h184.5v8.5h-184.5z"/>
+<path class="b" color="#1c0830" d="M744 152h8.5v8.5h-8.5zm48 0h8.5v8.5h-8.5zm40 0h16.5v8.5h-16.5zm32 0h16.5v8.5h-16.5zm48 0h8.5v8.5h-8.5zm48 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#1d0830" d="M824 152h8.5v8.5h-8.5zm56 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#1d1223" d="M552 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#1f1a38" d="M80 136h8.5v8.5h-8.5zm8-16h8.5v8.5h-8.5zm24 32h8.5v8.5h-8.5zm16 0h16.5v8.5h-16.5zm40-32h8.5v8.5h-8.5zm56 16h8.5v8.5h-8.5zm0 48h8.5v8.5h-8.5zm96-32h8.5v8.5h-8.5z"/>
+<path class="b" color="#210937" d="M696 40h112.5v8.5h-112.5zm208 0h112.5v8.5h-112.5z"/>
+<path class="b" color="#210c3c" d="M712 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#220c3f" d="M696 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#221333" d="M72 72h80.5v8.5h-80.5zm88 0h8.5v8.5h-8.5zm80 0h96.5v8.5h-96.5z"/>
+<path class="b" color="#221526" d="M432 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#230c3f" d="M704 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#230d3f" d="M720 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#241627" d="M656 184h8.5v8.5h-8.5z"/>
+<path class="b" color="#261728" d="M424 168h8.5v8.5h-8.5zm32 16h8.5v8.5h-8.5zm88-16h8.5v8.5h-8.5z"/>
+<path class="b" color="#290b36" d="M728 152h8.5v8.5h-8.5zm248 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#290e46" d="M728 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#291537" d="M72 88h96.5v8.5h-96.5zm168 0h96.5v8.5h-96.5z"/>
+<path class="b" color="#2a0b36" d="M800 152h8.5v8.5h-8.5zm104 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#2a0b37" d="M696 152h8.5v8.5h-8.5zm312 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#2a0c3f" d="M696 56h104.5v8.5h-104.5zm224 0h96.5v8.5h-96.5z"/>
+<path class="b" color="#2a0e47" d="M1008 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#2b0b38" d="M704 152h8.5v8.5h-8.5zm296 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#2b1b2c" d="M496 184h8.5v8.5h-8.5z"/>
+<path class="b" color="#2e1c2e" d="M352 168h8.5v8.5h-8.5zm112 16h8.5v8.5h-8.5zm96-16h8.5v8.5h-8.5zm56 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#2f0c3a" d="M784 152h8.5v8.5h-8.5zm136 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#301d2f" d="M440 168h8.5v8.5h-8.5zm80 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#31183b" d="M112 104h24.5v8.5h-24.5zm32 0h24.5v8.5h-24.5zm96 0h32.5v8.5h-32.5zm48 0h40.5v8.5h-40.5z"/>
+<path class="b" color="#311e30" d="M472 184h8.5v8.5h-8.5zm16 0h8.5v8.5h-8.5zm16 0h8.5v8.5h-8.5zm144 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#330d3d" d="M752 152h8.5v8.5h-8.5zm200 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#331f31" d="M416 168h8.5v8.5h-8.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#340d3d" d="M736 152h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5zm152 0h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#340f48" d="M696 72h96.5v8.5h-96.5zm224 0h96.5v8.5h-96.5z"/>
+<path class="b" color="#342032" d="M360 168h56.5v8.5h-56.5zm120 16h8.5v8.5h-8.5zm32 0h8.5v8.5h-8.5zm16-16h8.5v8.5h-8.5zm40 0h24.5v8.5h-24.5zm56 16h24.5v8.5h-24.5zm40-16h8.5v8.5h-8.5z"/>
+<path class="b" color="#361f5d" d="M352 8h48.5v8.5h-48.5zm176 0h144.5v8.5h-144.5z"/>
+<path class="b" color="#371f5d" d="M400 8h24.5v8.5h-24.5zm104 0h24.5v8.5h-24.5z"/>
+<path class="b" color="#37205d" d="M424 8h16.5v8.5h-16.5zm64 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#38205d" d="M440 8h48.5v8.5h-48.5z"/>
+<path class="b" color="#390e3d" d="M704 168h8.5v8.5h-8.5zm296 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3a0f40" d="M768 152h8.5v8.5h-8.5zm168 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3a2435" d="M488 168h8.5v8.5h-8.5zm136 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3a2a58" d="M16 136h64.5v8.5h-64.5zm136-16h8.5v8.5h-8.5zm40-32h8.5v8.5h-8.5zm8 16h16.5v8.5h-16.5zm24 0h16.5v8.5h-16.5zm24 16h24.5v8.5h-24.5zm32 0h24.5v8.5h-24.5z"/>
+<path class="b" color="#3c0f41" d="M760 152h8.5v8.5h-8.5zm184 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3d1043" d="M720 152h8.5v8.5h-8.5zm264 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3d1150" d="M696 88h96.5v8.5h-96.5zm224 0h96.5v8.5h-96.5z"/>
+<path class="b" color="#3d2736" d="M448 168h8.5v8.5h-8.5zm64 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3e1040" d="M696 168h8.5v8.5h-8.5zm312 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#3e1043" d="M712 152h8.5v8.5h-8.5zm280 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#401044" d="M816 152h8.5v8.5h-8.5zm72 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#402837" d="M464 168h16.5v8.5h-16.5zm104-16h8.5v8.5h-8.5zm48 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#431458" d="M1000 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#432a39" d="M376 152h8.5v8.5h-8.5zm80 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#414" d="M784 168h8.5v8.5h-8.5zm136 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#461458" d="M696 104h96.5v8.5h-96.5zm224 0h56.5v8.5h-56.5zm64 0h32.5v8.5h-32.5z"/>
+<path class="b" color="#482e3b" d="M368 152h8.5v8.5h-8.5zm192 0h8.5v8.5h-8.5zm16 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#49124a" d="M848 152h16.5v8.5h-16.5z"/>
+<path class="b" color="#49155c" d="M736 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#4a134a" d="M712 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4b1348" d="M712 168h8.5v8.5h-8.5zm280 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#4b134b" d="M696 136h16.5v8.5h-16.5zm24 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#4b134c" d="M808 152h8.5v8.5h-8.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#4b144d" d="M728 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4c144d" d="M1008 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4c165e" d="M984 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#4c313d" d="M592 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#4d1451" d="M736 136h8.5v8.5h-8.5zm264 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#4d1552" d="M968 136h8.5v8.5h-8.5zm16 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#4e1553" d="M976 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4e1554" d="M960 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4f1555" d="M744 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4f1557" d="M952 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#4f333f" d="M496 168h8.5v8.5h-8.5zm112 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#501558" d="M752 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#501659" d="M944 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#501661" d="M744 120h56.5v8.5h-56.5zm168 0h72.5v8.5h-72.5zm80 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#513440" d="M384 152h8.5v8.5h-8.5zm120 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#52144e" d="M744 184h8.5v8.5h-8.5zm216 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#533641" d="M600 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#57175f" d="M760 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#591861" d="M768 136h8.5v8.5h-8.5zm168 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#593a44" d="M360 152h8.5v8.5h-8.5zm192 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#5a1654" d="M728 184h8.5v8.5h-8.5zm248 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#5b3b45" d="M352 152h8.5v8.5h-8.5zm40 0h56.5v8.5h-56.5zm88 0h16.5v8.5h-16.5zm32 0h40.5v8.5h-40.5zm72 0h8.5v8.5h-8.5zm40 0h48.5v8.5h-48.5z"/>
+<path class="b" color="#5c1756" d="M776 168h8.5v8.5h-8.5zm152 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#5f1a67" d="M928 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#5f3e46" d="M528 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#60667f" d="M80 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#611a68" d="M776 136h16.5v8.5h-16.5zm144 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#624148" d="M544 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#65434b" d="M648 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#66195d" d="M704 200h8.5v8.5h-8.5zm296 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#671c6d" d="M792 136h8.5v8.5h-8.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#681a5e" d="M768 168h8.5v8.5h-8.5zm168 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#682d69" d="M352 24h32.5v8.5h-32.5zm192 0h128.5v8.5h-128.5z"/>
+<path class="b" color="#691c6f" d="M800 136h8.5v8.5h-8.5zm104 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#692d69" d="M384 24h8.5v8.5h-8.5zm152 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#692e69" d="M392 24h16.5v8.5h-16.5zm128 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#69464a" d="M408 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#6a2e69" d="M408 24h8.5v8.5h-8.5zm104 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6a2f6a" d="M416 24h16.5v8.5h-16.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6b2f6a" d="M432 24h8.5v8.5h-8.5zm56 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#6b306a" d="M440 24h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6c1b61" d="M848 168h16.5v8.5h-16.5z"/>
+<path class="b" color="#6c306a" d="M448 24h32.5v8.5h-32.5z"/>
+<path class="b" color="#6c494b" d="M376 136h8.5v8.5h-8.5zm136 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6d1b62" d="M736 184h8.5v8.5h-8.5zm232 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6f1c64" d="M696 200h8.5v8.5h-8.5zm312 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#6f4b4d" d="M472 136h8.5v8.5h-8.5zm64 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#724d1e" d="M40 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#725a3c" d="M808 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#726548" d="M224 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#731c67" d="M848 184h16.5v8.5h-16.5z"/>
+<path class="b" color="#734d4e" d="M416 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#75504f" d="M464 136h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#791e6b" d="M848 200h16.5v8.5h-16.5z"/>
+<path class="b" color="#7f5856" d="M656 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#81733b" d="M840 24h8.5v8.5h-8.5zm24 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#835a55" d="M496 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#865c56" d="M424 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#885e57" d="M368 136h8.5v8.5h-8.5zm112 0h8.5v8.5h-8.5z"/>
+<text color="#8a88a8" x="144 152 160 168 176 184 192 448 456 464 472 480 488 496 504 512 520 528 536 544 552 560 568 816 824 832 840 848 856 864 872 880" y="229">skylinesunset-mountainssynthwave</text>
+<path class="b" color="#8b6058" d="M352 136h16.5v8.5h-16.5zm80 0h32.5v8.5h-32.5zm56 0h8.5v8.5h-8.5zm72-16h48.5v8.5h-48.5z"/>
+<path class="b" color="#8f645b" d="M416 120h8.5v8.5h-8.5zm32-16h8.5v8.5h-8.5zm32 16h8.5v8.5h-8.5zm48 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#93675f" d="M608 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#966a63" d="M664 136h8.5v8.5h-8.5z"/>
+<path class="b" color="#9e3773" d="M352 40h16.5v8.5h-16.5zm208 0h112.5v8.5h-112.5z"/>
+<path class="b" color="#9f3773" d="M368 40h16.5v8.5h-16.5zm184 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#9f3873" d="M384 40h8.5v8.5h-8.5zm152 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#a03874" d="M392 40h8.5v8.5h-8.5zm136 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a13974" d="M400 40h16.5v8.5h-16.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a23974" d="M512 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#a23a75" d="M416 40h8.5v8.5h-8.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a2746b" d="M520 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#a33b75" d="M424 40h8.5v8.5h-8.5zm72 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a43b76" d="M432 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#a43c76" d="M488 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#a4aed8" d="M32 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#a53c76" d="M440 40h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a63d76" d="M448 40h8.5v8.5h-8.5zm24 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a63d77" d="M456 40h16.5v8.5h-16.5z"/>
+<path class="b" color="#a6776d" d="M488 120h8.5v8.5h-8.5zm128 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#a97a71" d="M624 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#a99844" d="M848 24h16.5v8.5h-16.5z"/>
+<path class="b" color="#b07f74" d="M432 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#b34565" d="M800 120h8.5v8.5h-8.5zm104 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#b38278" d="M512 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#b699a8" d="M896 40h8.5v8.5h-8.5z"/>
+<path class="b" color="#b78139" d="M104 152h8.5v8.5h-8.5z"/>
+<path class="b" color="#b78476" d="M456 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#b78478" d="M408 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#b78d4d" d="M224 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#b79052" d="M224 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#b79155" d="M120 152h8.5v8.5h-8.5z"/>
+<path class="b" color="#ba877a" d="M504 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#bd4966" d="M808 120h96.5v8.5h-96.5z"/>
+<path class="b" color="#bd897a" d="M496 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#be3c76" d="M808 136h8.5v8.5h-8.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#bf8a7a" d="M632 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#c38977" d="M576 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#c48d74" d="M464 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#c48d76" d="M392 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#c48e79" d="M400 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#c58c6c" d="M368 120h24.5v8.5h-24.5zm40-16h16.5v8.5h-16.5zm240 16h24.5v8.5h-24.5z"/>
+<path class="b" color="#c58c6e" d="M640 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#c58c6f" d="M472 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#c58d71" d="M360 120h8.5v8.5h-8.5z"/>
+<path class="b" color="#c58d72" d="M352 120h8.5v8.5h-8.5zm72-16h8.5v8.5h-8.5z"/>
+<path class="b" color="#c74077" d="M816 136h80.5v8.5h-80.5z"/>
+<path class="b" color="#c98f6f" d="M416 88h8.5v8.5h-8.5zm16 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#cc4479" d="M576 56h96.5v8.5h-96.5z"/>
+<path class="b" color="#ccaee1" d="M912 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#cd4479" d="M352 56h16.5v8.5h-16.5zm216 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#cd4579" d="M560 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#ce4579" d="M368 56h16.5v8.5h-16.5zm176 0h16.5v8.5h-16.5z"/>
+<path class="b" color="#ce8d73" d="M584 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#cf467a" d="M384 56h8.5v8.5h-8.5zm152 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#d0477a" d="M392 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#d1477a" d="M528 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#d2487b" d="M400 56h8.5v8.5h-8.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#d4497b" d="M408 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#d44a7b" d="M512 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#d49278" d="M592 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#d49979" d="M552 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#d64b7c" d="M416 56h8.5v8.5h-8.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#d84d7d" d="M424 56h8.5v8.5h-8.5zm72 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#da4f7e" d="M432 56h8.5v8.5h-8.5zm56 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#dc507f" d="M440 56h8.5v8.5h-8.5zm40 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#dc9f7e" d="M408 88h8.5v8.5h-8.5zm72 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#de517f" d="M448 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#de527f" d="M472 56h8.5v8.5h-8.5z"/>
+<path class="b" color="#de8f44" d="M792 72h8.5v8.5h-8.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#df5280" d="M456 56h16.5v8.5h-16.5z"/>
+<path class="b" color="#df666e" d="M576 72h96.5v8.5h-96.5z"/>
+<path class="b" color="#dfa384" d="M560 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#e0666e" d="M352 72h8.5v8.5h-8.5zm216 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#e0676e" d="M360 72h8.5v8.5h-8.5zm200 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#e1676f" d="M368 72h8.5v8.5h-8.5zm184 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#e2686f" d="M376 72h8.5v8.5h-8.5zm168 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#e2a082" d="M568 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#e3a584" d="M352 88h8.5v8.5h-8.5zm16 0h40.5v8.5h-40.5zm72 0h8.5v8.5h-8.5zm184 16h8.5v8.5h-8.5z"/>
+<path class="b" color="#e46970" d="M384 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#e46a70" d="M536 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#e66b70" d="M392 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#e66b71" d="M528 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#e6a887" d="M544 104h8.5v8.5h-8.5zm88 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#e86d72" d="M400 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#e96d72" d="M520 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#eaab89" d="M360 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ec7073" d="M408 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#ecdcff" d="M888 24h8.5v8.5h-8.5z"/>
+<path class="b" color="#ed7073" d="M512 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#ed9f71" d="M600 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#edac88" d="M616 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#efaf49" d="M800 56h8.5v8.5h-8.5zm104 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#f07355" d="M792 104h8.5v8.5h-8.5zm120 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#f07375" d="M416 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#f17475" d="M504 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#f1845e" d="M592 88h80.5v8.5h-80.5z"/>
+<path class="b" color="#f2845e" d="M584 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f2855e" d="M576 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f3855e" d="M568 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f4865e" d="M560 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f4af85" d="M536 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#f57777" d="M424 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#f5875f" d="M552 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f67877" d="M496 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#f6c4ff" d="M976 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#f7885f" d="M544 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f7ae84" d="M640 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#f7b088" d="M648 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#f7b48d" d="M448 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#f7cc51" d="M816 40h8.5v8.5h-8.5zm72 0h8.5v8.5h-8.5z"/>
+<path class="b" color="#f98a60" d="M536 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#fa7b79" d="M432 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fa7c79" d="M488 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fbad7e" d="M608 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#fbc687" d="M488 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#fc8d62" d="M528 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcac43" d="M184 184h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcac44" d="M168 184h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcb554" d="M200 184h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcb858" d="M72 152h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcc774" d="M256 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcd084" d="M128 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcd68e" d="M304 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcd791" d="M112 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#fcecb5" d="M240 168h8.5v8.5h-8.5z"/>
+<path class="b" color="#fd807b" d="M440 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fd807c" d="M480 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fe837d" d="M448 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fe847d" d="M472 72h8.5v8.5h-8.5z"/>
+<path class="b" color="#fe9064" d="M520 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#feac78" d="M664 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#feb081" d="M656 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#feb586" d="M528 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#feb787" d="M520 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#feb875" d="M512 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#febb91" d="M456 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#febf8a" d="M464 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ff3a3a" d="M272 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#ff7b55" d="M800 104h112.5v8.5h-112.5z"/>
+<path class="b" color="#ff857e" d="M456 72h16.5v8.5h-16.5z"/>
+<path class="b" color="#ff8c3c" d="M792 88h128.5v8.5h-128.5z"/>
+<path class="b" color="#ff9566" d="M512 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ff9c6a" d="M504 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffa543" d="M800 72h112.5v8.5h-112.5z"/>
+<path class="b" color="#ffa56f" d="M496 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffaf74" d="M488 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffba79" d="M480 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffbc4b" d="M808 56h96.5v8.5h-96.5z"/>
+<path class="b" color="#ffc169" d="M504 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffc37f" d="M472 88h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffca76" d="M496 104h8.5v8.5h-8.5z"/>
+<path class="b" color="#ffd353" d="M824 40h64.5v8.5h-64.5z"/>
+<path class="b" color="#fff4d0" d="M136 56h8.5v8.5h-8.5zm16 16h8.5v8.5h-8.5z"/>
+<rect x=".5" y=".5" width="1039" height="239" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

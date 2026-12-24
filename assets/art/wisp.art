@@ -1,0 +1,13 @@
+title: Wisp
+group: ghosts
+base #ffffff,#cfd8ff vertical
+body #2a2f4a,#1a1d30 vertical
+charsin 0 0 30 9 "o" #ff6fa8
+---
+     .-""""-.
+    /  o  o  \
+   |    __    |
+   |   (__)   |
+   |          |
+   |  .    .  |
+    \/ \/\/ \/

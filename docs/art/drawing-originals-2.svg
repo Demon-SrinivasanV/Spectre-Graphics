@@ -1,0 +1,518 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1216 1760" width="1216" height="1760" fill="currentColor">
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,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)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.b{shape-rendering:crispEdges}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path class="b" color="#0c2a2e" d="M144 1688h64.5v16.5h-64.5zm280 0h104.5v16.5h-104.5z"/>
+<path class="b" color="#0d2b2f" d="M88 1672h296.5v16.5h-296.5zm8-16h432.5v16.5h-432.5zm328 16h104.5v16.5h-104.5z"/>
+<path class="b" color="#0d2c30" d="M104 1640h424.5v16.5h-424.5z"/>
+<path class="b" color="#0d2d31" d="M40 1608h536.5v16.5h-536.5zm56 16h448.5v16.5h-448.5z"/>
+<path class="b" color="#0d2e32" d="M48 1592h536.5v16.5h-536.5z"/>
+<path class="b" color="#0e1b38" d="M928 1720h104.5v16.5h-104.5z"/>
+<path class="b" color="#0e1b39" d="M744 1704h96.5v16.5h-96.5zm192 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#0e2a3c" d="M904 1112h96.5v16.5h-96.5z"/>
+<path class="b" color="#0e2b3d" d="M760 1096h96.5v16.5h-96.5zm144 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#0e2e32" d="M56 1576h144.5v16.5h-144.5zm168 0h176.5v16.5h-176.5zm200 0h152.5v16.5h-152.5z"/>
+<path class="b" color="#0e2f33" d="M56 1560h128.5v16.5h-128.5zm184 0h144.5v16.5h-144.5zm200 0h120.5v16.5h-120.5z"/>
+<path class="b" color="#0f1c3a" d="M728 1688h120.5v16.5h-120.5zm8-16h288.5v16.5h-288.5zm168 16h120.5v16.5h-120.5z"/>
+<path class="b" color="#0f1d3b" d="M744 1656h328.5v16.5h-328.5zm0-16h360.5v16.5h-360.5z"/>
+<path class="b" color="#0f1d3c" d="M744 1624h304.5v16.5h-304.5z"/>
+<path class="b" color="#0f2b3d" d="M752 1080h112.5v16.5h-112.5zm152 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#0f2c3e" d="M760 1064h96.5v16.5h-96.5zm144 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#0f2c3f" d="M744 1048h256.5v16.5h-256.5zm288 0h112.5v16.5h-112.5z"/>
+<path class="b" color="#0f2d3f" d="M744 1032h424.5v16.5h-424.5z"/>
+<path class="b" color="#0f2d40" d="M744 1016h432.5v16.5h-432.5z"/>
+<path class="b" color="#0f2e40" d="M752 1000h248.5v16.5h-248.5zm264 0h168.5v16.5h-168.5z"/>
+<path class="b" color="#0f2e41" d="M760 984h232.5v16.5h-232.5zm264 0h160.5v16.5h-160.5z"/>
+<path class="b" color="#0f2f33" d="M48 1544h152.5v16.5h-152.5zm176 0h176.5v16.5h-176.5zm200 0h112.5v16.5h-112.5z"/>
+<path class="b" color="#0f3034" d="M56 1528h408.5v16.5h-408.5z"/>
+<path class="b" color="#0f3135" d="M192 1512h256.5v16.5h-256.5zm8-16h224.5v16.5h-224.5z"/>
+<path class="b" color="#0f3236" d="M208 1480h192.5v16.5h-192.5z"/>
+<path class="b" color="#101e3d" d="M752 1608h288.5v16.5h-288.5zm8-16h272.5v16.5h-272.5z"/>
+<path class="b" color="#101e3e" d="M768 1576h248.5v16.5h-248.5z"/>
+<path class="b" color="#101f3f" d="M760 1544h224.5v16.5h-224.5zm0 16h232.5v16.5h-232.5z"/>
+<path class="b" color="#101f40" d="M752 1528h232.5v16.5h-232.5z"/>
+<path class="b" color="#102e42" d="M760 968h88.5v16.5h-88.5zm136 0h88.5v16.5h-88.5zm144 0h144.5v16.5h-144.5z"/>
+<path class="b" color="#102f42" d="M752 952h56.5v16.5h-56.5zm152 0h72.5v16.5h-72.5zm144 0h136.5v16.5h-136.5z"/>
+<path class="b" color="#103043" d="M736 920h40.5v16.5h-40.5zm8 16h48.5v16.5h-48.5zm168 0h64.5v16.5h-64.5zm8-16h48.5v16.5h-48.5zm128 0h120.5v16.5h-120.5zm0 16h128.5v16.5h-128.5z"/>
+<path class="b" color="#103044" d="M728 904h24.5v16.5h-24.5zm192 0h40.5v16.5h-40.5zm152 0h80.5v16.5h-80.5z"/>
+<path class="b" color="#103145" d="M704 888h48.5v16.5h-48.5zm208 0h40.5v16.5h-40.5z"/>
+<path class="b" color="#103236" d="M224 1464h152.5v16.5h-152.5z"/>
+<path class="b" color="#103337" d="M232 1448h120.5v16.5h-120.5zm8-16h120.5v16.5h-120.5z"/>
+<path class="b" color="#103438" d="M240 1416h48.5v16.5h-48.5z"/>
+<path class="b" color="#112040" d="M752 1512h64.5v16.5h-64.5zm192 0h32.5v16.5h-32.5z"/>
+<path class="b" color="#112041" d="M752 1496h64.5v16.5h-64.5zm192 0h32.5v16.5h-32.5z"/>
+<path class="b" color="#113145" d="M680 872h72.5v16.5h-72.5zm224 0h48.5v16.5h-48.5z"/>
+<path class="b" color="#113246" d="M648 840h104.5v16.5h-104.5zm16 16h88.5v16.5h-88.5zm224-16h64.5v16.5h-64.5zm8 16h56.5v16.5h-56.5z"/>
+<path class="b" color="#11363a" d="M480 1368h16.5v16.5h-16.5z"/>
+<path class="b" color="#120302" d="M88 264h424.5v48.5h-424.5zm8-48h408.5v48.5h-408.5zm0 96h408.5v48.5h-408.5zm8-112h392.5v16.5h-392.5zm0 160h392.5v16.5h-392.5zm8-176h376.5v16.5h-376.5zm0 192h376.5v16.5h-376.5zm8-208h360.5v16.5h-360.5zm0 224h360.5v16.5h-360.5zm8-240h344.5v16.5h-344.5zm0 256h344.5v16.5h-344.5zm8-272h328.5v16.5h-328.5zm0 288h328.5v16.5h-328.5zm16-304h296.5v16.5h-296.5zm0 320h296.5v16.5h-296.5zm16-336h264.5v16.5h-264.5zm0 352h264.5v16.5h-264.5zm16-368h232.5v16.5h-232.5zm0 384h232.5v16.5h-232.5zm32-400h168.5v16.5h-168.5zm0 416h168.5v16.5h-168.5zm48-432h72.5v16.5h-72.5zm0 448h72.5v16.5h-72.5z"/>
+<path class="b" color="#122142" d="M712 1464h96.5v16.5h-96.5zm24 16h72.5v16.5h-72.5zm208-16h24.5v32.5h-24.5z"/>
+<path class="b" color="#122143" d="M696 1448h112.5v16.5h-112.5zm240 0h24.5v16.5h-24.5z"/>
+<path class="b" color="#122244" d="M656 1416h144.5v16.5h-144.5zm16 16h128.5v16.5h-128.5zm248-16h32.5v16.5h-32.5zm8 16h32.5v16.5h-32.5zm96-16h8.5v16.5h-8.5z"/>
+<path class="b" color="#123347" d="M632 824h120.5v16.5h-120.5zm248 0h72.5v16.5h-72.5z"/>
+<path class="b" color="#123348" d="M632 808h312.5v16.5h-312.5z"/>
+<path class="b" color="#123448" d="M632 792h312.5v16.5h-312.5z"/>
+<path class="b" color="#123449" d="M672 776h272.5v16.5h-272.5z"/>
+<path class="b" color="#12354a" d="M672 744h8.5v16.5h-8.5zm0 16h272.5v16.5h-272.5zm32-16h240.5v16.5h-240.5z"/>
+<path class="b" color="#132245" d="M640 1400h152.5v16.5h-152.5zm272 0h40.5v16.5h-40.5zm72 0h48.5v16.5h-48.5z"/>
+<path class="b" color="#132346" d="M648 1384h392.5v16.5h-392.5zm8-16h384.5v16.5h-384.5z"/>
+<path class="b" color="#132347" d="M664 1352h376.5v16.5h-376.5z"/>
+<path class="b" color="#132448" d="M728 1336h312.5v16.5h-312.5z"/>
+<path class="b" color="#13364b" d="M672 712h8.5v16.5h-8.5zm32 0h112.5v16.5h-112.5zm8 16h120.5v16.5h-120.5zm144 0h80.5v16.5h-80.5zm16-16h72.5v16.5h-72.5z"/>
+<path class="b" color="#13374c" d="M672 696h160.5v16.5h-160.5zm184 0h72.5v16.5h-72.5z"/>
+<path class="b" color="#13374d" d="M680 680h240.5v16.5h-240.5z"/>
+<path class="b" color="#13384d" d="M680 664h240.5v16.5h-240.5z"/>
+<path class="b" color="#13384e" d="M696 648h216.5v16.5h-216.5z"/>
+<path class="b" color="#142448" d="M736 1320h8.5v16.5h-8.5zm32 0h232.5v16.5h-232.5zm264 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#142449" d="M776 1304h88.5v16.5h-88.5zm112 0h64.5v16.5h-64.5z"/>
+<path class="b" color="#142549" d="M768 1288h88.5v16.5h-88.5zm128 0h72.5v16.5h-72.5z"/>
+<path class="b" color="#14254a" d="M720 1272h144.5v16.5h-144.5zm168 0h80.5v16.5h-80.5z"/>
+<path class="b" color="#14394e" d="M712 632h192.5v16.5h-192.5z"/>
+<path class="b" color="#14394f" d="M728 616h152.5v16.5h-152.5z"/>
+<path class="b" color="#143a50" d="M752 600h96.5v16.5h-96.5z"/>
+<path class="b" color="#15264b" d="M712 1240h8.5v16.5h-8.5zm8 16h8.5v16.5h-8.5zm32 0h168.5v16.5h-168.5zm8-16h160.5v16.5h-160.5z"/>
+<path class="b" color="#15264c" d="M696 1224h16.5v16.5h-16.5zm72 0h152.5v16.5h-152.5z"/>
+<path class="b" color="#15274d" d="M680 1208h16.5v16.5h-16.5zm88 0h8.5v16.5h-8.5zm48 0h64.5v16.5h-64.5zm88 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#16274d" d="M680 1192h8.5v16.5h-8.5zm232 0h8.5v16.5h-8.5z"/>
+<path class="b" color="#16284e" d="M672 1176h8.5v16.5h-8.5z"/>
+<path class="b" color="#1c316f" d="M880 376h16.5v16.5h-16.5zm16-176h24.5v16.5h-24.5zm224 176h40.5v16.5h-40.5z"/>
+<path class="b" color="#1d4a1a" d="M32 1480h176.5v16.5h-176.5zm0-16h192.5v16.5h-192.5zm8-16h192.5v16.5h-192.5zm8 64h144.5v16.5h-144.5zm0-80h192.5v16.5h-192.5zm8 64h144.5v16.5h-144.5zm0-80h184.5v16.5h-184.5zm16-16h160.5v16.5h-160.5zm16-16h136.5v16.5h-136.5zm56-16h72.5v16.5h-72.5zm16-16h48.5v16.5h-48.5zm192 96h232.5v16.5h-232.5zm8-16h216.5v16.5h-216.5zm8-32h160.5v16.5h-160.5zm0 16h200.5v16.5h-200.5zm8-32h144.5v16.5h-144.5zm0 80h216.5v16.5h-216.5zm8-96h80.5v16.5h-80.5zm16 112h192.5v16.5h-192.5zm24 16h168.5v16.5h-168.5zm24 16h128.5v16.5h-128.5zm16 16h96.5v16.5h-96.5zm72 16h24.5v16.5h-24.5z"/>
+<path class="b" color="#1f3677" d="M656 216h56.5v16.5h-56.5zm32 144h40.5v16.5h-40.5zm88-144h32.5v16.5h-32.5zm8 144h32.5v16.5h-32.5zm64 0h48.5v16.5h-48.5zm32-144h48.5v16.5h-48.5zm72 0h24.5v16.5h-24.5zm56 0h24.5v16.5h-24.5zm0 144h32.5v16.5h-32.5zm64-144h32.5v16.5h-32.5zm8 144h80.5v16.5h-80.5z"/>
+<path class="b" color="#213a7f" d="M624 232h104.5v16.5h-104.5zm56 112h216.5v16.5h-216.5zm88-112h88.5v16.5h-88.5zm112 0h160.5v16.5h-160.5zm64 112h216.5v16.5h-216.5zm120-112h88.5v16.5h-88.5z"/>
+<path class="b" color="#243f87" d="M624 248h112.5v16.5h-112.5zm48 80h488.5v16.5h-488.5zm96-80h272.5v16.5h-272.5zm296 0h96.5v16.5h-96.5z"/>
+<path class="b" color="#26448f" d="M632 264h528.5v16.5h-528.5zm32 48h496.5v16.5h-496.5z"/>
+<path class="b" color="#294997" d="M648 280h512.5v16.5h-512.5zm8 16h504.5v16.5h-504.5z"/>
+<path class="b" color="#2a0705" d="M48 264h40.5v48.5h-40.5zm0-16h48.5v16.5h-48.5zm0 64h48.5v32.5h-48.5zm8-96h40.5v32.5h-40.5zm0 128h40.5v16.5h-40.5zm0 16h48.5v16.5h-48.5zm8-160h40.5v16.5h-40.5zm0-16h48.5v16.5h-48.5zm0 192h48.5v16.5h-48.5zm0 16h56.5v16.5h-56.5zm8-224h48.5v16.5h-48.5zm0 240h56.5v16.5h-56.5zm8-256h48.5v16.5h-48.5zm0 272h56.5v16.5h-56.5zm8-288h48.5v16.5h-48.5zm0 304h64.5v16.5h-64.5zm8-320h56.5v16.5h-56.5zm0 336h72.5v16.5h-72.5zm8-352h64.5v16.5h-64.5zm0 368h80.5v16.5h-80.5zm8-384h72.5v16.5h-72.5zm0 400h104.5v16.5h-104.5zm16-416h88.5v16.5h-88.5zm0 432h136.5v16.5h-136.5zm16-448h120.5v16.5h-120.5zm0 464h304.5v16.5h-304.5zm24-480h256.5v16.5h-256.5zm0 496h256.5v16.5h-256.5zm24-512h208.5v16.5h-208.5zm8 528h192.5v16.5h-192.5zm32-544h128.5v16.5h-128.5zm104 48h112.5v16.5h-112.5zm0 448h128.5v16.5h-128.5zm48-432h80.5v16.5h-80.5zm0 416h96.5v16.5h-96.5zm32-400h64.5v16.5h-64.5zm0 384h72.5v16.5h-72.5zm16-368h56.5v16.5h-56.5zm0 352h64.5v16.5h-64.5zm16-336h48.5v16.5h-48.5zm0 320h56.5v16.5h-56.5zm16-304h40.5v16.5h-40.5zm0 288h48.5v16.5h-48.5zm8-272h40.5v16.5h-40.5zm0 256h48.5v16.5h-48.5zm8-240h40.5v16.5h-40.5zm0 224h48.5v16.5h-48.5zm8-208h40.5v16.5h-40.5zm0 192h40.5v16.5h-40.5zm8-176h32.5v16.5h-32.5zm0 160h40.5v16.5h-40.5zm8-144h32.5v32.5h-32.5zm0 128h32.5v16.5h-32.5zm0-96h40.5v16.5h-40.5zm0 64h40.5v32.5h-40.5zm8-48h32.5v48.5h-32.5z"/>
+<path class="b" color="#323c66" d="M1016 1576h152.5v16.5h-152.5zm8-16h152.5v16.5h-152.5zm0-80h160.5v80.5h-160.5zm8-80h104.5v16.5h-104.5zm0 16h112.5v16.5h-112.5zm0 16h120.5v32.5h-120.5zm0 160h128.5v16.5h-128.5zm0-128h144.5v16.5h-144.5zm8-144h80.5v16.5h-80.5zm0 64h80.5v16.5h-80.5zm0-48h88.5v48.5h-88.5zm0 272h104.5v16.5h-104.5zm8 16h80.5v16.5h-80.5zm8-320h40.5v16.5h-40.5z"/>
+<path class="b" color="#340e18" d="M288 1416h80.5v16.5h-80.5z"/>
+<path class="b" color="#350f19" d="M232 1400h136.5v16.5h-136.5z"/>
+<path class="b" color="#370f19" d="M224 1384h152.5v16.5h-152.5z"/>
+<path class="b" color="#39101a" d="M216 1368h168.5v16.5h-168.5zm248 0h16.5v16.5h-16.5z"/>
+<path class="b" color="#3a101b" d="M208 1352h232.5v16.5h-232.5z"/>
+<path class="b" color="#3a4470" d="M680 1160h16.5v16.5h-16.5zm0 16h56.5v16.5h-56.5zm8 16h72.5v16.5h-72.5zm8 16h72.5v16.5h-72.5zm16 16h56.5v16.5h-56.5zm8 16h40.5v16.5h-40.5zm8 16h24.5v16.5h-24.5zm192 0h56.5v16.5h-56.5zm0-16h64.5v16.5h-64.5zm0-16h72.5v16.5h-72.5zm0-32h80.5v32.5h-80.5zm8-16h80.5v16.5h-80.5zm24-16h56.5v16.5h-56.5z"/>
+<path class="b" color="#3c111b" d="M120 1336h320.5v16.5h-320.5z"/>
+<path class="b" color="#3d121c" d="M120 1320h352.5v16.5h-352.5z"/>
+<path class="b" color="#3f121c" d="M120 1304h352.5v16.5h-352.5z"/>
+<path class="b" color="#41131d" d="M128 1288h344.5v16.5h-344.5z"/>
+<path class="b" color="#42131e" d="M136 1272h328.5v16.5h-328.5z"/>
+<path class="b" color="#44141e" d="M144 1256h320.5v16.5h-320.5z"/>
+<path class="b" color="#46151f" d="M160 1240h296.5v16.5h-296.5z"/>
+<path class="b" color="#47151f" d="M224 1224h152.5v16.5h-152.5z"/>
+<path class="b" color="#472710" d="M952 1400h32.5v16.5h-32.5zm0 16h72.5v16.5h-72.5zm8 16h72.5v32.5h-72.5zm8 48h56.5v16.5h-56.5zm0-16h64.5v16.5h-64.5zm8 32h48.5v32.5h-48.5zm8 32h40.5v32.5h-40.5zm8 32h32.5v16.5h-32.5z"/>
+<path class="b" color="#491620" d="M248 1208h24.5v16.5h-24.5zm80 0h32.5v16.5h-32.5z"/>
+<path class="b" color="#4a2a12" d="M936 728h16.5v16.5h-16.5zm8 16h32.5v16.5h-32.5zm0 16h56.5v16.5h-56.5zm0 16h64.5v16.5h-64.5zm0 16h72.5v16.5h-72.5zm0 16h80.5v16.5h-80.5zm8 16h80.5v16.5h-80.5zm0 16h88.5v64.5h-88.5zm8 64h80.5v16.5h-80.5zm8 16h80.5v16.5h-80.5zm8 16h72.5v32.5h-72.5zm8 32h56.5v16.5h-56.5zm8 16h32.5v16.5h-32.5zm8 16h16.5v16.5h-16.5z"/>
+<path class="b" color="#4f4120" d="M752 824h128.5v16.5h-128.5zm0 16h136.5v16.5h-136.5zm0 16h144.5v16.5h-144.5zm0 16h152.5v16.5h-152.5zm0 16h160.5v16.5h-160.5zm0 16h168.5v16.5h-168.5zm24 16h144.5v16.5h-144.5zm16 16h120.5v16.5h-120.5zm0 464h120.5v16.5h-120.5zm8 16h120.5v16.5h-120.5zm0 16h128.5v16.5h-128.5zm8-480h96.5v16.5h-96.5zm0 496h128.5v16.5h-128.5zm0 16h136.5v32.5h-136.5zm8 32h128.5v32.5h-128.5zm32-528h48.5v16.5h-48.5z"/>
+<path class="b" color="#5a1a2a" d="M672 728h40.5v16.5h-40.5zm8-16h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5zm136-32h56.5v16.5h-56.5zm16-16h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5z"/>
+<path class="b" color="#5a2028" d="M744 1288h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5zm0-16h32.5v16.5h-32.5zm112-16h40.5v16.5h-40.5zm8-16h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5z"/>
+<path class="b" color="#6b1622" d="M184 1560h56.5v16.5h-56.5zm16-16h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5zm184-16h56.5v16.5h-56.5zm16-16h24.5v16.5h-24.5zm0 32h24.5v16.5h-24.5z"/>
+<text color="#14a43b" x="440 456 464 528 544 552" y="949">\\/\\/</text>
+<text color="#1cb739" x="416 432 440 456 464 528 544 560 568" y="933">\\//\/\\/</text>
+<text color="#24cb34" x="392 408 416 432 456 464 472 496 504 512 536 544 560 576 584" y="917">\\/\\/\\/\\/\\/</text>
+<text color="#2de02d" x="392 408 416 424 528 544 560 576 584" y="901">//\\\\//\</text>
+<text color="#35f520" x="416 440 488 536" y="885">\\\\</text>
+<text color="#3b9095" x="144 152 160 168 176 184 192 200 424 432 440 448 456 464 472 480 488 496 504 512 520" y="1701">\_/"""-'`-'--(_,`"`-`</text>
+<text color="#3e9296" x="88 96 104 112 120 128 136 144 152 160 192 200 208 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 424 432 440 472 480 504 520" y="1685">/_\.__,"".,.'"`-...________.---".".,./\</text>
+<text color="#409498" x="96 104 512 520" y="1669">./_/</text>
+<text color="#429699" x="104 440 512 520" y="1653">)"`.</text>
+<text color="#439d3e" x="552" y="1557">|</text>
+<text color="#44989b" x="96 152 456 464 472 520 528 536" y="1637">\`,.'/-'</text>
+<text color="#449d3e" x="48 56 64 72 80 88 96 120 168 176 184" y="1525">/_,'---,\`.</text>
+<text color="#479a9c" x="40 48 56 64 72 80 88 96 136 480 528 536 544 552 560 568" y="1621">'-""-'_|`/".-'"'</text>
+<text color="#499c9e" x="48 64 80 88 96 136 160 192 224 384 392 424 456 480 528 552 560 576" y="1605">/|.`||.`'`.'.||(`|</text>
+<text color="#4b9ea0" x="56 64 72 80 104 144 240 472 512 520 528 536 568" y="1589">/|`./''\`._/\</text>
+<text color="#4ba342" x="480 488 496 504 552" y="1541">`.,'|</text>
+<text color="#4da0a1" x="56 64 112 120 152 160 304 464 504 544 552" y="1573">`.,','"\`,^</text>
+<text color="#4da442" x="56 80 88 104 112 120 128 160 168 176 184 192" y="1509">/'|/.,/\--..</text>
+<text color="#4fff2e" x="408 528" y="869">\\</text>
+<text color="#5080d0" x="928 936 944 952 960 968 976 984 992 1000 1008 1016 1024" y="1733">`---'--.,'"`'</text>
+<text color="#50a3a3" x="48 128 168 240 264 272 280 296 312 328 336 344 448 456 496" y="1557">'//.`./|;`.'`.\</text>
+<text color="#5282d1" x="744 752 760 768 792 800 808 816 824 832 936 1016 1024" y="1717">`-"'`""""'7`.</text>
+<text color="#52a5a4" x="56 120 128 176 224 240 256 264 272 288 296 312 320 336 344 352 360 424 432 440 448" y="1541">/`.,_'`_/'||\`._''-.'</text>
+<text color="#53a945" x="456 472 504 536 544 552 568" y="1525">/_|`-+-</text>
+<text color="#5484d2" x="728 736 776 784 840 904 912 920 928 1016" y="1701">`.__|"'`.|</text>
+<text color="#54a7a6" x="192 200 208 216 232 248 256 280 296 312 352 360 368 376 400 408 416 440" y="1525">_,-`\///.\`._,-`,/</text>
+<text color="#55aa46" x="32 40 48 64 88 112 128 136 144 152 160 168 176 184 192 200" y="1493">`"'///,__...----</text>
+<text color="#56a9a7" x="200 216 224 232 240 256 344 368 376 384 392 416" y="1509">_`-,',.'`.'_</text>
+<text color="#5786d3" x="736 744 840 848 864 872 880 888 896 904 912 1016" y="1685">,','`-.._`..</text>
+<text color="#5988d4" x="744 848 856 864 872 880 888 896 1008 1016 1024 1032 1040 1048 1056 1064" y="1669">|'-..._\`__,.--'</text>
+<text color="#59aba9" x="208 216 232 240 248 272 280 384 392" y="1493">-|_.,,'`|</text>
+<text color="#59b1d8" x="904 912 920 928 936 944 952 960 968 976 984 992" y="1125">`---.__,--.'</text>
+<text color="#5b8ad5" x="744 824 832 840 896 1000 1008 1016" y="1653">|`._|''/</text>
+<text color="#5badaa" x="224 232 240 248 280 288 296 304 368" y="1477">_,-"','|`</text>
+<text color="#5baf49" x="424 432 440 448 464 488 496 504 512 520 528 544 560 568 576 584" y="1509">_,.,'''``._\\`,'</text>
+<text color="#5cb2d9" x="760 768 776 784 792 800 808 816 824 832 840 848 904 992" y="1109">7____,,..--'/|</text>
+<text color="#5d8bd6" x="744 808 816 872 880 888 896 904 1016 1024 1032 1040" y="1637">.`.`-..'|_,-</text>
+<text color="#5dafac" x="288 296 304 312 320 328" y="1461">_/|..`</text>
+<text color="#5db3da" x="1032 1040 1048 1056 1064 1072 1080 1088 1096 1104 1112 1120 1128 1136" y="1061">'-----...`---'</text>
+<text color="#5eb14b" x="32 40 56 64 72 80 96 136 144 160 168 192 200 208 216" y="1477">,"_.-'//`.//`_|</text>
+<text color="#5f8dd7" x="752 792 800 824 832 840 848 856 864 912 992 1016 1024 1032" y="1621">/`.,'`-._/\|'.</text>
+<text color="#5fb1ad" x="240 248 256 264 272 296 304 312 320 328" y="1445">.+-.'||._'</text>
+<text color="#5fb4da" x="752 760 856 904 912 992" y="1093">,')`.|</text>
+<text color="#61b3af" x="248 272 280" y="1429">|"`</text>
+<text color="#61b5db" x="760 848 904 992" y="1077">\\||</text>
+<text color="#628fd8" x="760 776 784 832 920 928 936 984" y="1605">/`.._,"\</text>
+<text color="#63b54d" x="400 408 416 424 432 440 448 456 464 472 480 488 504 512 528 536 552 560 584" y="1493">----.._`-.|'|..`...</text>
+<text color="#6491d9" x="768 824 944 952 960 968 976" y="1589">..____^</text>
+<text color="#64b7dc" x="744 752 848 864 872 880 888 896 904 992" y="1061">`./`----||</text>
+<text color="#6693da" x="760 968" y="1573">'|</text>
+<text color="#66b74f" x="40 48 56 64 104 176 200 216 224" y="1461">`---////'</text>
+<text color="#66b9dd" x="744 832 840 848 856 896 904 992" y="1045">|`./_`||</text>
+<text color="#6895db" x="760 768 776 784 792 800 808 968" y="1557">|`"---.|</text>
+<text color="#68b8dd" x="1008 1016 1024 1096 1144 1152 1160" y="1045">...._,'</text>
+<text color="#68bab4" x="480 488" y="1381">,.</text>
+<text color="#69bade" x="744 808 816 824 856 864 872 880 888 904 992" y="1029">|`-.7-.._.|</text>
+<text color="#6a97dc" x="752 760 968" y="1541">`..</text>
+<text color="#6abb51" x="376 392 408 416 424 432 440 448 480 504 520 544 552 584" y="1477">.|-'`._,\\.`.|</text>
+<text color="#6bbcdf" x="752 792 800 912" y="1013">/`./</text>
+<text color="#6c99dd" x="752" y="1525">|</text>
+<text color="#6ebde0" x="760 768 776 784 920 928 976" y="997">,`-.."`</text>
+<text color="#6ebe53" x="48 120 160 208 232" y="1445">/'/,_</text>
+<text color="#6eff4b" x="424 488 496 512 520" y="853">\\//\</text>
+<text color="#6f9bde" x="752" y="1509">|</text>
+<text color="#705434" x="344" y="1061">|</text>
+<text color="#70bfe0" x="760 912 920 936 944 952 960 968" y="981">`.____,></text>
+<text color="#719ddf" x="736 744 752" y="1493">`-.</text>
+<text color="#71bee0" x="1000 1088 1168" y="1029">"\/</text>
+<text color="#725535" x="32 336" y="677 1061">_\</text>
+<text color="#72c155" x="352 360 376 384 392 400 416 448 472 504 512 536 552 560 568 576" y="1461">-.`-`\\\\`.\`-..</text>
+<text color="#735736" x="40 24 344 328" y="677 693 1045 1061">_||_</text>
+<text color="#739fe0" x="712 720 728 760" y="1477">`._'</text>
+<text color="#73c1e1" x="752 760 960" y="965">\/\</text>
+<text color="#755837" x="48 32 320" y="677 693 1061">_\_</text>
+<text color="#75a1e1" x="696 704 768" y="1461">`./</text>
+<text color="#75c2e2" x="744 952" y="949">\.</text>
+<text color="#76c557" x="56 64 72 80 88 96 104 128 136 144 152 160 168 176" y="1429">_.----`_..--.'</text>
+<text color="#775a38" x="56 24 344 328 312" y="677 709 1029 1045 1061">_|||_</text>
+<text color="#77c4e3" x="736" y="933">\</text>
+<text color="#78a2e2" x="672 680 688 776" y="1445">`-..</text>
+<text color="#795b39" x="64 48 320 304" y="677 693 1045 1061">____</text>
+<text color="#79c759" x="360 368 376 384 392 408 496 544 552 560 568" y="1445">""""..`.__\</text>
+<text color="#7aa4e3" x="656 664 776" y="1429">`.|</text>
+<text color="#7ac5e4" x="728" y="917">`</text>
+<text color="#7b5c3a" x="24 344" y="725 1013">||</text>
+<text color="#7b5d3a" x="72 56 328 312 296" y="677 693 1029 1045 1061">__|__</text>
+<text color="#7bc3e3" x="1008 1088 1136 1176" y="1013">/|/|</text>
+<text color="#7ca6e4" x="640 648 656 664 672 688 696 704 760 768 776 1016" y="1413">'.__'""'`.,,</text>
+<text color="#7cc7e5" x="704 712 720 728 736" y="901">`--,\</text>
+<text color="#7d5e3b" x="80 64 304 288" y="677 693 1045 1061">____</text>
+<text color="#7e603c" x="72 24 344 328 296" y="693 741 997 1013 1045">_|||_</text>
+<text color="#7ea8e5" x="648 656 664 672 680 688 712 720 744 752 760 768 920 928 984 992 1000 1008 1016 1024" y="1397">,`-..'_).`-..''-...'</text>
+<text color="#7ecb5c" x="72 80 88 96 104 112 152 160 184 192 200 208 216 224" y="1413">_'-""---_`'-..</text>
+<text color="#7f603c" x="88 280" y="677 1061">__</text>
+<text color="#7fc8e6" x="680 688 696 736" y="885">`._.</text>
+<text color="#80613d" x="96 80 288 272" y="677 693 1045 1061">____</text>
+<text color="#80aae6" x="656 688 696 704 712 728 776 800 808 880 888 896 904 912 936 944 960 968 976 984 992 1000 1024" y="1381">||,..\'`'____,,'`--','|</text>
+<text color="#81cae7" x="664 672" y="869">`.</text>
+<text color="#81cd5d" x="368 376 456 464 472 480 488 504 512 520 528 536 544 552 560" y="1429">"'.""-.""'--.._</text>
+<text color="#82633e" x="104 88 24 344 328 280 264" y="677 693 757 981 997 1045 1061">__|||__</text>
+<text color="#83ace7" x="664 672 680 688 696 704 712 720 736 744 896 904 912 920 928 952 960 968 976 992 1000 1008 1016" y="1365">,-...___.=._..'/`.|,`,.</text>
+<text color="#83cbe8" x="648 656" y="853">`.</text>
+<text color="#84653f" x="112 96 272 256" y="677 693 1045 1061">____</text>
+<text color="#85aee8" x="728 768 856 864 872 880 888 896 912 920 928 952 968 976 1000 1024" y="1349">|'|_|_,'__!|/||/</text>
+<text color="#85c8e6" x="1008 1016 1088 1136 1176" y="997">|/|||</text>
+<text color="#866640" x="120 104 40 24 344 328 264 248" y="677 693 757 773 965 981 1045 1061">__||||__</text>
+<text color="#86cde8" x="632 640 656" y="837">\_.</text>
+<text color="#86ff60" x="432 464 472 488 496" y="837">\\//\</text>
+<text color="#87b0e8" x="856 896 928 952 976 984 992 1032" y="1333">|||\_,_.</text>
+<text color="#87d260" x="88 96 104 112 120 128 136 144 152 168 176 184 192 208" y="1397">.--...`-.`-`./</text>
+<text color="#886842" x="128 112 256 240" y="677 693 1045 1061">____</text>
+<text color="#88cfe9" x="632 640 712 720 728" y="821">.'`"-</text>
+<text color="#88d361" x="368 376 384 392 400 408 416 424 432 440 448 456 480 496 504 512 520" y="1413">"""---....__'_,-`</text>
+<text color="#896942" x="24 344" y="789 949">||</text>
+<text color="#89b2e9" x="848 896 928 944" y="1317">,||`</text>
+<text color="#8a6942" x="40 328" y="773 965">||</text>
+<text color="#8a6943" x="136 120 248 232" y="677 693 1045 1061">____</text>
+<text color="#8a88a8" x="240 248 256 264 272 280 288 296 304 312 320 328 336 840 848 856 864 872 880 888 896 904 912 920 928" y="581">mortal-kombatpokemon-logo</text><text color="#8a88a8" x="168 176 184 192 200 432 440 448 456 464 472 480 488 496 504 512 520 528 536 872 880 888 896 904 912 920 928" y="1141">quakespace-invaderssquirtle</text><text color="#8a88a8" x="280 288 296 304 312 320 328 336 872 880 888 896 904 912 920 928 936" y="1749">venusaurwartortle</text>
+<text color="#8bd0ea" x="632 640 648 656 664 672 680 688 696 704 712 720 728 736 744 752 760 768 776 784 792 800 808 816 824 832 840 848" y="805">`."""""'-.`-...,---------','</text>
+<text color="#8c6b44" x="144 128 240 224" y="677 693 1045 1061">____</text>
+<text color="#8cb4ea" x="928 936 944 952 960" y="1301">...-'</text>
+<text color="#8d5124" x="1016 1032" y="1605">|/</text>
+<text color="#8d6c44" x="40 24 344 328" y="789 805 933 949">||||</text>
+<text color="#8dd2eb" x="672 680 688 696 704 712 720 752 840 856 864 896 904" y="789">`-.._'-,__'-"</text>
+<text color="#8e6c45" x="136 232" y="693 1045">__</text>
+<text color="#8e6d45" x="152 216" y="677 1061">__</text>
+<text color="#8eb6eb" x="896 960" y="1285">'|</text>
+<text color="#8ecee9" x="1000 1008 1024 1032 1096 1104 1112 1120 1128 1176" y="981">`/.-,---.|</text>
+<text color="#8fd3ec" x="672 864 872 880 888 912" y="773">|.'`._</text>
+<text color="#8fd964" x="144 152 160 168 176" y="1381">,__`"</text>
+<text color="#906e46" x="160 144 224 208" y="677 693 1045 1061">____</text>
+<text color="#90da65" x="384 392 408 416 432 440 448 456 464 488 496 504 512" y="1397">/\,'.--"','".</text>
+<text color="#916f46" x="40 24 344 328" y="805 821 917 933">||||</text>
+<text color="#925627" x="1008 1016" y="1589">\'</text>
+<text color="#927047" x="168 152 216 200" y="677 693 1045 1061">____</text>
+<text color="#92b9ed" x="896" y="1253">`</text>
+<text color="#92d5ed" x="816 824 856 864" y="757">`..'</text>
+<text color="#947148" x="176 160 208 192" y="677 693 1045 1061">____</text>
+<text color="#94d7ee" x="808" y="741">'</text>
+<text color="#957248" x="40 24 344 328" y="821 837 901 917">||||</text>
+<text color="#957349" x="168 136 200" y="693 725 1045">___</text>
+<text color="#95bbee" x="800 808 880 896" y="1237">""".</text>
+<text color="#961809" x="184" y="949">|</text>
+<text color="#967349" x="184 184" y="677 1061">__</text>
+<text color="#96d8ef" x="928 936" y="725">`.</text>
+<text color="#97754a" x="192 176 192 176" y="677 693 1045 1061">____</text>
+<text color="#97bdef" x="680 816 824 832 840 848 856 864 872" y="1221">`__...___</text>
+<text color="#97d3ec" x="1016 1024 1032 1040 1176" y="965">/.''|</text>
+<text color="#97e069" x="160 184 192 200 416 424 432 440 448 456" y="1365 1365 1365 1365 1381 1381 1381 1381 1381 1381">\`--|\-'-,</text>
+<text color="#985b2a" x="1000" y="1573">.</text>
+<text color="#98754b" x="40 24 344 328" y="837 853 885 901">||||</text>
+<text color="#99764b" x="200 184 184 168" y="677 693 1045 1061">____</text>
+<text color="#99daef" x="672 704 920" y="709">.|\</text>
+<text color="#9b784c" x="208 192 176 160" y="677 693 1045 1061">____</text>
+<text color="#9bdbf0" x="680 688 696 824 912" y="693">.'\,`</text>
+<text color="#9bff72" x="432 464 472" y="821">//\</text>
+<text color="#9c5c29" x="992" y="1013">\</text>
+<text color="#9c784d" x="24 344" y="869">||</text>
+<text color="#9c794d" x="40 328" y="853 885">||</text>
+<text color="#9d794d" x="200 168" y="693 1045">__</text>
+<text color="#9d7a4d" x="216 152" y="677 1061">__</text>
+<text color="#9dddf1" x="680 688 912" y="677">,'.</text>
+<text color="#9e602d" x="1000" y="1557">|</text>
+<text color="#9f5f2c" x="984" y="997">.</text>
+<text color="#9f7b4e" x="208 160" y="693 1045">__</text>
+<text color="#9f7b4f" x="224 144" y="677 1061">__</text>
+<text color="#a07c4f" x="344 40 328 24" y="853 869 869 885">||||</text>
+<text color="#a0d9ef" x="1024 1032 1048 1168" y="949">/|/\</text>
+<text color="#a0def2" x="696 704 904" y="661">,'\</text>
+<text color="#a17d4f" x="232 216 152 136" y="677 693 1045 1061">____</text>
+<text color="#a2e0f3" x="712 720 880 888 896" y="645">,'`-.</text>
+<text color="#a3632f" x="976" y="981">.</text>
+<text color="#a37e51" x="240 224 144 128" y="677 693 1045 1061">____</text>
+<text color="#a46531" x="1000" y="1541">`</text>
+<text color="#a47f51" x="344 328 40 24" y="837 853 885 901">||||</text>
+<text color="#a58052" x="248 232 136 120" y="677 693 1045 1061">____</text>
+<text color="#a5e2f4" x="728 736 744 848 856 864 872" y="629">,-'"`-.</text>
+<text color="#a6200c" x="176 192" y="933">||</text>
+<text color="#a66632" x="992" y="965">\</text>
+<text color="#a78253" x="256 240 128 112" y="677 693 1045 1061">____</text>
+<text color="#a7e3f5" x="752 760 768 776 784 792 800 808 816 824 832 840" y="613">_,........__</text>
+<text color="#a88253" x="344 328 40 24" y="821 837 901 917">||||</text>
+<text color="#a96934" x="976 1000" y="1525">||</text>
+<text color="#a98354" x="264 248 120 104" y="677 693 1045 1061">____</text>
+<text color="#a9def2" x="1032 1056 1064 1152 1160" y="933">|,'`.</text>
+<text color="#aa6934" x="984" y="949">\</text>
+<text color="#ab8555" x="272 256 344 24 112 96" y="677 693 805 933 1045 1061">__||__</text>
+<text color="#ac8655" x="328 40" y="821 917">||</text>
+<text color="#acbcf1" x="960 968" y="1269">,'</text>
+<text color="#ad6d37" x="952 976" y="933">|'</text>
+<text color="#ad8756" x="280 264 232 104 88" y="677 693 725 1045 1061">_____</text>
+<text color="#af6e37" x="976 1000" y="1509">|.</text>
+<text color="#af8857" x="272 96" y="693 1045">__</text>
+<text color="#af8957" x="288 80" y="677 1061">__</text>
+<text color="#b08958" x="344 328 40 24" y="789 805 933 949">||||</text>
+<text color="#b1703a" x="952 976" y="917">||</text>
+<text color="#b18a58" x="296 280 88 72" y="677 693 1045 1061">____</text>
+<text color="#b2c1ee" x="1072 1080 1088 1096" y="1653">_,-'</text>
+<text color="#b2c1f3" x="720 728 736" y="1285">'._</text>
+<text color="#b2e4f5" x="1032 1072 1080 1088 1096 1104 1112 1120 1128 1136 1144" y="917">|_,-'"""`-.</text>
+<text color="#b38c5a" x="304 288 344 328 40 24 80 64" y="677 693 773 789 949 965 1045 1061">__||||__</text>
+<text color="#b4743d" x="936 952 976" y="901">'|,</text>
+<text color="#b4c4ef" x="1048 1104 1112 1120" y="1637">'_.'</text>
+<text color="#b5230d" x="200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384" y="565">"""^^^T$$$$$$$$$$P^^^"""</text>
+<text color="#b5733b" x="968 1008" y="1493">,|</text>
+<text color="#b58d5b" x="312 296 72 56" y="677 693 1045 1061">____</text>
+<text color="#b5c4f4" x="912 976" y="1253">//</text>
+<text color="#b6280f" x="168 200" y="917">||</text>
+<text color="#b77740" x="944 952 984 1032" y="885">.|,|</text>
+<text color="#b78f5c" x="320 304 344 328 40 24 64 48" y="677 693 757 773 965 981 1045 1061">__||||__</text>
+<text color="#b7c6f0" x="1040 1048 1056 1064 1072 1128 1136" y="1621">,'_,'.'</text>
+<text color="#b9915d" x="328 312 56 40" y="677 693 1045 1061">____</text>
+<text color="#b9c8f5" x="720 752" y="1269">\/</text>
+<text color="#ba2a0d" x="168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416" y="549">"^T$$$$$$$$$$$$$$$$$$$$$$$$$$P^"</text>
+<text color="#bac9f1" x="1056 1064 1072 1080 1088 1144 1152" y="1605">,-',','</text>
+<text color="#bb783e" x="984 1008" y="1477">/.</text>
+<text color="#bb7b42" x="952 984 1032" y="869">|||</text>
+<text color="#bb925e" x="336 320 344 24 48 32" y="677 693 741 997 1045 1061">__||_/</text>
+<text color="#bb935e" x="328 40" y="757 981">||</text>
+<text color="#bce9f9" x="1032" y="901">|</text>
+<text color="#bd945f" x="40 24" y="1045 1061">||</text>
+<text color="#be300e" x="144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440" y="533">"^$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$^"</text>
+<text color="#be7e45" x="960 984 1032" y="853">|.|</text>
+<text color="#becbf2" x="1040 1080 1088 1096 1160" y="1589">|-',/</text>
+<text color="#beccf6" x="920 984" y="1237">//</text>
+<text color="#bf9660" x="336 344 328 24" y="693 725 741 1013">/|||</text>
+<text color="#c0cef6" x="712 760" y="1253">\/</text>
+<text color="#c17d42" x="984 992 1016" y="1461">,\.</text>
+<text color="#c19861" x="344 328 24" y="693 709 1045">|||</text>
+<text color="#c1cef3" x="1024 1040 1096 1168" y="1573">/|'/</text>
+<text color="#c2350f" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448 456" y="517">`T$$$$p..__..g$$$$$$$$$$$$$$$$$P'</text>
+<text color="#c28248" x="960 976 1024" y="837">.\\</text>
+<text color="#c39963" x="344 328 24" y="709 725 1029">|||</text>
+<text color="#c4d0f3" x="1032 1040 1048 1104 1176" y="1557">/|'/|</text>
+<text color="#c62f12" x="152 160 168 200 208 216" y="901">--||--</text>
+<text color="#c6854b" x="944 968 1016" y="821">\\\</text>
+<text color="#c73b0f" x="112 120 128 136 144 152 160 384 392 400 408 416 424 432 440 448 456 464 472" y="501">`T$$$p.$$$$$$$$$$P'</text>
+<text color="#c78245" x="1000 1008 1016" y="1445">,'\</text>
+<text color="#c7d3f4" x="1040 1056 1064 1072 1080 1176" y="1541">.,'-'|</text>
+<text color="#c7d4f8" x="904 928 976 992 696 704 752 776 784 792" y="1221 1221 1221 1221 1237 1237 1237 1237 1237 1237">//-/`.``.-</text>
+<text color="#c9894d" x="928 936 952 960 968 976 984 992 1000 1008" y="805">`.`....__\</text>
+<text color="#cad6f5" x="1040 1064 1088 1104 1112 1120 1128 1136 1144 1176" y="1525">|/,`.__,'|</text>
+<text color="#cb4010" x="104 112 120 128 136 416 424 432 440 448 456 464 472 480" y="485">T$$b.$$$$$$$$P</text>
+<text color="#cd8748" x="1008" y="1429">.</text>
+<text color="#cd8c50" x="920 944 1000" y="789">\.\</text>
+<text color="#cdd8f6" x="1040 1072 1096 1152 1160 1176" y="1509">|/'.'|</text>
+<text color="#cf4511" x="96 104 112 120 432 440 448 456 464 472 480 488" y="469">T$$b$$$;d$$P</text>
+<text color="#cfdafa" x="688 736 744 760 768" y="1221">.`.`-</text>
+<text color="#d09053" x="920 944 976 984 992" y="773">/|`._</text>
+<text color="#d0dbf7" x="1040 1080 1096 1128 1152 1160 1176" y="1493">./|'`..</text>
+<text color="#d1dcfa" x="912 920 936 944 984 992" y="1205">/'.',|</text>
+<text color="#d34a12" x="88 96 104 112 144 448 456 472 480 488 496" y="453">T$$b`$$d$$P</text>
+<text color="#d3ddf7" x="1032 1088 1104 1136 1144 1160 1168" y="1477">\|/__`.</text>
+<text color="#d49456" x="928 944 952 960 968" y="757">,|`-.</text>
+<text color="#d63715" x="120 128 136 144 224 232 240 248" y="885">--____--</text>
+<text color="#d6e0f8" x="1080 1104 1112 1120 1128 1136 1144" y="1461">|.,---.</text>
+<text color="#d6e0fb" x="680 688 712 720 728 736 744 752" y="1205">,'`-.`-.</text>
+<text color="#d79759" x="928 944" y="741">|\</text>
+<text color="#d84f13" x="80 88 96 104 480 488 496 504" y="437">T$$bd$$P</text>
+<text color="#d9e2f9" x="1088 1144" y="1445">|.</text>
+<text color="#dae4fc" x="928 936 944 952 960 968 992 1000" y="1189">,-'_,-,'</text>
+<text color="#dc5414" x="72 80 88 96 488 496 504 512" y="421">T$$bd$$P</text>
+<text color="#dce5fa" x="1088 1136" y="1429">\\</text>
+<text color="#dde7fd" x="672 680 696 704 712 720 728" y="1189">`.`--._</text>
+<text color="#dfe7fa" x="1064 1072 1080 1088 1096 1104 1120 1128" y="1413">`.._.'`.</text>
+<text color="#e05914" x="64 72 80 88 496 504 512 520" y="405">:$$$$$$;</text>
+<text color="#e0fff6" x="144 160 168 176 184 192 200 208 216 224 232 240 288 328 336 408 416 424 432 448 456" y="1621">.`.__,._____._,____,-</text><text color="#e0fff6" x="160 168 192 200 208 248 256 264 272 280 288 296 336 344 352 360 368 376 384 392 400 408 416 440 448" y="1637">-.\/.`"--..__,.---'""\/"_</text><text color="#e0fff6" x="176 184 192 200 216 224 232 304 312 320 328 384 392 400 408 416 424 432" y="1653">`-._'-.`--"_.-'.-"</text><text color="#e0fff6" x="208 216 224 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424" y="1669">`,.`".._________...""_.-"`.</text>
+<text color="#e1ba6b" x="824" y="1573">|</text>
+<text color="#e3eafb" x="1056 1112" y="1397">|/</text>
+<text color="#e3ecfe" x="952 960 968 976 984 992 1000" y="1173">_.--'"7</text>
+<text color="#e4bf72" x="816 824 832 840 848 856 864 872 880 888 896 904 912 920 928 936 944 952" y="1557">.\._______,...,--'</text>
+<text color="#e4edfe" x="680 688" y="1173">__</text>
+<text color="#e55e15" x="64 72 80 88 496 504 512 520" y="389">$$$;:$$$</text>
+<text color="#e63e17" x="104 112 256 264" y="869">\__/</text>
+<text color="#e6ecfc" x="1064 1120" y="1381">/|</text>
+<text color="#e6ffd6" x="440 448 456 464 440 448 456 480 424 480 504 512 408 416 504 440 488 400 408 568 576 400 552 568 400 424 440 448 480 488 520 528 552 568 424 448 536 552 448 536" y="805 805 805 805 821 821 821 821 837 837 837 837 853 853 853 869 869 885 885 885 885 901 901 901 917 917 917 917 917 917 917 917 917 917 933 933 933 933 949 949">________________________________________</text>
+<text color="#e7c479" x="816 960" y="1541">|_</text>
+<text color="#e9546d" x="288 296 304 312 320 336 344 352 360" y="1429">-..-"__|'</text>
+<text color="#e96216" x="56 64 72 80 504 512 520 528" y="373">:$$$$$$;</text>
+<text color="#e98602" x="264 272 280 288 296 304 312 320 328" y="517">$$$$$$$$$</text>
+<text color="#e9c880" x="816" y="1525">|</text>
+<text color="#e9ca7b" x="848" y="1013">\</text>
+<text color="#e9effd" x="1072 1080 1088 1096 1104 1120" y="1365">_,.._|</text>
+<text color="#eb5c72" x="232 240 256 264 280 288 296 304 312 320 328 336 344 352 360" y="1413">./__'.'`-^,_`-"</text>
+<text color="#eb8a06" x="248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376" y="501">d$$$$$$$$$$$$$$$$</text>
+<text color="#ebcd80" x="840" y="997">\</text>
+<text color="#ec8f0b" x="192 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408" y="485">'$$$$$$$$$$$$$$$$$$$$</text>
+<text color="#eccd87" x="816 944 952 960" y="1509">|`"'</text>
+<text color="#ecd085" x="832 904" y="981">.`</text>
+<text color="#ecf2fd" x="1120" y="1349">\</text>
+<text color="#ed6378" x="248 256 272 280 336 344" y="1397">'-.._,</text>
+<text color="#ee6717" x="56 64 72 80 504 512 520 528" y="357">$$$;:$$$</text>
+<text color="#ee930f" x="192 200 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424" y="469">$PT$$$$$$$$$$$$$$$$$$$$$$</text>
+<text color="#eed28d" x="816 920 928 936" y="1493">|`._</text>
+<text color="#eed38a" x="800 808 816 824 832 840 848 856 864 872 880 888 896" y="965">`""\"""""""`.</text>
+<text color="#ef6b7d" x="248 256 264 272 280 288 296 304 312 320 328 336 344 472" y="1381">,'|`'\_/`.'\'_</text>
+<text color="#eff4fe" x="1040 1048 1096 1104 1112" y="1333">-"`-.</text>
+<text color="#f09713" x="152 160 168 192 200 208 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440" y="453">^^':$$"^T$$$$$$$$$$$$$$$$$$$$$$$$$</text>
+<text color="#f0d68f" x="768 776 784 792 816 888" y="949">x.__.'</text>
+<text color="#f17283" x="208 216 256 264 296 328 352 400 432" y="1365">-'`/.\.'|</text>
+<text color="#f19c16" x="136 144 152 160 168 176 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448 456" y="437">T$g$$;:$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</text>
+<text color="#f1d694" x="816 912" y="1477">|\</text>
+<text color="#f26c17" x="48 56 64 72 512 520 528 536" y="341">:$$$$$$;</text>
+<text color="#f2d993" x="752 760 808 896" y="933">`../</text>
+<text color="#f2f7ff" x="1056 1064 1072 1080 1088" y="1317">_..__</text>
+<text color="#f37988" x="120 128 136 144 160 184 216 240 248 272 280 288 296 304 312 320 328 352 392 400 432" y="1349">`.,',||`./'/,,.\/|\||</text>
+<text color="#f3a019" x="136 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448 456" y="421">_:$$`$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$;</text>
+<text color="#f47f8e" x="120 152 160 168 176 184 192 200 208 216 240 248 256 264 272 280 304 312 336 344 352 392 408 416 424 448 456 464" y="1333">|,',-,--..,--../`..-.,`-.``.</text>
+<text color="#f4db9a" x="816 904" y="1461">||</text>
+<text color="#f4dc98" x="744 800 904" y="917">``/</text>
+<text color="#f5a41c" x="160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448" y="405">$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$;</text>
+<text color="#f5df9d" x="800 904 912 920 928" y="901">.`7""</text>
+<text color="#f67018" x="48 56 64 72 512 520 528 536" y="325">:$$$$$$;</text>
+<text color="#f68693" x="120 160 168 184 192 224 232 240 288 296 352 360 368 376 392 400 408 416 424 432 440 456 464" y="1317">.\_-'`-'..`.-'`.`-.'_.|</text>
+<text color="#f6a91f" x="152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440" y="389">`$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$b</text>
+<text color="#f6e0a1" x="808 816 824 832 840 848 856 904" y="1445">'.,--""|</text>
+<text color="#f7461b" x="96 144 152 160 168 200 208 216 224 272" y="853">\-__||__-/</text>
+<text color="#f7e2a2" x="744 800 888 896" y="885">'|`.</text>
+<text color="#f88d99" x="128 136 160 168 176 200 208 216 224 232 240 256 264 272 280 288 296 312 320 352 360 368 376 384 392 400 432 440 448 464" y="1301">,',-._,.-'|`..___,'|'-..__.._|</text>
+<text color="#f8ad22" x="144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 464 472 480" y="373">T$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$b."^"</text>
+<text color="#f9939e" x="136 144 248 256 280 288 296 304 312 328 336 344 376 384 400 408 416 448 456" y="1285">`..`-'`"".._:>`-'`.</text>
+<text color="#f9b124" x="104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 456 464 472 480 488" y="357">`^^'T$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$p.Tb._,</text>
+<text color="#f9e4a8" x="792 800 808 816 824 832 840 848 856 864 872 880 888 896 904" y="1429">`--........,-'.</text>
+<text color="#f9e5a7" x="744 752 760 768 776 784 792 800 808 816 824 832 840 848 856 864 872 880" y="869">|`--...________.'.</text>
+<text color="#fb7519" x="48 56 64 72 512 520 528 536" y="309">$$$;:$$$</text>
+<text color="#fb9aa4" x="144 152 192 200 208 216 224 232 248 264 272 280 288 296 304 312 320 328 336 384 392 424 456" y="1269">,'`...,'.,\-----._|`./\</text>
+<text color="#fbb527" x="96 104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 448 456 464 472 480 488 496" y="341">.g$$$$$$$$$$$$$$$$$$$p...______...gp._:$`^^^'</text>
+<text color="#fbe8ac" x="744 864 872" y="853">|`.</text>
+<text color="#fbe9ae" x="784 792 800 808 816 824 832 840 848 904 912" y="1413">------'"',/</text>
+<text color="#fca0aa" x="160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448" y="1253">,"""/`""-.-.,/.\-,`.,--/"""."-..</text>
+<text color="#fcb929" x="120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 448 456 464 472 480 488 496" y="325">d$$$$$$$$$$$$$$$.$b.__Tb</text>
+<text color="#fcebb1" x="744 776 784 792 800 808 816 856 864" y="837">|`""""'`.</text>
+<text color="#fda6af" x="224 232 240 280 312 352 360 368" y="1237">_.'.._`.</text>
+<text color="#feadb5" x="248 256 264 328 336 344 352" y="1221">_.__,._</text>
+<text color="#febe2c" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 440 448 488" y="309">$$$$$$$$$$$$$$$Tb_</text>
+<text color="#feeeb5" x="776 784 792 800 808 816 824 832 840 848 856 864 872 880 888 896" y="1397">.___,---'_...._/</text>
+<text color="#feeeb6" x="736 744 752 760 768 824 832 840 848 856" y="821">.._____,'\</text>
+<text color="#ff5424" x="88 128 136 168 200 232 240 280" y="837">\\_||_//</text>
+<text color="#ff5ad1" x="448 496 512 448 456 496 504 520 456 464 496 504" y="869 869 869 885 885 885 885 885 901 901 901 901">__\_\_\\____</text>
+<text color="#ff6531" x="88 120 160 208 248 280" y="821">||\/||</text>
+<text color="#ff7070" x="200 208 216" y="1541">...</text><text color="#ff7070" x="192 200 232 384 392 400 416 424" y="1557">..`,"",.</text><text color="#ff7070" x="192 208 216 240 376 400 408 416 432" y="1573">||\||,'\|</text><text color="#ff7070" x="192 208 216 224 392 400 408 416 432" y="1589">|`-|/`-'|</text><text color="#ff7070" x="200 208 216 400 408 416" y="1605">._.__,</text>
+<text color="#ff753d" x="88 120 160 168 176 184 192 200 208 248 280" y="805">||_______||</text>
+<text color="#ff7a1a" x="48 56 64 72 512 520 528 536" y="293">$$$;:$$$</text>
+<text color="#ff7f1f" x="48 56 64 72 512 520 528 536" y="277">:$$$$$$;</text>
+<text color="#ff8448" x="88 120 248 280" y="789">/||\</text>
+<text color="#ff8524" x="48 56 64 72 512 520 528 536" y="261">:$$$$$$;</text>
+<text color="#ff8a28" x="56 64 72 80 504 512 520 528" y="245">$$$;:$$$</text>
+<text color="#ff8a8a" x="832 840 848" y="693">"".</text><text color="#ff8a8a" x="680 688 696 816 832 856" y="709">_.'/|`</text><text color="#ff8a8a" x="672 704 808 816 824 832 856 864" y="725">||`-.'||</text><text color="#ff8a8a" x="672 680 688 696 704 816 824 832 840 848 856 864" y="741">|-.-|-._,'||</text><text color="#ff8a8a" x="672 680 688 696 704 832 840 848" y="757">.`.,'.,'</text>
+<text color="#ff8f2c" x="56 64 72 80 504 512 520 528" y="229">:$$$$$$;</text>
+<text color="#ff9252" x="96 120 248 272" y="773">/||\</text>
+<text color="#ff9430" x="64 72 80 88 496 504 512 520" y="213">$$$;:$$$</text>
+<text color="#ff9934" x="64 72 80 88 496 504 512 520" y="197">:$$$$$$;</text>
+<text color="#ff9a3c" x="296" y="981">U</text>
+<text color="#ff9e37" x="72 80 88 96 488 496 504 512" y="181">d$$PT$$b</text>
+<text color="#ff9f5c" x="104 128 240 264" y="757">//\\</text>
+<text color="#ffa046" x="280" y="981">O</text>
+<text color="#ffa100" x="880 888 1120 1128 1136 1144 1152" y="389">`''-._|</text>
+<text color="#ffa23b" x="80 88 96 104 480 488 496 504" y="165">d$$PT$$b</text>
+<text color="#ffa650" x="264" y="981">Y</text>
+<text color="#ffa73e" x="88 96 104 112 472 480 488 496" y="149">d$$PT$$b</text>
+<text color="#ffa901" x="688 696 704 712 720 784 792 800 808 848 856 864 872 888 1008 1016 1024 1032 1080 1088 1096 1104 1120 1152" y="373">\_.-'|__|`-._|'-.|'-.|||</text>
+<text color="#ffac42" x="96 104 112 120 464 472 480 488" y="133">d$$PT$$b</text>
+<text color="#ffad66" x="112 120 128 136 232 240 248 256" y="741">_--/\--_</text>
+<text color="#ffb002" x="680 720 736 744 752 760 768 776 784 808 816 824 832 840 880 888 944 952 960 968 984 992 1008 1032 1040 1048 1056 1064 1072 1080 1104 1120 1152" y="357">\\`.__,'||`-._`||__|\/|`.__,'||||</text>
+<text color="#ffb0a0" x="744 752 880 888 744 760 864 872 896 744 752 768 856 864 872 736 744 752 768 872 744 752 760" y="1285 1285 1285 1285 1301 1301 1301 1301 1301 1317 1317 1317 1317 1317 1317 1333 1333 1333 1333 1333 1349 1349 1349">'_,-|\,||||`|_|/||||'.-</text>
+<text color="#ffb145" x="104 112 120 128 136 448 456 464 472 480" y="117">d$$P'`T$$b</text>
+<text color="#ffb162" x="232" y="981">R</text>
+<text color="#ffb649" x="112 120 128 136 144 152 432 440 448 456 464 472" y="101">.d$$P'`T$$b.</text>
+<text color="#ffb76b" x="216" y="981">O</text>
+<text color="#ffb802" x="672 712 728 784 848 856 864 872 880 888 896 904 912 920 928 944 968 976 1000 1008 1024 1080 1104 1120 1152" y="341">\\\/`-.`.___,-'||\/|\/|||</text>
+<text color="#ffba4c" x="128 136 144 152 160 168 176 200 208 408 416 424 432 440 448 456" y="85">.d$$P^":$"^T$$b.</text>
+<text color="#ffbd73" x="200" y="981">F</text>
+<text color="#ffbf4f" x="144 152 160 168 176 184 192 200 208 216 224 368 376 384 392 400 408 416 424 432 440" y="69">.g$$$P^T$$b""^^T$$$p.</text>
+<text color="#ffc003" x="664 704 720 752 760 768 792 824 832 840 864 904 912 936 944 968 1008 1016 1048 1056 1064 1088 1104 1112 1152" y="325">\\|\_/|`-.\`'/||||\_/||\|</text>
+<text color="#ffc22e" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 376 384 392 400 408 416 424 432 440" y="293">$$$$$$$$$$$$$$;`T$$$$:Tb</text>
+<text color="#ffc352" x="168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416" y="53">.g$$$$$$P^^""j$$b""""^^T$$$$$$p.</text>
+<text color="#ffc53c" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 360 368 376 384 392 400 408 416 424 432" y="277">$$$$$$$$$$$$$$$`T$$p._;$b</text>
+<text color="#ffc705" x="656 704 712 720 728 752 784 824 832 864 880 888 904 920 928 936 944 1024 1048 1080 1104 1152" y="309">\,-'//\,'|\//,`.|//\||</text>
+<text color="#ffc855" x="192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392" y="37">_.gd$$$$$$$$$$$$$$$$$$bp._</text>
+<text color="#ffc883" x="168" y="981">D</text>
+<text color="#ffc947" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 264 272 280 288 296 336 344 352 360 368 376 416 424 432 440 448" y="261">:$$$$$$$$$$$$$$P`^^^'"^T$p.lb`TP</text>
+<text color="#ffcc51" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 392 400 408 416 424 432 440 448 456" y="245">:$$$$$$$$$$$$$$bT$$$$$P^^T$p.`T$$$$$$;</text>
+<text color="#ffcd58" x="232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352" y="21">_..gggggppppp.._</text>
+<text color="#ffcd8a" x="152" y="981">O</text>
+<text color="#ffce1f" x="648 688 696 728 736 744 760 768 776 784 840 848 864 880 896 912 944 1032 1040 1056 1064 1072 1080 1128 1152" y="293">\\//,'_`.|,'////|,'_`.|||</text>
+<text color="#ffd05a" x="128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 368 376 384 392 400 408 416 424 432 440 448 456" y="229">:$$$$$$$$$$$$$$:$$$$$$$$$_"^T$bpd$$$$,</text>
+<text color="#ffd363" x="136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448 456" y="213">d$$$$$$$$$$$$$$$$$$$$$$$P^"^T$$$$P^^T$$$;</text>
+<text color="#ffd392" x="136" y="981">O</text>
+<text color="#ffd538" x="632 640 680 696 728 752 760 784 808 816 856 864 872 880 888 912 920 944 1032 1048 1056 1080 1120 1128 1152" y="277">\.\\|__||/,','_`.||__|\||</text>
+<text color="#ffd66b" x="144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392 400 408 416 424 432 440 448" y="197">.d$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$p._.g.</text>
+<text color="#ffd899" x="120" y="981">G</text>
+<text color="#ffda73" x="136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384 392" y="181">'-'T$$$$$$$$$$$$$$$$$$bggpd$$$$b.</text>
+<text color="#ffdb4b" x="624 680 688 728 768 776 784 808 824 856 864 888 896 904 944 984 992 1032 1064 1072 1080 1112 1128 1152" y="261">\__\'-.|/`.___|\/|'-.\||</text>
+<text color="#ffdd7a" x="160 168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376" y="165">d$$$$$$$$$$$$$$$$$$P^^T$$$$P</text>
+<text color="#ffe082" x="168 176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368 376 384" y="149">d$$$$$$$$$$$$$$$$$$$$$$$$$b.</text>
+<text color="#ffe08a" x="40 56 312 40 48 56 64 304 312 320 40 56 312 40 56 312 40 48 56 64 304 312 320 40 56 312" y="709 709 709 725 725 725 725 725 725 725 741 741 741 997 997 997 1013 1013 1013 1013 1013 1013 1013 1029 1029 1029">|__|(+)(+)|~~|__|(+)(+)|~~</text>
+<text color="#ffe25a" x="624 632 640 648 712 720 768 808 832 840 848 880 888 896 904 944 976 1000 1032 1064 1104 1128 1136 1144" y="245">_,-'`.||/`.\,-'|\/||\|`.</text>
+<text color="#ffe389" x="176 184 192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352 360 368" y="133">.d$$$$$$$$$$$$$$$$$$$$bp.</text>
+<text color="#ffe3a8" x="88" y="981">S</text>
+<text color="#ffe790" x="192 200 208 216 224 232 240 248 256 264 272 280 288 296 304 312 320 328 336 344 352" y="117">.gg$$$$bpd$$$p.d$bpp.</text>
+<text color="#ffe867" x="656 664 672 680 688 696 704 776 784 792 800 880 888 912 920 952 960 968 1008 1016 1024 1072 1080 1088 1096" y="229">_.----.____,'_\__________</text>
+<text color="#ffe9a8" x="272 296 320 288 296 304 312" y="1237 1237 1237 1253 1253 1253 1253">`''`VV'</text>
+<text color="#ffe9b0" x="72" y="981">I</text>
+<text color="#ffea97" x="208 216 224 232 264 272 280" y="101">T$b.T$b</text>
+<text color="#ffed9e" x="216 232 256 264 272" y="85">;`:$;</text>
+<text color="#ffef74" x="896 904 912" y="213">,'\</text>
+<text color="#fff0a5" x="264 272 280 296 304" y="69">d$PT;</text>
+<rect x=".5" y=".5" width="1215" height="1759" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

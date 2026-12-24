@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 384" width="856" height="384" fill="currentColor">
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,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)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.t1{color:#ffa2a0;animation:t1 3s linear infinite}@keyframes t1{0%,to{color:#ff88b2}95.83%{color:#ffa2a0}}
+.t2{color:#ffcd71;animation:t2 3s linear infinite}@keyframes t2{0%,to{color:#ffb68d}95.83%{color:#ffcd71}}
+.t3{color:#ff90ad;animation:t3 3s linear infinite}@keyframes t3{0%,to{color:#ff74bd}95.83%{color:#ff90ad}}
+.t4{color:#ff97a8;animation:t4 3s linear infinite}@keyframes t4{0%,to{color:#ff7bba}95.83%{color:#ff97a8}}
+.t5{color:#ffdb59;animation:t5 3s linear infinite}@keyframes t5{0%,to{color:#ffc57c}95.83%{color:#ffdb59}}
+.t6{color:#ff87b3;animation:t6 3s linear infinite}@keyframes t6{0%,to{color:#ff69c2}95.83%{color:#ff87b3}}
+.t7{color:#1ba682;animation:t7 3s linear infinite}@keyframes t7{0%,to{color:#0e1f2e}12.5%{color:#0b1227}37.5%{color:#123439}66.67%{color:#135f4c}95.83%{color:#1ba682}99.99%{color:#1ba682}}
+.t8{color:#18896c;animation:t8 3s linear infinite}@keyframes t8{0%,to{color:#102d35}25%{color:#0c1428}95.83%{color:#18896c}99.99%{color:#18896c}}
+.t9{color:#135849;animation:t9 3s linear infinite}@keyframes t9{0%,to{color:#134e44}45.83%{color:#0b1227}95.83%{color:#135849}}
+.t10{color:#134741;animation:t10 3s linear infinite}@keyframes t10{0%,to{color:#135e4b}54.17%{color:#0b1227}95.83%{color:#134741}}
+.t11{color:#12373a;animation:t11 3s linear infinite}@keyframes t11{0%,to{color:#17785f}66.67%{color:#0b1026}95.83%{color:#12373a}99.99%{color:#12373a}}
+.t12{color:#0d192b;animation:t12 3s linear infinite}@keyframes t12{0%,to{color:#1baf8a}33.33%{color:#135f4c}87.5%{color:#0c1328}95.83%{color:#0d192b}99.99%{color:#0d192b}}
+.t13{color:#0d172a;animation:t13 3s linear infinite}@keyframes t13{0%,to{color:#1dcda0}45.83%{color:#135d4b}95.83%{color:#0d172a}99.99%{color:#0d172a}}
+.t14{color:#0f2631;animation:t14 3s linear infinite}@keyframes t14{0%,to{color:#21e9b6}54.17%{color:#14634f}95.83%{color:#0f2631}99.99%{color:#0f2631}}
+.t15{color:#123539;animation:t15 3s linear infinite}@keyframes t15{0%,to{color:#3fecba}12.5%{color:#1de8b6}66.67%{color:#13604d}95.83%{color:#123539}99.99%{color:#123539}}
+.t16{color:#134540;animation:t16 3s linear infinite}@keyframes t16{0%,to{color:#52eebd}25%{color:#1de4b2}79.17%{color:#135e4b}95.83%{color:#134540}99.99%{color:#134540}}
+.t17{color:#135648;animation:t17 3s linear infinite}@keyframes t17{0%,to{color:#63f1c1}33.33%{color:#22e9b6}95.83%{color:#135648}99.99%{color:#135648}}
+.t18{color:#188569;animation:t18 3s linear infinite}@keyframes t18{0%,to{color:#7ef2ca}54.17%{color:#28eab7}95.83%{color:#188569}99.99%{color:#188569}}
+.t19{color:#1aa27f;animation:t19 3s linear infinite}@keyframes t19{0%,to{color:#8bdcd8}12.5%{color:#7cf5c8}66.67%{color:#22e9b6}95.83%{color:#1aa27f}99.99%{color:#1aa27f}}
+.t20{color:#1ddbac;animation:t20 3s linear infinite}@keyframes t20{0%,to{color:#9cadef}37.5%{color:#79f4c7}95.83%{color:#1ddbac}99.99%{color:#1ddbac}}
+.t21{color:#31eab8;animation:t21 3s linear infinite}@keyframes t21{0%,to{color:#a192f8}45.83%{color:#7df3c9}95.83%{color:#31eab8}99.99%{color:#31eab8}}
+.t22{color:#48edbc;animation:t22 3s linear infinite}@keyframes t22{0%,to{color:#a87bfd}58.33%{color:#7bf5c8}95.83%{color:#48edbc}99.99%{color:#48edbc}}
+.t23{color:#ff79ba;animation:t23 3s linear infinite}@keyframes t23{0%,to{color:#ff57c9}95.83%{color:#ff79ba}}
+.t24{color:#135a49;animation:t24 3s linear infinite}@keyframes t24{0%,to{color:#134c43}41.67%{color:#0b1227}95.83%{color:#135a49}}
+.t25{color:#0d1a2b;animation:t25 3s linear infinite}@keyframes t25{0%,to{color:#1bad88}33.33%{color:#135d4b}87.5%{color:#0b1026}95.83%{color:#0d1a2b}99.99%{color:#0d1a2b}}
+.t26{color:#0c1529;animation:t26 3s linear infinite}@keyframes t26{0%,to{color:#1dca9e}41.67%{color:#14634f}95.83%{color:#0c1529}99.99%{color:#0c1529}}
+.t27{color:#0f2430;animation:t27 3s linear infinite}@keyframes t27{0%,to{color:#1de8b6}54.17%{color:#13604d}95.83%{color:#0f2430}99.99%{color:#0f2430}}
+.t28{color:#113338;animation:t28 3s linear infinite}@keyframes t28{0%,to{color:#3cebb9}12.5%{color:#1de4b2}66.67%{color:#135e4b}95.83%{color:#113338}99.99%{color:#113338}}
+.t29{color:#134340;animation:t29 3s linear infinite}@keyframes t29{0%,to{color:#51eebd}25%{color:#1de1b0}75%{color:#146450}95.83%{color:#134340}99.99%{color:#134340}}
+.t30{color:#135447;animation:t30 3s linear infinite}@keyframes t30{0%,to{color:#61f0c1}33.33%{color:#1ee9b6}95.83%{color:#135447}99.99%{color:#135447}}
+.t31{color:#146853;animation:t31 3s linear infinite}@keyframes t31{0%,to{color:#70f3c5}45.83%{color:#1de5b3}95.83%{color:#146853}99.99%{color:#146853}}
+.t32{color:#178367;animation:t32 3s linear infinite}@keyframes t32{0%,to{color:#7cf5c8}54.17%{color:#24e9b7}95.83%{color:#178367}99.99%{color:#178367}}
+.t33{color:#1a9f7d;animation:t33 3s linear infinite}@keyframes t33{0%,to{color:#8aded7}12.5%{color:#7bf5c8}45.83%{color:#50eebd}66.67%{color:#1ee9b6}95.83%{color:#1a9f7d}99.99%{color:#1a9f7d}}
+.t34{color:#1dd8a9;animation:t34 3s linear infinite}@keyframes t34{0%,to{color:#9bafee}33.33%{color:#7df3c9}95.83%{color:#1dd8a9}99.99%{color:#1dd8a9}}
+.t35{color:#46edbb;animation:t35 3s linear infinite}@keyframes t35{0%,to{color:#a67bfe}58.33%{color:#7af5c7}95.83%{color:#46edbb}99.99%{color:#46edbb}}
+.t36{color:#59efbf;animation:t36 3s linear infinite}@keyframes t36{0%,to{color:#b97af6}12.5%{color:#a47cff}66.67%{color:#7ef2ca}95.83%{color:#59efbf}99.99%{color:#59efbf}}
+.t37{color:#68f1c3;animation:t37 3s linear infinite}@keyframes t37{0%,to{color:#c7e}25%{color:#a47ffe}79.17%{color:#7cf5c8}95.83%{color:#68f1c3}99.99%{color:#68f1c3}}
+.t38{color:#ff76bc;animation:t38 3s linear infinite}@keyframes t38{0%,to{color:#ff52cb}95.83%{color:#ff76bc}}
+.t39{color:#134b43;animation:t39 3s linear infinite}@keyframes t39{0%,to{color:#135b4a}54.17%{color:#0b1026}}
+.t40{color:#123a3b;animation:t40 3s linear infinite}@keyframes t40{0%,to{color:#16735b}62.5%{color:#0c1328}95.83%{color:#123a3b}99.99%{color:#123a3b}}
+.t41{color:#102b34;animation:t41 3s linear infinite}@keyframes t41{0%,to{color:#198f71}20.83%{color:#135d4b}75%{color:#0b1227}95.83%{color:#102b34}99.99%{color:#102b34}}
+.t42{color:#0f2230;animation:t42 3s linear infinite}@keyframes t42{0%,to{color:#1de5b3}54.17%{color:#135e4b}95.83%{color:#0f2230}99.99%{color:#0f2230}}
+.t43{color:#113237;animation:t43 3s linear infinite}@keyframes t43{0%,to{color:#39ebb9}12.5%{color:#1de1b0}62.5%{color:#146450}95.83%{color:#113237}99.99%{color:#113237}}
+.t44{color:#13423f;animation:t44 3s linear infinite}@keyframes t44{0%,to{color:#4feebd}20.83%{color:#1ee9b6}75%{color:#14624e}95.83%{color:#13423f}99.99%{color:#13423f}}
+.t45{color:#135246;animation:t45 3s linear infinite}@keyframes t45{0%,to{color:#60f0c0}33.33%{color:#1de5b3}95.83%{color:#135246}99.99%{color:#135246}}
+.t46{color:#146551;animation:t46 3s linear infinite}@keyframes t46{0%,to{color:#6ef2c4}45.83%{color:#1de3b1}95.83%{color:#146551}99.99%{color:#146551}}
+.t47{color:#178065;animation:t47 3s linear infinite}@keyframes t47{0%,to{color:#7bf5c8}54.17%{color:#21e9b6}95.83%{color:#178065}99.99%{color:#178065}}
+.t48{color:#1a9c7b;animation:t48 3s linear infinite}@keyframes t48{0%,to{color:#89e0d6}12.5%{color:#7af5c7}62.5%{color:#2aeab7}95.83%{color:#1a9c7b}99.99%{color:#1a9c7b}}
+.t49{color:#1cb890;animation:t49 3s linear infinite}@keyframes t49{0%,to{color:#93c9e2}20.83%{color:#7df3c9}37.5%{color:#6af2c3}75%{color:#26eab7}95.83%{color:#1cb890}99.99%{color:#1cb890}}
+.t50{color:#1dd6a7;animation:t50 3s linear infinite}@keyframes t50{0%,to{color:#9bb1ed}33.33%{color:#7cf5c8}87.5%{color:#21e9b6}95.83%{color:#1dd6a7}99.99%{color:#1dd6a7}}
+.t51{color:#2beab7;animation:t51 3s linear infinite}@keyframes t51{0%,to{color:#a098f6}45.83%{color:#7af5c8}95.83%{color:#2beab7}99.99%{color:#2beab7}}
+.t52{color:#44ecbb;animation:t52 3s linear infinite}@keyframes t52{0%,to{color:#a47bff}54.17%{color:#7ef2ca}95.83%{color:#44ecbb}99.99%{color:#44ecbb}}
+.t53{color:#57efbf;animation:t53 3s linear infinite}@keyframes t53{0%,to{color:#b77af7}12.5%{color:#a47ffe}66.67%{color:#7cf5c8}95.83%{color:#57efbf}99.99%{color:#57efbf}}
+.t54{color:#67f1c2;animation:t54 3s linear infinite}@keyframes t54{0%,to{color:#ca78ef}25%{color:#a382fd}75%{color:#80efcc}95.83%{color:#67f1c2}99.99%{color:#67f1c2}}
+.t55{color:#74f4c6;animation:t55 3s linear infinite}@keyframes t55{0%,to{color:#dd74e6}33.33%{color:#a47bff}83.33%{color:#83ead0}95.83%{color:#74f4c6}99.99%{color:#74f4c6}}
+.t56{color:#82ecce;animation:t56 3s linear infinite}@keyframes t56{0%,to{color:#ee70de}45.83%{color:#a47efe}95.83%{color:#82ecce}99.99%{color:#82ecce}}
+.t57{color:#ff68c3;animation:t57 3s linear infinite}@keyframes t57{0%,to{color:#ff41d0}95.83%{color:#ff68c3}}
+.t58{color:#ff59c8;animation:t58 3s linear infinite}@keyframes t58{0%,to{color:#f958d4}41.67%{color:#ff40d0}}
+.t59{color:#147960;animation:t59 3s linear infinite}@keyframes t59{0%,to{color:#080c1e}66.67%{color:#0f4b3c}95.83%{color:#147960}99.99%{color:#147960}}
+.t60{color:#ff47ce;animation:t60 3s linear infinite}@keyframes t60{0%,to{color:#f36ad7}83.33%{color:#ff40d0}95.83%{color:#ff47ce}}
+.t61{color:#fb52d3;animation:t61 3s linear infinite}@keyframes t61{0%,to{color:#ec7cdb}95.83%{color:#fb52d3}}
+.t62{color:#d1903e;animation:t62 3s linear infinite}@keyframes t62{0%,to{color:#d2923f}4.17%{color:#e2a847}91.67%{color:#e2a847}}
+.t63{color:#efc065;animation:t63 3s linear infinite}@keyframes t63{0%,to{color:#eebf63}4.17%{color:#fbde92}91.67%{color:#fbde92}95.83%{color:#efc065}}
+.t64{color:#fbde92;animation:t64 3s linear infinite}@keyframes t64{0%,to{color:#c8853a}4.16%{color:#c8853a}4.17%{color:#eebf63}91.67%{color:#eebf63}95.83%{color:#fbde92}99.99%{color:#fbde92}}
+.t65{color:#f7d483;animation:t65 3s linear infinite}@keyframes t65{0%,to{color:#ce8c3d}4.17%{color:#e0a546}91.67%{color:#e0a546}95.82%{color:#e0a546}95.83%{color:#f7d483}99.99%{color:#f7d483}}
+.t66{color:#e0a546;animation:t66 3s linear infinite}@keyframes t66{0%,to{color:#ca873b}91.67%{color:#ce8c3d}95.83%{color:#e0a546}}
+.t67{color:#e7ae49;animation:t67 3s linear infinite}@keyframes t67{0%,to{color:#dc9f44}4.17%{color:#ebb655}91.67%{color:#ebb655}}
+.t68{color:#ebb655;animation:t68 3s linear infinite}@keyframes t68{0%,to{color:#e0a446}91.67%{color:#dc9f44}95.83%{color:#ebb655}}
+.t69{color:#fadc8e;animation:t69 3s linear infinite}@keyframes t69{0%,to{color:#cf8e3e}4.17%{color:#f1c66e}91.67%{color:#f1c66e}95.83%{color:#fadc8e}99.99%{color:#fadc8e}}
+.t70{color:#f1c66e;animation:t70 3s linear infinite}@keyframes t70{0%,to{color:#e2a847}4.17%{color:#cf8e3e}91.67%{color:#cf8e3e}95.83%{color:#f1c66e}}
+.t71{color:#d3923f;animation:t71 3s linear infinite}@keyframes t71{0%,to{color:#ebb857}4.17%{color:#e2a747}91.67%{color:#e2a747}95.83%{color:#d3923f}}
+.t72{color:#e2a747;animation:t72 3s linear infinite}@keyframes t72{0%,to{color:#e8b14c}}
+.t73{color:#eebe62;animation:t73 3s linear infinite}@keyframes t73{0%,to{color:#f7d381}4.16%{color:#f7d381}4.17%{color:#e1a646}91.67%{color:#e1a646}}
+.t74{color:#e1a646;animation:t74 3s linear infinite}@keyframes t74{0%,to{color:#f5ce7b}91.67%{color:#f7d381}95.82%{color:#f7d381}95.83%{color:#e1a646}}
+.t75{color:#ca863b;animation:t75 3s linear infinite}@keyframes t75{0%,to{color:#f6d281}4.16%{color:#f6d281}4.17%{color:#ca873b}95.83%{color:#ca863b}99.99%{color:#ca863b}}
+.t76{color:#ca873b;animation:t76 3s linear infinite}@keyframes t76{0%,to{color:#eebd60}4.17%{color:#f6d281}91.67%{color:#f6d281}95.82%{color:#f6d281}95.83%{color:#ca873b}}
+.t77{color:#d3923f;animation:t77 3s linear infinite}@keyframes t77{0%,to{color:#e6ad49}4.17%{color:#d79841}95.83%{color:#d3923f}}
+.t78{color:#d79841;animation:t78 3s linear infinite}@keyframes t78{0%,to{color:#e6ad49}91.67%{color:#e6ad49}95.83%{color:#d79841}}
+.t79{color:#f0c46a;animation:t79 3s linear infinite}@keyframes t79{0%,to{color:#e4aa48}91.67%{color:#db9e43}95.83%{color:#f0c46a}}
+.t80{color:#db9e43;animation:t80 3s linear infinite}@keyframes t80{0%,to{color:#dea245}}
+.t81{color:#fadc8e;animation:t81 3s linear infinite}@keyframes t81{0%,to{color:#e0a546}4.16%{color:#e0a546}4.17%{color:#f7d483}95.83%{color:#fadc8e}99.99%{color:#fadc8e}}
+.t82{color:#d89a42;animation:t82 3s linear infinite}@keyframes t82{0%,to{color:#ebb655}91.67%{color:#e7ae49}95.83%{color:#d89a42}}
+.t83{color:#d99c43;animation:t83 3s linear infinite}@keyframes t83{0%,to{color:#f1c66e}4.17%{color:#fadc8e}91.67%{color:#fadc8e}95.82%{color:#fadc8e}95.83%{color:#d99c43}}
+.t84{color:#fde49a;animation:t84 3s linear infinite}@keyframes t84{0%,to{color:#e7ae49}4.17%{color:#d89a42}91.67%{color:#d89a42}95.82%{color:#d89a42}95.83%{color:#fde49a}99.99%{color:#fde49a}}
+.t85{color:#eebd61;animation:t85 3s linear infinite}@keyframes t85{0%,to{color:#e2a747}4.17%{color:#d3923f}91.67%{color:#d3923f}95.83%{color:#eebd61}}
+.t86{color:#f9da8b;animation:t86 3s linear infinite}@keyframes t86{0%,to{color:#fadc8e}4.16%{color:#fadc8e}4.17%{color:#d99c43}91.67%{color:#d99c43}95.82%{color:#d99c43}95.83%{color:#f9da8b}}
+.t87{color:#ecb859;animation:t87 3s linear infinite}@keyframes t87{0%,to{color:#d3923f}4.17%{color:#eebd61}91.67%{color:#eebd61}95.83%{color:#ecb859}}
+.t88{color:#f4cd79;animation:t88 3s linear infinite}@keyframes t88{0%,to{color:#e1a646}4.17%{color:#eebe62}91.67%{color:#eebe62}95.83%{color:#f4cd79}}
+.t89{color:#e4aa48;animation:t89 3s linear infinite}@keyframes t89{0%,to{color:#ca873b}91.67%{color:#ca863b}95.83%{color:#e4aa48}}
+.t90{color:#cd8b3c;animation:t90 3s linear infinite}@keyframes t90{0%,to{color:#eebe62}4.17%{color:#f4cd79}91.67%{color:#f4cd79}95.82%{color:#f4cd79}95.83%{color:#cd8b3c}}
+.t91{color:#c8853a;animation:t91 3s linear infinite}@keyframes t91{0%,to{color:#d79841}95.83%{color:#c8853a}}
+.t92{color:#ecb95a;animation:t92 3s linear infinite}@keyframes t92{0%,to{color:#ca863b}4.17%{color:#e4aa48}91.67%{color:#e4aa48}95.83%{color:#ecb95a}}
+.t93{color:#e3aa48;animation:t93 3s linear infinite}@keyframes t93{0%,to{color:#d89a42}4.16%{color:#d89a42}4.17%{color:#fde49a}91.67%{color:#fde49a}95.82%{color:#fde49a}95.83%{color:#e3aa48}}
+.t94{color:#cd8a3c;animation:t94 3s linear infinite}@keyframes t94{0%,to{color:#d99c43}4.16%{color:#d99c43}4.17%{color:#f9da8b}91.67%{color:#f9da8b}95.82%{color:#f9da8b}95.83%{color:#cd8a3c}}
+.t95{color:#f0c268;animation:t95 3s linear infinite}@keyframes t95{0%,to{color:#eebd61}}
+.t96{color:#f0c268;animation:t96 3s linear infinite}@keyframes t96{0%,to{color:#ecb859}4.17%{color:#f0c268}95.83%{color:#f0c268}}
+.t97{color:#f6d17e;animation:t97 3s linear infinite}@keyframes t97{0%,to{color:#f4cd79}4.16%{color:#f4cd79}4.17%{color:#cd8b3c}91.67%{color:#cd8b3c}95.82%{color:#cd8b3c}95.83%{color:#f6d17e}}
+.t98{color:#d79942;animation:t98 3s linear infinite}@keyframes t98{0%,to{color:#1c2a3c}29.17%{color:#1c2a3c}33.32%{color:#1c2a3c}33.33%{color:#d79942}95.83%{color:#d79942}99.99%{color:#d79942}}
+.v{visibility:hidden;animation:3s steps(1) infinite}.p{visibility:visible}
+@keyframes k1{0%{visibility:visible}4.2%{visibility:hidden}}.v0{animation-name:k1;animation-delay:-3s}
+@keyframes k2{0%{visibility:visible}12.533%{visibility:hidden}}.v1{animation-name:k2;animation-delay:-3s}
+@keyframes k3{0%{visibility:visible}41.7%{visibility:hidden}}.v2{animation-name:k3;animation-delay:-3s}
+@keyframes k4{0%{visibility:visible}95.867%{visibility:hidden}}.v3{animation-name:k4;animation-delay:-3s}
+.v4{animation-name:k1;animation-delay:-2.875s}
+.v5{animation-name:k2;animation-delay:-2.875s}
+@keyframes k5{0%{visibility:visible}45.867%{visibility:hidden}}.v6{animation-name:k5;animation-delay:-2.875s}
+.v7{animation-name:k4;animation-delay:-2.875s}
+@keyframes k6{0%{visibility:visible}25.033%{visibility:hidden}}.v8{animation-name:k6;animation-delay:-2.75s}
+@keyframes k7{0%{visibility:visible}91.7%{visibility:hidden}}.v9{animation-name:k7;animation-delay:-2.75s}
+.v10{animation-name:k1;animation-delay:-2.625s}
+@keyframes k8{0%{visibility:visible}87.533%{visibility:hidden}}.v11{animation-name:k8;animation-delay:-2.625s}
+.v12{animation-name:k1;animation-delay:-2.5s}
+.v13{animation-name:k1;animation-delay:-2.375s}
+.v14{animation-name:k1;animation-delay:-2.25s}
+@keyframes k9{0%{visibility:visible}37.533%{visibility:hidden}}.v15{animation-name:k9;animation-delay:-2.25s}
+@keyframes k10{0%{visibility:visible}75.033%{visibility:hidden}}.v16{animation-name:k10;animation-delay:-2.25s}
+@keyframes k11{0%{visibility:visible}8.367%{visibility:hidden}}.v17{animation-name:k11;animation-delay:-2.125s}
+.v18{animation-name:k1;animation-delay:-2s}
+.v19{animation-name:k1;animation-delay:-1.875s}
+.v20{animation-name:k11;animation-delay:-1.75s}
+.v21{animation-name:k6;animation-delay:-1.75s}
+@keyframes k12{0%{visibility:visible}58.367%{visibility:hidden}}.v22{animation-name:k12;animation-delay:-1.75s}
+.v23{animation-name:k1;animation-delay:-1.5s}
+@keyframes k13{0%{visibility:visible}50.033%{visibility:hidden}}.v24{animation-name:k13;animation-delay:-1.5s}
+.v25{animation-name:k11;animation-delay:-1.375s}
+.v26{animation-name:k1;animation-delay:-1.125s}
+.v27{animation-name:k11;animation-delay:-1.125s}
+.v28{animation-name:k1;animation-delay:-1s}
+.v29{animation-name:k1;animation-delay:-0.875s}
+.v30{animation-name:k11;animation-delay:-0.875s}
+.v31{animation-name:k6;animation-delay:-0.875s}
+.v32{animation-name:k11;animation-delay:-0.75s}
+.v33{animation-name:k6;animation-delay:-0.75s}
+.v34{animation-name:k1;animation-delay:-0.625s}
+.v35{animation-name:k1;animation-delay:-0.5s}
+@keyframes k14{0%{visibility:visible}16.7%{visibility:hidden}}.v36{animation-name:k14;animation-delay:-0.5s}
+.v37{animation-name:k1;animation-delay:-0.375s}
+.v38{animation-name:k11;animation-delay:-0.375s}
+.v39{animation-name:k1;animation-delay:-0.25s}
+.v40{animation-name:k1;animation-delay:-0.125s}
+.b{shape-rendering:crispEdges}
+.d{fill:none;stroke:currentColor;stroke-width:2.7;stroke-linecap:round}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path class="b" color="#1a2036" d="M312 8h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm32-64h16.5v16.5h-16.5zm48 0h16.5v16.5h-16.5zm0 64h16.5v16.5h-16.5zm32-32h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm48-64h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm32-64h16.5v16.5h-16.5zm0 96h16.5v16.5h-16.5z"/>
+<path class="b" color="#1c2a3c" d="M112 216h8.5v16.5h-8.5zm8 96h8.5v16.5h-8.5z"/>
+<path class="b" color="#23f5ff" d="M392 40h16.5v16.5h-16.5zm0 64h16.5v16.5h-16.5z"/>
+<path class="b" color="#3bff14" d="M424 8h16.5v16.5h-16.5zm0 96h16.5v16.5h-16.5z"/>
+<path class="b" color="#7b2fff" d="M344 40h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5z"/>
+<path class="b" color="#935c2e" d="M88 344h120.5v16.5h-120.5z"/>
+<path class="b" color="#a8c8e8" d="M88 216h8.5v16.5h-8.5zm8 16h8.5v16.5h-8.5zm16 16h16.5v16.5h-16.5zm8 48h8.5v16.5h-8.5zm8-16h8.5v16.5h-8.5zm0-16h16.5v16.5h-16.5zm32 0h8.5v16.5h-8.5zm16-16h8.5v16.5h-8.5zm8-16h8.5v16.5h-8.5zm8-16h8.5v16.5h-8.5zm0 112h8.5v16.5h-8.5z"/>
+<path class="b" color="#f8ff2f" d="M472 104h16.5v16.5h-16.5z"/>
+<path class="b" color="#ff2fd0" d="M312 104h16.5v16.5h-16.5zm192-64h16.5v16.5h-16.5zm0 32h16.5v16.5h-16.5z"/>
+<path class="b t63" d="M104 232h8.5v16.5h-8.5z"/>
+<path class="b t65" d="M112 232h8.5v16.5h-8.5z"/>
+<path class="b t67" d="M120 232h8.5v16.5h-8.5z"/>
+<path class="b t69" d="M128 232h8.5v16.5h-8.5z"/>
+<path class="b t71" d="M136 232h16.5v16.5h-16.5z"/>
+<path class="b t73" d="M152 232h8.5v16.5h-8.5z"/>
+<path class="b t75" d="M160 232h8.5v16.5h-8.5z"/>
+<path class="b t77" d="M168 232h8.5v16.5h-8.5z"/>
+<path class="b t79" d="M176 232h8.5v16.5h-8.5z"/>
+<path class="b t84" d="M128 248h8.5v16.5h-8.5z"/>
+<path class="b t86" d="M136 248h8.5v16.5h-8.5z"/>
+<path class="b t87" d="M144 248h16.5v16.5h-16.5z"/>
+<path class="b t90" d="M160 248h8.5v16.5h-8.5z"/>
+<path class="b t92" d="M168 248h8.5v16.5h-8.5z"/>
+<path class="b t96" d="M144 264h16.5v16.5h-16.5z"/>
+<g class="v v0">
+<path class="b" color="#f6d280" d="M144 296h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v1">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v4">
+<path class="b" color="#f6d17e" d="M144 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v5">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v7 p">
+<path class="b" color="#efc065" d="M120 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v8">
+<path class="b" color="#f6d280" d="M144 296h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v9 p">
+<path class="b" color="#f6d17e" d="M144 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v11 p">
+<path class="b" color="#d89a42" d="M152 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v12">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v13">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v15">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v17">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v19">
+<path class="b" color="#f6d280" d="M144 296h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v21">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v22 p">
+<path class="b" color="#f6d17e" d="M136 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v24 p">
+<path class="b" color="#cf8d3d" d="M160 328h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v25">
+<path class="b" color="#f6d280" d="M144 296h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v28">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v29">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v31">
+<path class="b" color="#f6d280" d="M144 296h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v34">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v35">
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v39">
+<path class="b" color="#f6d280" d="M144 280h8.5v16.5h-8.5z"/>
+</g>
+<g class="v v40 p">
+<path class="b" color="#d69740" d="M128 328h8.5v16.5h-8.5z"/>
+<path class="b" color="#f6d280" d="M144 312h8.5v16.5h-8.5z"/>
+</g>
+<path class="b" color="#1c2a3c" d="M120 312h8.5v8.5h-8.5zm8-8h8.5v8.5h-8.5zm8-8h8.5v8.5h-8.5z"/>
+<text color="#1cc4cc" x="400" y="149">5</text>
+<path class="d" color="#2af6ff" d="M142 106h0m4 0h0m4 0h0m-8 4h0m4 0h0m4 0h0m-8 4h0m4 0h0m4 0h0m-4 4h0m0 4h0m0 4h0"/>
+<text color="#2fcc10" x="432" y="149">9</text>
+<path class="d" color="#4a5578" d="M122 14h0m4 0h0m4 0h0m4 0h0m4 0h0m4 0h0m12 0h0m4 0h0m4 0h0m-48 4h0m4 0h0m4 0h0m8 0h0m8 0h0m16 0h0m8 0h0m4 0h0m4 0h0m4 0h0m-56 4h0m4 0h0m8 0h0m32 0h0m8 0h0m4 0h0m-76 4h0m4 0h0m16 0h0m56 0h0m12 0h0m-88 4h0m4 0h0m88 0h0m4 0h0m-96 4h0m16 0h0m72 0h0m8 0h0m4 0h0m-100 4h0m96 0h0m4 0h0m-112 4h0m4 0h0m4 0h0m104 0h0m-116 4h0m4 0h0m-4 4h0m8 0h0m-8 4h0m4 0h0m-12 4h0m140 0h0m-140 4h0m4 0h0m4 0h0m128 0h0m4 0h0m-140 4h0m4 0h0m136 0h0m4 0h0m0 4h0m-144 4h0m4 0h0m136 0h0m4 0h0m0 4h0m-144 4h0m144 0h0m0 4h0m0 4h0m0 4h0m0 4h0m0 4h0m-144 4h0m4 0h0m136 0h0m4 0h0m-144 4h0m140 0h0m4 0h0m-144 4h0m4 0h0m136 0h0m4 0h0m-144 4h0m4 0h0m4 0h0m128 0h0m4 0h0m-12 4h0m4 4h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-116 4h0m4 0h0m104 0h0m4 0h0m-112 4h0m4 0h0m4 0h0m96 0h0m4 0h0m-104 4h0m4 0h0m8 0h0m80 0h0m4 0h0m4 0h0m-96 4h0m4 0h0m8 0h0m76 0h0m4 0h0m-72 4h0m56 0h0m-60 4h0m4 0h0m4 0h0m8 0h0m32 0h0m4 0h0m4 0h0m4 0h0m-52 4h0m4 0h0m4 0h0m4 0h0m4 0h0m4 0h0m12 0h0m4 0h0m4 0h0m8 0h0"/>
+<text color="#6225cc" x="352" y="149">7</text>
+<text color="#8a88a8" x="120 128 136 144 152 160 376 384 392 400 408 416 424 432 440 448 456 464 680 688 696 704 712" y="181">analogbinary-clockclock</text><text color="#8a88a8" x="104 112 120 128 136 144 152 160 168" y="373">hourglass</text>
+<path class="b" color="#935c2e" d="M88 208h120.5v8.5h-120.5z"/>
+<path class="b" color="#a8c8e8" d="M88 336h8.5v8.5h-8.5zm8-104h8.5v8.5h-8.5zm0 88h8.5v16.5h-8.5zm8-72h8.5v8.5h-8.5zm0 64h8.5v8.5h-8.5zm8-8h8.5v8.5h-8.5zm8-40h8.5v8.5h-8.5zm0 32h8.5v8.5h-8.5zm8-16h8.5v8.5h-8.5zm8 8h8.5v8.5h-8.5zm16-8h8.5v8.5h-8.5zm8 8h8.5v8.5h-8.5zm8-24h8.5v8.5h-8.5zm0 32h8.5v8.5h-8.5zm8-48h8.5v8.5h-8.5zm0 56h8.5v16.5h-8.5zm8 16h8.5v8.5h-8.5zm8-88h8.5v8.5h-8.5zm0 96h8.5v8.5h-8.5z"/>
+<path class="b" color="#b8743a" d="M88 216h120.5v8.5h-120.5zm0 128h120.5v8.5h-120.5z"/>
+<text color="#c6cc25" x="480" y="149">1</text>
+<text color="#cc25a6" x="320 512" y="149">16</text>
+<path class="d" color="#ff40d0" d="M142 34h0m0 4h0m0 4h0m0 4h0m0 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m-4 4h0m4 0h0m4 0h0m-8 4h0m4 0h0m4 0h0m-8 4h0m4 0h0m4 0h0m-8 4h0m0 4h0m0 4h0m0 4h0"/>
+<path class="d" color="#ffe14a" d="M146 90h0m4 0h0m4 0h0m56 0h0m4 0h0m-68 4h0m4 0h0m8 0h0m4 0h0m4 0h0m4 0h0m4 0h0m4 0h0m-32 4h0m4 0h0m32 0h0m4 0h0m4 0h0m4 0h0m4 0h0m4 0h0m-56 4h0m4 0h0m56 0h0m4 0h0"/>
+<path class="d" color="#fff" d="M146 14h0m4 0h0m-4 4h0m0 4h0m-36 4h0m36 0h0m36 0h0m-72 4h0m72 0h0m-76 4h0m72 0h0m24 8h0m4 0h0m0 4h0m-4 4h0m8 0h0m-4 4h0m4 0h0m-120 4h0m112 0h0m-128 32h0m4 0h0m4 0h0m-8 8h0m16 24h0m120 0h0m-128 4h0m4 0h0m124 0h0m-128 4h0m8 0h0m-4 4h0m28 12h0m64 0h0m4 4h0m-76 4h0m4 0h0m36 0h0m32 0h0m4 0h0m-72 4h0m36 0h0m0 4h0m4 0h0"/>
+<path class="d t1" d="M106 22h0m4 0h0"/>
+<path class="d t2" d="M178 22h0m4 0h0"/>
+<path class="d t3" d="M86 38h0"/>
+<path class="d t4" d="M94 30h0m-4 4h0m4 0h0m-4 4h0"/>
+<path class="d t5" d="M202 38h0"/>
+<path class="d t6" d="M78 50h0m0 4h0"/>
+<path class="t7" d="M628 47h4.5v2h-4.5z"/>
+<path class="t8" d="M632 47h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="t9" d="M651 49h2v7.5h-2zm0-2h5.5v2h-5.5z"/>
+<path class="t10" d="M656 47h8.5v2h-8.5z"/>
+<path class="t11" d="M664 47h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="t12" d="M683 49h2v7.5h-2zm0-2h5.5v2h-5.5z"/>
+<path class="t13" d="M688 47h8.5v2h-8.5z"/>
+<path class="t14" d="M696 47h4v2h-4z"/>
+<path class="t15" d="M707 49h2v7.5h-2zm0-2h5.5v2h-5.5z"/>
+<path class="t16" d="M712 47h8.5v2h-8.5z"/>
+<path class="t17" d="M720 47h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="t18" d="M740 47h4.5v2h-4.5z"/>
+<path class="t19" d="M744 47h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="t20" d="M763 49h2v7.5h-2zm0-2h5.5v2h-5.5z"/>
+<path class="t21" d="M768 47h8.5v2h-8.5z"/>
+<path class="t22" d="M776 47h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="d t23" d="M70 66h0m0 4h0"/>
+<path class="t24" d="M635 56h2v16.5h-2z"/>
+<path class="t25" d="M667 56h2v16.5h-2z"/>
+<path class="t26" d="M675 56h2v8h-2z"/>
+<path class="t27" d="M683 56h2v7h-2zm0 7h5.5v2h-5.5z"/>
+<path class="t28" d="M688 63h8.5v2h-8.5z"/>
+<path class="t29" d="M696 63h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="t30" d="M707 56h2v7h-2zm0 7h5.5v2h-5.5z"/>
+<path class="t31" d="M712 63h8.5v2h-8.5z"/>
+<path class="t32" d="M720 63h5v2h-5zm3-7h2v7h-2zm0 9h2v7.5h-2z"/>
+<path class="t33" d="M731 56h2v8h-2z"/>
+<path class="t34" d="M747 56h2v16.5h-2z"/>
+<path class="t35" d="M763 56h2v7h-2zm0 9h2v7.5h-2zm0-2h5.5v2h-5.5z"/>
+<path class="t36" d="M768 63h8.5v2h-8.5z"/>
+<path class="t37" d="M776 63h5v2h-5zm3 2h2v7.5h-2z"/>
+<path class="d t38" d="M70 74h0m0 4h0m0 4h0m0 4h0"/>
+<path class="t39" d="M628 79h4.5v2h-4.5z"/>
+<path class="t40" d="M632 79h8.5v2h-8.5zm3-7h2v7h-2z"/>
+<path class="t41" d="M640 79h4v2h-4z"/>
+<path class="t42" d="M667 72h2v8h-2z"/>
+<path class="t43" d="M675 72h2v8h-2z"/>
+<path class="t44" d="M683 72h2v7h-2zm0 7h5.5v2h-5.5z"/>
+<path class="t45" d="M688 79h8.5v2h-8.5z"/>
+<path class="t46" d="M696 79h5v2h-5zm3-7h2v7h-2z"/>
+<path class="t47" d="M707 72h2v7h-2zm0 7h5.5v2h-5.5z"/>
+<path class="t48" d="M712 79h8.5v2h-8.5z"/>
+<path class="t49" d="M720 79h5v2h-5zm3-7h2v7h-2z"/>
+<path class="t50" d="M731 72h2v8h-2z"/>
+<path class="t51" d="M740 79h4.5v2h-4.5z"/>
+<path class="t52" d="M744 79h8.5v2h-8.5zm3-7h2v7h-2z"/>
+<path class="t53" d="M752 79h4v2h-4z"/>
+<path class="t54" d="M763 72h2v7h-2zm0 7h5.5v2h-5.5z"/>
+<path class="t55" d="M768 79h8.5v2h-8.5z"/>
+<path class="t56" d="M776 79h5v2h-5zm3-7h2v7h-2z"/>
+<path class="d t57" d="M70 90h0m0 4h0m0 4h0m0 4h0"/>
+<path class="d t58" d="M70 106h0m0 4h0"/>
+<text class="t59" x="600 608 616 624 632 640 648 656 664 680 688 704 712 720 728 736 744 752 760 776 784 792 800" y="117">Thursday,24December2026</text>
+<path class="d t60" d="M78 122h0m0 4h0"/>
+<path class="d t61" d="M86 138h0"/>
+<path class="b t62" d="M104 232h8.5v8.5h-8.5z"/>
+<path class="b t64" d="M112 232h8.5v8.5h-8.5z"/>
+<path class="b t66" d="M120 232h8.5v8.5h-8.5z"/>
+<path class="b t68" d="M128 232h8.5v8.5h-8.5z"/>
+<path class="b t70" d="M136 232h8.5v8.5h-8.5z"/>
+<path class="b t72" d="M144 232h16.5v8.5h-16.5z"/>
+<path class="b t74" d="M160 232h8.5v8.5h-8.5z"/>
+<path class="b t76" d="M168 232h8.5v8.5h-8.5z"/>
+<path class="b t78" d="M176 232h8.5v8.5h-8.5z"/>
+<path class="b t80" d="M184 232h8.5v8.5h-8.5z"/>
+<path class="b t81" d="M112 248h8.5v8.5h-8.5z"/>
+<path class="b t82" d="M120 248h8.5v8.5h-8.5z"/>
+<path class="b t83" d="M128 248h8.5v8.5h-8.5z"/>
+<path class="b t85" d="M136 248h16.5v8.5h-16.5z"/>
+<path class="b t88" d="M152 248h8.5v8.5h-8.5z"/>
+<path class="b t89" d="M160 248h8.5v8.5h-8.5z"/>
+<path class="b t91" d="M168 248h8.5v8.5h-8.5z"/>
+<path class="b t93" d="M128 264h8.5v8.5h-8.5z"/>
+<path class="b t94" d="M136 264h8.5v8.5h-8.5z"/>
+<path class="b t95" d="M144 264h16.5v8.5h-16.5z"/>
+<path class="b t97" d="M160 264h8.5v8.5h-8.5z"/>
+<path class="b t98" d="M112 336h8.5v8.5h-8.5z"/>
+<g class="v v0">
+<path class="b" color="#1c2a3c" d="M120 328h8.5v8.5h-8.5z"/>
+<path class="b" color="#f6d17e" d="M144 336h8.5v8.5h-8.5z"/>
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v1">
+<path class="b" color="#d89a42" d="M152 336h8.5v8.5h-8.5z"/>
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v2">
+<path class="b" color="#f6d17e" d="M136 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v3">
+<path class="b" color="#d69740" d="M128 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v4">
+<path class="b" color="#f6d280" d="M144 304h8.5v8.5h-8.5zm0 24h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v5">
+<path class="b" color="#f6d280" d="M144 312h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v6">
+<path class="b" color="#cf8d3d" d="M160 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v7 p">
+<path class="b" color="#1c2a3c" d="M120 328h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v8">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v9 p">
+<path class="b" color="#f4cb76" d="M144 328h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v10">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v11 p">
+<path class="b" color="#f4cb76" d="M152 328h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v12">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5zm0 32h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v13">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5zm0 32h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v14">
+<path class="b" color="#f6d280" d="M144 312h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v15">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v16 p">
+<path class="b" color="#cf8d3d" d="M168 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v17">
+<path class="b" color="#f6d280" d="M144 312h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v18">
+<path class="b" color="#f6d280" d="M144 304h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v19">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5zm0 16h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v20">
+<path class="b" color="#f6d280" d="M144 304h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v21">
+<path class="b" color="#f6d280" d="M144 312h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v22 p">
+<path class="b" color="#e6ad48" d="M136 328h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v23">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v24 p">
+<path class="b" color="#db9e43" d="M160 328h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v25">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v26">
+<path class="b" color="#f6d280" d="M144 288h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v27">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v28">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5zm0 40h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v29">
+<path class="b" color="#f6d280" d="M144 312h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v30">
+<path class="b" color="#f6d280" d="M144 288h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v31">
+<path class="b" color="#f6d280" d="M144 296h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v32">
+<path class="b" color="#f6d280" d="M144 320h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v33 p">
+<path class="b" color="#eebd61" d="M176 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v34">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v35">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5zm0 32h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v36 p">
+<path class="b" color="#ebb655" d="M104 336h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v37">
+<path class="b" color="#f6d280" d="M144 288h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v38">
+<path class="b" color="#f6d280" d="M144 320h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v39">
+<path class="b" color="#f6d280" d="M144 280h8.5v8.5h-8.5z"/>
+</g>
+<g class="v v40 p">
+<path class="b" color="#d99c43" d="M128 328h8.5v8.5h-8.5z"/>
+<path class="b" color="#f6d280" d="M144 288h8.5v16.5h-8.5zm0 24h8.5v8.5h-8.5z"/>
+</g>
+<style>@keyframes seam{0%,to{opacity:1}6%,94%{opacity:0}}.seam{opacity:0;animation:seam 3s linear infinite}</style><path class="seam" fill="#0d0d14" d="M1 32h854v344H1z"/>
+<rect x=".5" y=".5" width="855" height="383" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

@@ -1,0 +1,30 @@
+title: Castle
+group: fantasy
+base #d8dbe8,#8f94ae,#5a5f7a vertical
+body #23263a,#171926 vertical
+rect 24 2 9 3 #8a7aff,#5a4ad8 vertical
+rect 9 5 9 3 #8a7aff,#5a4ad8 vertical
+rect 39 5 11 3 #8a7aff,#5a4ad8 vertical
+rect 26 0 6 2 #ff6a6a,#ff3a5a vertical
+rect 12 3 5 2 #ff6a6a,#ff3a5a vertical
+rect 41 3 7 2 #ff6a6a,#ff3a5a vertical
+charsin 0 5 60 11 "o+n" #ffd24a,#ff9a2e vertical
+rect 23 12 11 4 #b07a3f
+rect 0 16 62 2 #6fbf5a,#2f6a2f vertical
+---
+                            |\
+                            |/
+                           /^\
+             |\           /   \           |\
+             |/          /_____\          |/
+            /^\          | . . |         /^\
+           /   \    _   _|  n  |_   _   /   \
+          /_____\__| |_| |     | |_| |_/_____\
+          | o   |                      |   o |
+          |     |    .-.        .-.    |     |
+          |   . |   | + |      | + |   | .   |
+          |     |    '-'  .--.  '-'    |     |
+          | .   |        /||||\        |   . |
+          |     |  .    | |||| |    .  |     |
+       ___|_____|_______|_||||_|_______|_____|___
+      ~~  ~   ~~~    ~  /======\  ~  ~~   ~   ~~

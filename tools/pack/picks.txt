@@ -1,0 +1,58 @@
+# Favourites. "spectre fonts pick" shows them, "spectre random", "-f random"
+# and the studio draw from them. Every one is easy to read and complete enough
+# for ordinary words. After a change run: go run ./tools/pack
+
+# FIGlet: solid blocks
+ansi-shadow ansi-regular ansi-compact blurvision-ascii dos-rebel rebel terrace
+bloody delta-corps-priest-1 the-edge electronic elite calvin-s pagga mono-9
+mono-12 small-mono-9 small-mono-12 small-block classy coder-mini halfiwi
+maxiwi miniwi koholint kompaktblk terminus big-mono-9
+linguaholic-shadow-3d linguaholic-neon linguaholic-rounded
+linguaholic-mini-block future future-smooth rusto rustofat tmplr emboss
+emboss-2 js-stick-letters rubifont
+
+# FIGlet: classic line drawing
+standard big small slant small-slant shadow small-shadow script small-script
+doom ogre speed star-wars rounded rectangles graffiti larry-3d epic stop
+sub-zero chunky cricket cyberlarge cybermedium bell bulbhead contessa crawford
+crawford2 graceful isometric1 isometric2 isometric3 isometric4 impossible
+lean merlin1 modular nancyj pawp peaks puffy rammstein red-phoenix
+rowan-cap serifcap slant-relief small-caps soft spliff stforek swamp-land
+sweet tinker-toy twisted varsity wet-letter thin tubular tiles diamond
+
+# FIGlet: dense and decorated
+3-d 3d-ascii 3d-diagonal alligator alligator2 banner3-d basic big-money-ne
+big-money-nw big-money-se big-money-sw blocks broadway caligraphy caligraphy2
+colossal cosmike dancing-font def-leppard fire-font-k fire-font-s flower-power
+fraktur georgia11 georgi16 ghost ghoulish gothic henry-3d hollywood jacky
+jazmine keyboard lil-devil nscript nv-script o8 patorjks-cheese poison roman
+rozzo slide thick train trek univers whimsy dot-matrix
+
+# TheDraw: one colouring of each family
+anniversaryb anniversaryr argdn-fire area-green beyond1blu beyond1org
+bloodsmlcol blocktronics braindmgorg braindmgcyn brazen-cyan
+cfh-3-cyan chaosengpurp chaotic-purp city-red code-red color colorrounded
+courier-cyan creep-green cyanid-purpl cybercrborg cybercrbppl cybercrime
+descent-1-cy developred dragonftred eleutheria-b evolution-re exile
+exodus-gold explosion-cy falcons-marg fantasy-purp font-28-cyn font-37-drip-2
+font-48-sols font-59-red font-59-cyn font-81-cyan font-84-purp garden-green
+glare-purple gnarly-cyan greenie hardwired-pl hemi inertia-purp innocence-cy
+insanity invasion keys kiss-my-b lostsouls lucretia-red majic-purple
+mysterybye neurosis-1-p nightmare nirvana onkelzcyan onkelzpurple onkelzred
+pharcyde-cya pushead resistance-2 review romannscyan roy-fiver-re royfour
+rozzy rozzy-purple rozzy-red sabotage-col salvation-cy shadowlandsp
+shallow-cyan stats steel-cyan stripeslrgc stupid-green super supreme-purp
+talent thieves1shc tusse unchained-cy unsane unsane-red unsane-green
+usaflag-colo wicked wpaint yazoo-cyan
+
+# Outline
+audiowide bangers black-ops-one bungee bungee-inline bungee-shade butcherman
+codystar creepster eater ewert fascinate-inline faster-one geostar jersey-10
+londrina-shadow major-mono-display megrim-medium metal-mania monoton nosifer
+pacifico press-start-2p righteous rye silkscreen stalinist-one
+unifrakturcook-bold vast-shadow vt323 wallpoet
+
+# Pens and pixels
+ems-allure ems-elfin ems-nixish ems-osmotron hershey-gothic-english
+hershey-script-complex hershey-roman-triplex hershey-times-italic
+arcade amiga-topaz c64-system ibm-pc-vga unscii-fantasy unscii-mcr spleen-8x16

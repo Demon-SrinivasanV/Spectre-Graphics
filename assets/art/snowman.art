@@ -1,0 +1,35 @@
+title: Snowman
+group: seasons
+base #ffffff,#c8dcff vertical
+body #2c3a58,#1d2740 vertical
+rect 8 0 13 5 #8f94ae,#3f4460 vertical
+charsin 8 5 13 4 "o" #9fd8ff
+charsin 8 6 13 3 ">=" #ff8a2e
+rect 11 8 9 1 #ff5a5a
+charsin 8 9 8 2 "\" #ff5a5a
+rect 0 8 7 7 #b07a3f
+rect 22 8 8 7 #b07a3f
+charsin 8 11 13 9 "@" #ff5a5a
+rect 0 20 34 1 #dfeaff
+---
+           _______
+          |       |
+          |       |
+          |=======|
+        __|_______|__
+           / o o \
+          |   >   |
+           \ '-' /
+  \  |    .=======.    |  /
+   \_|_  /  \\  .  \  _|_/
+     | `/    \\ @   \' |
+       |         .   |
+       |        @    |
+        \           /
+        .`---------'.
+       /      @      \
+      |       .       |
+      |       @       |
+      |               |
+       \             /
+ _______`-._______.-'_______

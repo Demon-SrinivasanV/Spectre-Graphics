@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 448" width="336" height="448" fill="currentColor">
+<title>spectre say --who owl</title>
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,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)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.b{shape-rendering:crispEdges}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<path fill="#1a1a28" d="M0 31V8a8 8 0 0 1 8-8h320a8 8 0 0 1 8 8v23z"/>
+<path class="b" color="#2a1b0a" d="M72 360h192.5v16.5h-192.5z"/>
+<path class="b" color="#2b1c0b" d="M128 344h56.5v16.5h-56.5z"/>
+<path class="b" color="#2d1d0b" d="M112 328h88.5v16.5h-88.5z"/>
+<path class="b" color="#2e1e0c" d="M104 312h104.5v16.5h-104.5z"/>
+<path class="b" color="#301f0d" d="M96 296h120.5v16.5h-120.5z"/>
+<path class="b" color="#31200d" d="M88 280h136.5v16.5h-136.5z"/>
+<path class="b" color="#33210d" d="M88 264h136.5v16.5h-136.5z"/>
+<path class="b" color="#35220e" d="M88 248h136.5v16.5h-136.5z"/>
+<path class="b" color="#36240f" d="M88 232h136.5v16.5h-136.5z"/>
+<path class="b" color="#38250f" d="M88 216h136.5v16.5h-136.5z"/>
+<path class="b" color="#392610" d="M88 200h136.5v16.5h-136.5z"/>
+<path class="b" color="#3b2710" d="M88 184h136.5v16.5h-136.5z"/>
+<path class="b" color="#3c2811" d="M96 168h120.5v16.5h-120.5z"/>
+<path class="b" color="#3e2912" d="M104 152h104.5v16.5h-104.5z"/>
+<text color="#28c840" x="40" y="21">●</text>
+<text color="#6e4922" x="72 80 88 96 104 112 120 128 136 144 152 160 168 176 184 192 200 208 216 224 232 240 248 256" y="373">========mm===mm=========</text>
+<text color="#775027" x="128 136 168 176" y="357">""""</text>
+<text color="#80572c" x="112 120 128 136 144 152 160 168 176 184 192" y="341">`.\_____/.'</text>
+<text color="#885f31" x="104 120 184 200" y="325">\\//</text>
+<path color="#8a88a8" d="M100 88v-5q0-4 4-4v1q-3 0-3 3v5z"/>
+<text color="#8ad8ff" x="160 168 176 184 192" y="21">--who</text>
+<path color="#8e8cac" d="M104 79h8.5v1h-8.5z"/>
+<text color="#916635" x="96 112 192 208" y="309">\\//</text>
+<path color="#928fb0" d="M100 88h1v16.5h-1zm12-9h8.5v1h-8.5z"/>
+<path color="#9593b4" d="M120 79h8.5v1h-8.5z"/>
+<g color="#9997b8"><path d="M128 79h8.5v1h-8.5z"/><path d="M100 104v4q0 4 4 4v-1q-3 0-3-3v-4z"/></g>
+<text color="#9a6e3a" x="88 104 200 216" y="293">||||</text>
+<path color="#9d9abc" d="M104 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<path color="#a19ec0" d="M112 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<text color="#a3763f" x="88 104 200 216" y="277">||||</text>
+<path color="#a5a2c4" d="M120 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<g color="#a9a6c8"><path d="M128 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/><path d="M128 120h.7l7.3 14.6v1.4h-.7l-7.3-14.6zM136 136h.7l7.3 14.6v1.4h-.7l-7.3-14.6z"/></g>
+<path color="#aca9cb" d="M136 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<text color="#ad7f47" x="88 104 128 144 160 176 200 216" y="261">|\vvvv/|</text>
+<path color="#b0add0" d="M144 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<path color="#b4b1d4" d="M152 111h8.5v1h-8.5zm32-32h8.5v1h-8.5z"/>
+<text color="#b58951" x="88 96 208 216" y="245">|\/|</text>
+<g color="#b8b5d8"><path d="M160 111h8.5v1h-8.5z"/><path d="M192 79q5 0 5 4v5h-1v-5q0-3-4-3z"/></g>
+<path color="#bcb8dc" d="M168 111h8.5v1h-8.5z"/>
+<text color="#bf945c" x="88 112 120 128 176 184 192 216" y="229">|\_/\_/|</text>
+<path color="#c0bce0" d="M176 111h8.5v1h-8.5zm20-23h1v16.5h-1z"/>
+<path color="#c4c0e4" d="M184 111h8.5v1h-8.5z"/>
+<text color="#c89e66" x="88 104 136 152 168 200 216" y="213">|||||||</text>
+<text color="#c8a8ff" x="64 72 80 88 96 104 112" y="21">spectre</text>
+<path color="#c8c4e8" d="M197 104v4q0 4-5 4v-1q4 0 4-3v-4z"/>
+<text color="#d1a970" x="88 112 128 152 176 192 216" y="197">|/\^/\|</text>
+<text color="#d8d8e8" x="112 120 128 136 152 160 168 176" y="101">Who?You.</text>
+<text color="#dab47a" x="96 120 184 208" y="181">/__\</text>
+<text color="#e3bf85" x="104 112 120 128 136 144 152 160 168 176 184 192 200" y="165">/\_________/\</text>
+<text color="#e8e8f4" x="128 136 144 208 216 224" y="21">sayowl</text>
+<text color="#f5dfb5" x="120 136 152 168 184 120 136 152 168 184 128 144 160 176 136 152 168" y="277 277 277 277 277 293 293 293 293 293 309 309 309 309 325 325 325">vvvvvvvvvvvvvvvvv</text>
+<text color="#febc2e" x="24" y="21">●</text>
+<text color="#ff5f57" x="8" y="21">●</text>
+<text color="#ff9a2e" x="152" y="229">V</text>
+<text color="#ffe14a" x="120 184" y="213">OO</text>
+<rect x=".5" y=".5" width="335" height="447" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

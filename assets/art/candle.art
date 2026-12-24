@@ -1,0 +1,26 @@
+title: Candle
+group: seasons
+base #fff6dc,#e8d8b0 vertical
+rect 2 0 11 7 #fff9d0,#ffc42e,#ff6a1c vertical
+body #4a3f28,#33291a vertical
+fill rect 3 1 9 6 #5a3008
+rect 0 16 20 3 #e8b04a,#8a5f1c vertical
+---
+       ,
+      / \
+     /   \
+    (  .  )
+    ( ( ) )
+     \ ' /
+      `|'
+    .--|--.
+    |`-.-'|
+    |  (  |
+    |   ) |
+    |     |
+    |     |
+    |     |  __
+    |     | /  \
+  __|_____|__  |
+ \___________)_/
+  `---------'

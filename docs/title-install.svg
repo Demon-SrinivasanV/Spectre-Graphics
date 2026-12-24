@@ -1,0 +1,475 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 160" width="816" height="160" fill="currentColor">
+<style>
+@font-face{font-family:s;src:url(data:font/woff;base64,d09GRgABAAAAAATEAAoAAAAABhgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAAA9AAAAFYAAABWjQKLE2NtYXAAAAFMAAAAZwAAALQBMgT1Z2x5ZgAAAbQAAAD/AAABLOK8MYNoZWFkAAACtAAAADYAAAA2B/8A4GhoZWEAAALsAAAAIQAAACQIuAIMaG10eAAAAxAAAAAkAAAAJCtZCK5sb2NhAAADNAAAACgAAAAoAAAGIG1heHAAAANcAAAAHwAAACAAQAJ9bmFtZQAAA3wAAAEpAAACSjQxTedwb3N0AAAEqAAAABwAAAAg/4EAWwABBNEBkAAFAAAFMwWZAAABHgUzBZkAAAPXAGYCEgAAAgsGCQMIBAICBOcAJv/SAPn7AgAAKAAAAABQZkVkAEAAJwBgBhT+FAGaB20B42AAAd//3wAAAAB42lTHsQnCQBhA4S93eoqIlTukCckaFhnA4iAZT9zAQbRwmV8I1/jgKx6SrMNVdkK1c8PFUVL0BpNZtUaw/bj9EhHf+MQ7XvGMh85/Z3AHFPRNh6FJGDEhY272qE3BghWH3wAp9RYbAHjaXI8tTzNBAIRn9uOa17xhaS6EEMTmUkEQl+ZC8PyC/gfI5cwZakARHL5JRTWqgj9AcigUojmxqUIgKiqoqGj4WBZCWxCMnXmeZCBQhL4q9DUkGkDTWNOyxhYKvit3/CT0G/9f5qfRHlah2JBDUWkHCdAkRlQ32n04sb/u2QtPYs4UGmAWy6TJhb8fHDMdhUterDZTQEzYXjoyk3DqPdthBIDIP4/U4dqfMZHnlZ/dafdaghgDqqsdNNDMjI3t+EHU/kS7Nzf8w/5jQrbkZuWfv+GoBxAIu6oO5dId2wNVv6eh7HR+vnFLzcQiyn/5R24Pwm2Uhyue4WsASQdRGQAAAQAAAAJeuOOyQoFfDzz1AB8IAAAAAADTwiv4AAAAANPCK/j7iv0BBb4IOQAAAAgAAAABAAAAAHjaYmBkYGDP/SfLwMBy8XfXfxHWfQyMDKiAEzAAjkwFywAAAATRAGgE0QIQBNEBkwTRAekE0QBmBNEA1wTRAGYE0QAABNEBFwAAAAAAAAAwAAAAUAAAAHQAAACQAAAArAAAAMwAAADsAAABDAAAASx42mJgZGBg4GTiYdBmyGZgY2BiQAasDCyAAQAP3QDAAHjadM+/b9RAFMTxj0lAkCIFRXTlFhQgITtAh2ggNEjQEJTe8e3dmVxsyz8CkfjbI3QrB6RI183bnTdvvnhq5UB2+Ax3zDqzcDfrR46zk1kfWGQvZn1okX2Y9WPPsx+zfuIku888tsn+ODMZBSu91rXgs+in0oVJcK7UGATftBqt4JNW60ouONPq3OrV1jYp66XKK8Fbp069E1y6TXu10WDUi0rXXgu+aFQp66OtreD7v6whTdEg6t2IlnJHDzpWNqnlOjmDMuUHtUbQmVzaqlWCZaIs09+Rc52omhv9Z9zdXJtsU9Y+1773i9R2UKc5ePPAee/bEY467xUKy5npxiQ3aE16lWil1Se6XCMaFX6pXakViWS3+1uus9EpfE20UWMQ/w4AAZFcPwAAAHjaYmBmYGBgYGD4X8cQxcDAwMiABgADACsqAdw=)}
+text{font-family:s,ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:13.288px;text-rendering:geometricPrecision}
+.t1{color:#cef9e2;animation:t1 4s linear infinite}@keyframes t1{0%,to{color:#17745b}2.08%{color:#166d55}4.17%{color:#166f57}20.83%{color:#20a987}29.17%{color:#39b790}39.58%{color:#51c59a}70.83%{color:#93edbe}83.33%{color:#aef6ce}97.92%{color:#cef9e2}99.99%{color:#cef9e2}}
+.t2{color:#cbf9e0;animation:t2 4s linear infinite}@keyframes t2{0%,to{color:#17795f}4.17%{color:#156b54}22.92%{color:#21ab89}37.5%{color:#49c197}72.92%{color:#95eebf}81.25%{color:#a6f5c9}97.92%{color:#cbf9e0}99.99%{color:#cbf9e0}}
+.t3{color:#c8f9de;animation:t3 4s linear infinite}@keyframes t3{0%,to{color:#187e63}6.25%{color:#156c55}25%{color:#23ad8a}35.42%{color:#41bc94}75%{color:#96efc0}97.92%{color:#c8f9de}99.99%{color:#c8f9de}}
+.t4{color:#c4f8dc;animation:t4 4s linear infinite}@keyframes t4{0%,to{color:#198368}6.25%{color:#166d56}8.33%{color:#166e56}25%{color:#20a986}39.58%{color:#47c096}75%{color:#93edbe}97.92%{color:#c4f8dc}99.99%{color:#c4f8dc}}
+.t5{color:#c1f8da;animation:t5 4s linear infinite}@keyframes t5{0%,to{color:#19886c}8.33%{color:#156b54}25%{color:#1fa483}29.17%{color:#28af8b}37.5%{color:#3fbb93}77.08%{color:#94eebf}97.92%{color:#c1f8da}99.99%{color:#c1f8da}}
+.t6{color:#bef7d8;animation:t6 4s linear infinite}@keyframes t6{0%,to{color:#1a8d70}10.42%{color:#156b54}29.17%{color:#23ad89}43.75%{color:#4ac197}77.08%{color:#92ecbd}85.42%{color:#a3f4c7}97.92%{color:#bef7d8}99.99%{color:#bef7d8}}
+.t7{color:#81e2b3;animation:t7 4s linear infinite}@keyframes t7{0%,to{color:#55c89c}20.83%{color:#20a986}37.5%{color:#166e56}39.58%{color:#166d56}58.33%{color:#24ad8a}68.75%{color:#42bc94}97.92%{color:#81e2b3}}
+.t8{color:#7de1b1;animation:t8 4s linear infinite}@keyframes t8{0%,to{color:#57ca9e}10.42%{color:#41bc94}20.83%{color:#23ad8a}39.58%{color:#156c55}41.67%{color:#166f57}58.33%{color:#21aa87}72.92%{color:#48c097}97.92%{color:#7de1b1}}
+.t9{color:#53c69b;animation:t9 4s linear infinite}@keyframes t9{0%,to{color:#83e3b4}29.17%{color:#44be95}41.67%{color:#21ab89}60.42%{color:#156b54}79.17%{color:#22ac89}85.42%{color:#36b58f}97.92%{color:#53c69b}}
+.t10{color:#4fc49a;animation:t10 4s linear infinite}@keyframes t10{0%,to{color:#86e5b6}29.17%{color:#47c096}41.67%{color:#25ae8a}50%{color:#1b9375}60.42%{color:#166e56}62.5%{color:#166d55}79.17%{color:#20a886}97.92%{color:#4fc49a}}
+.t11{color:#4cc398;animation:t11 4s linear infinite}@keyframes t11{0%,to{color:#89e7b8}33.33%{color:#41bc94}43.75%{color:#23ad8a}62.5%{color:#156c55}64.58%{color:#166f57}81.25%{color:#21aa87}97.92%{color:#4cc398}99.99%{color:#4cc398}}
+.t12{color:#3cb992;animation:t12 4s linear infinite}@keyframes t12{0%,to{color:#98efc1}39.58%{color:#43bd95}50%{color:#26ae8a}56.25%{color:#1d9b7c}68.75%{color:#166f57}70.83%{color:#156c55}87.5%{color:#20a785}97.92%{color:#3cb992}99.99%{color:#3cb992}}
+.t13{color:#38b790;animation:t13 4s linear infinite}@keyframes t13{0%,to{color:#9bf1c3}37.5%{color:#4bc298}52.08%{color:#24ad8a}70.83%{color:#166d55}72.92%{color:#166e56}89.58%{color:#20a987}97.92%{color:#38b790}99.99%{color:#38b790}}
+.t14{color:#35b58f;animation:t14 4s linear infinite}@keyframes t14{0%,to{color:#9ef2c4}25%{color:#69d6a6}41.67%{color:#45be95}54.17%{color:#22ac89}72.92%{color:#156b54}91.67%{color:#21ab89}97.92%{color:#35b58f}99.99%{color:#35b58f}}
+.t15{color:#cbf9e0;animation:t15 4s linear infinite}@keyframes t15{0%,to{color:#17795f}4.17%{color:#156a53}22.92%{color:#21ac89}37.5%{color:#49c197}72.92%{color:#95eebf}81.25%{color:#a7f5ca}97.92%{color:#cbf9e0}99.99%{color:#cbf9e0}}
+.t16{color:#c8f9de;animation:t16 4s linear infinite}@keyframes t16{0%,to{color:#187e63}6.25%{color:#156c55}25%{color:#23ad8a}35.42%{color:#41bc94}75%{color:#96efc0}97.92%{color:#c8f9de}99.99%{color:#c8f9de}}
+.t17{color:#c4f8dc;animation:t17 4s linear infinite}@keyframes t17{0%,to{color:#198367}6.25%{color:#166d55}8.33%{color:#166e56}25%{color:#20a987}41.67%{color:#4cc298}75%{color:#93edbe}97.92%{color:#c4f8dc}99.99%{color:#c4f8dc}}
+.t18{color:#c1f8da;animation:t18 4s linear infinite}@keyframes t18{0%,to{color:#19886c}8.33%{color:#156b54}25%{color:#1fa483}29.17%{color:#28af8b}39.58%{color:#44be95}77.08%{color:#94eebf}97.92%{color:#c1f8da}99.99%{color:#c1f8da}}
+.t19{color:#b8f7d4;animation:t19 4s linear infinite}@keyframes t19{0%,to{color:#1c9779}12.5%{color:#156b54}29.17%{color:#1fa382}33.33%{color:#28af8b}47.92%{color:#4dc399}81.25%{color:#94eebf}97.92%{color:#b8f7d4}99.99%{color:#b8f7d4}}
+.t20{color:#b5f6d2;animation:t20 4s linear infinite}@keyframes t20{0%,to{color:#1e9c7d}14.58%{color:#156b54}33.33%{color:#22ac89}37.5%{color:#30b38d}81.25%{color:#91ecbd}97.92%{color:#b5f6d2}99.99%{color:#b5f6d2}}
+.t21{color:#7ee1b1;animation:t21 4s linear infinite}@keyframes t21{0%,to{color:#57ca9e}10.42%{color:#41bc94}20.83%{color:#23ad89}39.58%{color:#156b54}58.33%{color:#21aa87}75%{color:#4dc399}97.92%{color:#7ee1b1}}
+.t22{color:#7adfaf;animation:t22 4s linear infinite}@keyframes t22{0%,to{color:#5acc9f}16.67%{color:#35b58f}22.92%{color:#21ab89}41.67%{color:#156b54}60.42%{color:#22ac89}72.92%{color:#45be95}97.92%{color:#7adfaf}}
+.t23{color:#75dcac;animation:t23 4s linear infinite}@keyframes t23{0%,to{color:#61d1a2}18.75%{color:#37b690}25%{color:#23ad8a}43.75%{color:#156c55}45.83%{color:#166f57}58.33%{color:#1d9b7c}64.58%{color:#26ae8a}75%{color:#43bd95}97.92%{color:#75dcac}}
+.t24{color:#71daaa;animation:t24 4s linear infinite}@keyframes t24{0%,to{color:#64d3a3}20.83%{color:#35b58f}27.08%{color:#21ac89}45.83%{color:#156a53}64.58%{color:#21ac89}70.83%{color:#35b58f}97.92%{color:#71daaa}}
+.t25{color:#6ed9a9;animation:t25 4s linear infinite}@keyframes t25{0%,to{color:#67d4a5}20.83%{color:#39b790}29.17%{color:#20a987}45.83%{color:#166f57}47.92%{color:#156c55}66.67%{color:#23ad8a}72.92%{color:#37b690}95.83%{color:#6ad6a6}97.92%{color:#6ed9a9}}
+.t26{color:#50c59a;animation:t26 4s linear infinite}@keyframes t26{0%,to{color:#86e5b6}29.17%{color:#47c096}41.67%{color:#25ae8a}50%{color:#1b9375}60.42%{color:#166e56}62.5%{color:#166d56}79.17%{color:#20a886}97.92%{color:#50c59a}}
+.t27{color:#4cc398;animation:t27 4s linear infinite}@keyframes t27{0%,to{color:#89e7b8}33.33%{color:#41bc94}43.75%{color:#23ad89}62.5%{color:#156c55}64.58%{color:#166f57}81.25%{color:#21aa87}97.92%{color:#4cc398}99.99%{color:#4cc398}}
+.t28{color:#49c197;animation:t28 4s linear infinite}@keyframes t28{0%,to{color:#8ce8b9}31.25%{color:#49c197}45.83%{color:#21ab89}64.58%{color:#156b54}83.33%{color:#22ac89}97.92%{color:#49c197}99.99%{color:#49c197}}
+.t29{color:#42bd94;animation:t29 4s linear infinite}@keyframes t29{0%,to{color:#92ecbd}37.5%{color:#41bc94}47.92%{color:#23ad8a}66.67%{color:#156c55}68.75%{color:#166f57}85.42%{color:#21aa87}97.92%{color:#42bd94}99.99%{color:#42bd94}}
+.t30{color:#38b790;animation:t30 4s linear infinite}@keyframes t30{0%,to{color:#9bf1c3}39.58%{color:#46bf96}52.08%{color:#24ad8a}70.83%{color:#166d55}72.92%{color:#166f57}89.58%{color:#20a987}97.92%{color:#38b790}99.99%{color:#38b790}}
+.t31{color:#35b58f;animation:t31 4s linear infinite}@keyframes t31{0%,to{color:#9ef2c4}20.83%{color:#72dbab}43.75%{color:#40bb93}54.17%{color:#21ac89}72.92%{color:#156b54}91.67%{color:#21ab89}97.92%{color:#35b58f}99.99%{color:#35b58f}}
+.t32{color:#31b38e;animation:t32 4s linear infinite}@keyframes t32{0%,to{color:#a1f4c6}41.67%{color:#48c097}54.17%{color:#27ae8b}60.42%{color:#1d9c7c}72.92%{color:#166f57}75%{color:#156c55}91.67%{color:#20a785}97.92%{color:#31b38e}99.99%{color:#31b38e}}
+.t33{color:#28af8b;animation:t33 4s linear infinite}@keyframes t33{0%,to{color:#a7f5ca}25%{color:#72dbab}43.75%{color:#4ac197}58.33%{color:#22ac89}77.08%{color:#156b54}93.75%{color:#1fa483}97.92%{color:#28af8b}99.99%{color:#28af8b}}
+.t34{color:#c4f8dc;animation:t34 4s linear infinite}@keyframes t34{0%,to{color:#198367}6.25%{color:#166d55}8.33%{color:#166f57}25%{color:#20a987}43.75%{color:#51c59a}75%{color:#93edbe}97.92%{color:#c4f8dc}99.99%{color:#c4f8dc}}
+.t35{color:#c1f8da;animation:t35 4s linear infinite}@keyframes t35{0%,to{color:#19886b}8.33%{color:#156b54}25%{color:#1fa483}29.17%{color:#28af8b}41.67%{color:#49c197}77.08%{color:#95eebf}97.92%{color:#c1f8da}99.99%{color:#c1f8da}}
+.t36{color:#bef7d8;animation:t36 4s linear infinite}@keyframes t36{0%,to{color:#1a8d70}8.33%{color:#166f57}10.42%{color:#156c55}29.17%{color:#23ad89}39.58%{color:#41bc94}79.17%{color:#96efc0}97.92%{color:#bef7d8}99.99%{color:#bef7d8}}
+.t37{color:#bbf7d6;animation:t37 4s linear infinite}@keyframes t37{0%,to{color:#1b9274}10.42%{color:#166d56}12.5%{color:#166e56}22.92%{color:#1b9375}31.25%{color:#25ae8a}43.75%{color:#47c096}79.17%{color:#93edbe}97.92%{color:#bbf7d6}99.99%{color:#bbf7d6}}
+.t38{color:#b8f7d4;animation:t38 4s linear infinite}@keyframes t38{0%,to{color:#1c9779}12.5%{color:#156b54}29.17%{color:#1fa483}33.33%{color:#28af8b}41.67%{color:#3fbb93}81.25%{color:#94eebf}97.92%{color:#b8f7d4}99.99%{color:#b8f7d4}}
+.t39{color:#b2f6d0;animation:t39 4s linear infinite}@keyframes t39{0%,to{color:#1fa181}14.58%{color:#166d56}16.67%{color:#166d56}33.33%{color:#20a886}37.5%{color:#2cb18c}45.83%{color:#42bc94}83.33%{color:#93edbe}97.92%{color:#b2f6d0}99.99%{color:#b2f6d0}}
+.t40{color:#aff6ce;animation:t40 4s linear infinite}@keyframes t40{0%,to{color:#20a684}16.67%{color:#156b54}35.42%{color:#21ab88}41.67%{color:#34b48f}64.58%{color:#68d5a5}87.5%{color:#99f0c1}97.92%{color:#aff6ce}99.99%{color:#aff6ce}}
+.t41{color:#9cf1c3;animation:t41 4s linear infinite}@keyframes t41{0%,to{color:#37b690}8.33%{color:#20a785}25%{color:#156c55}27.08%{color:#166f57}43.75%{color:#20a987}45.83%{color:#26ae8a}62.5%{color:#51c59a}97.92%{color:#9cf1c3}99.99%{color:#9cf1c3}}
+.t42{color:#99f0c2;animation:t42 4s linear infinite}@keyframes t42{0%,to{color:#3ab891}8.33%{color:#21ac89}27.08%{color:#156a53}45.83%{color:#21ac89}60.42%{color:#49c197}97.92%{color:#99f0c2}99.99%{color:#99f0c2}}
+.t43{color:#96efc0;animation:t43 4s linear infinite}@keyframes t43{0%,to{color:#3eba92}10.42%{color:#21aa87}27.08%{color:#166f57}29.17%{color:#156c55}47.92%{color:#23ad8a}58.33%{color:#41bc94}97.92%{color:#96efc0}99.99%{color:#96efc0}}
+.t44{color:#84e4b5;animation:t44 4s linear infinite}@keyframes t44{0%,to{color:#51c69b}10.42%{color:#3ab891}18.75%{color:#21ab88}37.5%{color:#156b54}56.25%{color:#23ad89}70.83%{color:#4ac197}97.92%{color:#84e4b5}}
+.t45{color:#81e2b3;animation:t45 4s linear infinite}@keyframes t45{0%,to{color:#54c89c}12.5%{color:#38b690}20.83%{color:#20a986}37.5%{color:#166e56}39.58%{color:#166d56}56.25%{color:#20a886}58.33%{color:#25ad8a}68.75%{color:#42bc94}97.92%{color:#81e2b3}}
+.t46{color:#7ee1b1;animation:t46 4s linear infinite}@keyframes t46{0%,to{color:#57ca9d}14.58%{color:#36b68f}20.83%{color:#23ad89}39.58%{color:#156b54}41.67%{color:#166f57}58.33%{color:#21ab88}75%{color:#4dc399}97.92%{color:#7ee1b1}}
+.t47{color:#7bdfaf;animation:t47 4s linear infinite}@keyframes t47{0%,to{color:#5acc9f}16.67%{color:#35b58f}22.92%{color:#21ab89}41.67%{color:#156b54}60.42%{color:#22ac89}72.92%{color:#45be95}97.92%{color:#7bdfaf}}
+.t48{color:#77deae;animation:t48 4s linear infinite}@keyframes t48{0%,to{color:#5dcfa0}16.67%{color:#38b790}25%{color:#20a986}41.67%{color:#166e56}43.75%{color:#166d55}62.5%{color:#24ad8a}77.08%{color:#4bc298}97.92%{color:#77deae}}
+.t49{color:#72dbab;animation:t49 4s linear infinite}@keyframes t49{0%,to{color:#64d3a3}20.83%{color:#35b58f}27.08%{color:#21ab89}45.83%{color:#156a53}64.58%{color:#21ac89}68.75%{color:#30b28d}97.92%{color:#72dbab}}
+.t50{color:#6bd7a7;animation:t50 4s linear infinite}@keyframes t50{0%,to{color:#6ad6a6}22.92%{color:#37b690}29.17%{color:#23ad8a}47.92%{color:#166d55}50%{color:#166f57}60.42%{color:#1b9376}66.67%{color:#20a987}68.75%{color:#26ae8a}85.42%{color:#51c59a}97.92%{color:#6bd7a7}}
+.t51{color:#69d5a6;animation:t51 4s linear infinite}@keyframes t51{0%,to{color:#6dd8a8}25%{color:#35b58f}31.25%{color:#21ac89}50%{color:#156a53}68.75%{color:#21ac89}75%{color:#35b58f}}
+.t52{color:#65d3a4;animation:t52 4s linear infinite}@keyframes t52{0%,to{color:#70daaa}20.83%{color:#43bd95}33.33%{color:#21aa87}50%{color:#166f57}52.08%{color:#156c55}70.83%{color:#23ad8a}77.08%{color:#37b690}97.92%{color:#65d3a4}}
+.t53{color:#56c99d;animation:t53 4s linear infinite}@keyframes t53{0%,to{color:#80e2b2}25%{color:#4ac197}39.58%{color:#22ac89}58.33%{color:#156b54}77.08%{color:#21ab88}85.42%{color:#3ab891}97.92%{color:#56c99d}}
+.t54{color:#53c69b;animation:t54 4s linear infinite}@keyframes t54{0%,to{color:#83e3b4}33.33%{color:#3ab891}41.67%{color:#21ab88}60.42%{color:#156b54}79.17%{color:#23ad89}97.92%{color:#53c69b}}
+.t55{color:#49c197;animation:t55 4s linear infinite}@keyframes t55{0%,to{color:#8ce8b9}33.33%{color:#44be95}45.83%{color:#21ab89}64.58%{color:#156b54}83.33%{color:#22ac89}89.58%{color:#36b58f}97.92%{color:#49c197}99.99%{color:#49c197}}
+.t56{color:#46bf96;animation:t56 4s linear infinite}@keyframes t56{0%,to{color:#8feabb}31.25%{color:#4cc298}45.83%{color:#25ae8a}54.17%{color:#1b9376}64.58%{color:#166e56}66.67%{color:#166d55}83.33%{color:#20a785}97.92%{color:#46bf96}99.99%{color:#46bf96}}
+.t57{color:#43bd95;animation:t57 4s linear infinite}@keyframes t57{0%,to{color:#92ecbd}37.5%{color:#41bc94}47.92%{color:#23ad8a}66.67%{color:#156c55}68.75%{color:#166f57}85.42%{color:#21aa87}97.92%{color:#43bd95}99.99%{color:#43bd95}}
+.t58{color:#3fbb93;animation:t58 4s linear infinite}@keyframes t58{0%,to{color:#95eebf}35.42%{color:#49c197}47.92%{color:#28af8b}52.08%{color:#1fa583}68.75%{color:#156a53}87.5%{color:#21ac89}97.92%{color:#3fbb93}99.99%{color:#3fbb93}}
+.t59{color:#39b790;animation:t59 4s linear infinite}@keyframes t59{0%,to{color:#9bf1c3}16.67%{color:#77ddad}41.67%{color:#41bc94}52.08%{color:#23ad8a}70.83%{color:#166d55}72.92%{color:#166f57}89.58%{color:#20a987}97.92%{color:#39b790}99.99%{color:#39b790}}
+.t60{color:#31b38e;animation:t60 4s linear infinite}@keyframes t60{0%,to{color:#a1f3c6}27.08%{color:#67d5a5}43.75%{color:#43bd95}54.17%{color:#27ae8b}60.42%{color:#1d9c7c}72.92%{color:#166f57}75%{color:#156c55}91.67%{color:#20a785}97.92%{color:#31b38e}99.99%{color:#31b38e}}
+.t61{color:#2db18c;animation:t61 4s linear infinite}@keyframes t61{0%,to{color:#a4f4c8}41.67%{color:#4bc298}56.25%{color:#24ad8a}75%{color:#166d55}77.08%{color:#166e56}93.75%{color:#20a986}97.92%{color:#2db18c}99.99%{color:#2db18c}}
+.t62{color:#28af8b;animation:t62 4s linear infinite}@keyframes t62{0%,to{color:#a7f5ca}25%{color:#72dbab}45.83%{color:#45be95}58.33%{color:#22ac89}77.08%{color:#156b54}93.75%{color:#1fa483}97.92%{color:#28af8b}99.99%{color:#28af8b}}
+.t63{color:#23ad89;animation:t63 4s linear infinite}@keyframes t63{0%,to{color:#aaf5cc}8.33%{color:#99f0c1}31.25%{color:#68d5a5}52.08%{color:#39b791}60.42%{color:#21ab88}77.08%{color:#166f57}79.17%{color:#156b54}97.92%{color:#23ad89}99.99%{color:#23ad89}}
+.t64{color:#1fa382;animation:t64 4s linear infinite}@keyframes t64{0%,to{color:#b1f6cf}6.25%{color:#a3f4c7}29.17%{color:#72dbab}47.92%{color:#4ac197}62.5%{color:#23ad89}81.25%{color:#156b54}97.92%{color:#1fa382}99.99%{color:#1fa382}}
+.t65{color:#b5f6d2;animation:t65 4s linear infinite}@keyframes t65{0%,to{color:#1d9c7c}14.58%{color:#156b54}33.33%{color:#23ad89}47.92%{color:#4ac197}81.25%{color:#92ecbd}97.92%{color:#b5f6d2}99.99%{color:#b5f6d2}}
+.t66{color:#aff6ce;animation:t66 4s linear infinite}@keyframes t66{0%,to{color:#20a684}16.67%{color:#156b54}33.33%{color:#1fa382}37.5%{color:#28af8b}43.75%{color:#3ab891}66.67%{color:#6cd8a8}87.5%{color:#99f0c1}97.92%{color:#aff6ce}99.99%{color:#aff6ce}}
+.t67{color:#a9f5cb;animation:t67 4s linear infinite}@keyframes t67{0%,to{color:#25ae8a}2.08%{color:#20a986}18.75%{color:#166e56}20.83%{color:#166d56}35.42%{color:#1ea080}39.58%{color:#25ad8a}50%{color:#42bc94}68.75%{color:#6bd7a7}97.92%{color:#a9f5cb}99.99%{color:#a9f5cb}}
+.t68{color:#9cf1c3;animation:t68 4s linear infinite}@keyframes t68{0%,to{color:#37b690}8.33%{color:#20a785}25%{color:#156c55}27.08%{color:#166f57}39.58%{color:#1d9b7c}45.83%{color:#26ae8a}62.5%{color:#51c59a}72.92%{color:#67d5a5}97.92%{color:#9cf1c3}99.99%{color:#9cf1c3}}
+.t69{color:#99f0c2;animation:t69 4s linear infinite}@keyframes t69{0%,to{color:#3ab891}8.33%{color:#21ac89}27.08%{color:#156a53}45.83%{color:#21ac89}60.42%{color:#49c197}97.92%{color:#99f0c2}99.99%{color:#99f0c2}}
+.t70{color:#93edbe;animation:t70 4s linear infinite}@keyframes t70{0%,to{color:#41bc94}12.5%{color:#20a785}29.17%{color:#166d55}31.25%{color:#166f57}41.67%{color:#1b9376}47.92%{color:#20a987}50%{color:#26ae8a}66.67%{color:#51c59a}97.92%{color:#93edbe}99.99%{color:#93edbe}}
+.t71{color:#8ee9ba;animation:t71 4s linear infinite}@keyframes t71{0%,to{color:#48c097}14.58%{color:#21aa87}31.25%{color:#166f57}33.33%{color:#156c55}52.08%{color:#23ad8a}62.5%{color:#41bc94}97.92%{color:#8ee9ba}99.99%{color:#8ee9ba}}
+.t72{color:#8ae7b8;animation:t72 4s linear infinite}@keyframes t72{0%,to{color:#4bc298}16.67%{color:#20a886}33.33%{color:#166d56}35.42%{color:#166e56}45.83%{color:#1b9375}54.17%{color:#25ae8a}66.67%{color:#47c096}97.92%{color:#8ae7b8}99.99%{color:#8ae7b8}}
+.t73{color:#81e2b3;animation:t73 4s linear infinite}@keyframes t73{0%,to{color:#54c89c}12.5%{color:#38b690}20.83%{color:#20a886}37.5%{color:#166d56}39.58%{color:#166d56}56.25%{color:#20a986}68.75%{color:#42bc94}97.92%{color:#81e2b3}}
+.t74{color:#7ee1b1;animation:t74 4s linear infinite}@keyframes t74{0%,to{color:#57ca9d}14.58%{color:#36b68f}20.83%{color:#23ad89}39.58%{color:#156b54}58.33%{color:#21ab88}75%{color:#4dc399}97.92%{color:#7ee1b1}}
+.t75{color:#7bdfaf;animation:t75 4s linear infinite}@keyframes t75{0%,to{color:#5acc9f}14.58%{color:#3ab891}22.92%{color:#21ab88}41.67%{color:#156b54}60.42%{color:#22ac89}75%{color:#4ac197}97.92%{color:#7bdfaf}}
+.t76{color:#77deae;animation:t76 4s linear infinite}@keyframes t76{0%,to{color:#5dcfa0}16.67%{color:#38b790}25%{color:#20a986}41.67%{color:#166e56}43.75%{color:#166d56}58.33%{color:#1ea080}62.5%{color:#25ad8a}72.92%{color:#42bc94}97.92%{color:#77deae}}
+.t77{color:#75dcac;animation:t77 4s linear infinite}@keyframes t77{0%,to{color:#60d1a2}14.58%{color:#41bc94}25%{color:#23ad89}43.75%{color:#156c55}45.83%{color:#166f57}58.33%{color:#1d9c7c}64.58%{color:#27ae8b}77.08%{color:#48c097}97.92%{color:#75dcac}}
+.t78{color:#72dbab;animation:t78 4s linear infinite}@keyframes t78{0%,to{color:#64d3a3}20.83%{color:#35b58f}27.08%{color:#21ab89}45.83%{color:#156b54}64.58%{color:#21ac89}75%{color:#40bb93}97.92%{color:#72dbab}}
+.t79{color:#6fd9a9;animation:t79 4s linear infinite}@keyframes t79{0%,to{color:#67d4a5}22.92%{color:#33b48e}29.17%{color:#20a987}45.83%{color:#166f57}47.92%{color:#166d55}66.67%{color:#24ad8a}72.92%{color:#37b690}97.92%{color:#6fd9a9}}
+.t80{color:#69d5a6;animation:t80 4s linear infinite}@keyframes t80{0%,to{color:#6dd8a8}25%{color:#35b58f}31.25%{color:#21ac89}50%{color:#156a53}68.75%{color:#21ac89}75%{color:#35b58f}}
+.t81{color:#62d2a2;animation:t81 4s linear infinite}@keyframes t81{0%,to{color:#73dbab}20.83%{color:#46bf96}33.33%{color:#24ad8a}52.08%{color:#166d55}54.17%{color:#166f57}70.83%{color:#20a987}77.08%{color:#33b48e}97.92%{color:#62d2a2}}
+.t82{color:#5fd0a1;animation:t82 4s linear infinite}@keyframes t82{0%,to{color:#76ddad}25%{color:#40bb93}35.42%{color:#21ac89}54.17%{color:#156b54}72.92%{color:#21ab89}79.17%{color:#35b58f}97.92%{color:#5fd0a1}}
+.t83{color:#56c99d;animation:t83 4s linear infinite}@keyframes t83{0%,to{color:#7fe2b2}25%{color:#4ac197}39.58%{color:#22ac89}58.33%{color:#156b54}77.08%{color:#21ab88}85.42%{color:#3ab891}97.92%{color:#56c99d}}
+.t84{color:#53c79b;animation:t84 4s linear infinite}@keyframes t84{0%,to{color:#83e3b4}25%{color:#4dc399}41.67%{color:#21ab88}60.42%{color:#156b54}79.17%{color:#23ad89}97.92%{color:#53c79b}}
+.t85{color:#50c59a;animation:t85 4s linear infinite}@keyframes t85{0%,to{color:#86e5b6}31.25%{color:#42bc94}43.75%{color:#20a986}60.42%{color:#166d56}62.5%{color:#166d56}79.17%{color:#20a886}97.92%{color:#50c59a}}
+.t86{color:#4dc399;animation:t86 4s linear infinite}@keyframes t86{0%,to{color:#89e6b7}29.17%{color:#4ac197}43.75%{color:#23ad89}62.5%{color:#156b54}81.25%{color:#21ab88}97.92%{color:#4dc399}99.99%{color:#4dc399}}
+.t87{color:#4ac197;animation:t87 4s linear infinite}@keyframes t87{0%,to{color:#8ce8b9}35.42%{color:#3fbb93}45.83%{color:#21ab89}64.58%{color:#156b54}83.33%{color:#22ac89}97.92%{color:#4ac197}99.99%{color:#4ac197}}
+.t88{color:#46bf96;animation:t88 4s linear infinite}@keyframes t88{0%,to{color:#8feabb}33.33%{color:#47c096}45.83%{color:#25ae8a}54.17%{color:#1b9375}64.58%{color:#166e56}66.67%{color:#166d56}83.33%{color:#20a886}97.92%{color:#46bf96}99.99%{color:#46bf96}}
+.t89{color:#3cb992;animation:t89 4s linear infinite}@keyframes t89{0%,to{color:#98efc1}33.33%{color:#51c59a}50%{color:#26ae8a}52.08%{color:#20a987}58.33%{color:#1b9376}68.75%{color:#166f57}70.83%{color:#166d55}87.5%{color:#20a785}97.92%{color:#3cb992}99.99%{color:#3cb992}}
+.t90{color:#35b58f;animation:t90 4s linear infinite}@keyframes t90{0%,to{color:#9ef2c4}39.58%{color:#49c197}54.17%{color:#21ac89}72.92%{color:#156a53}91.67%{color:#21ac89}97.92%{color:#35b58f}99.99%{color:#35b58f}}
+.t91{color:#2db18c;animation:t91 4s linear infinite}@keyframes t91{0%,to{color:#a4f4c8}29.17%{color:#65d4a4}43.75%{color:#46bf96}56.25%{color:#24ad8a}75%{color:#166d55}77.08%{color:#166f57}93.75%{color:#20a987}97.92%{color:#2db18c}99.99%{color:#2db18c}}
+.t92{color:#20a986;animation:t92 4s linear infinite}@keyframes t92{0%,to{color:#adf6cd}10.42%{color:#97efc0}31.25%{color:#6bd7a7}54.17%{color:#38b690}60.42%{color:#25ad8a}64.58%{color:#1ea080}79.17%{color:#166d56}81.25%{color:#166e56}97.92%{color:#20a986}99.99%{color:#20a986}}
+.t93{color:#1e9e7e;animation:t93 4s linear infinite}@keyframes t93{0%,to{color:#b4f6d1}12.5%{color:#99f0c1}47.92%{color:#4dc399}62.5%{color:#28af8b}66.67%{color:#1fa382}83.33%{color:#156b54}97.92%{color:#1e9e7e}99.99%{color:#1e9e7e}}
+.t94{color:#1c9577;animation:t94 4s linear infinite}@keyframes t94{0%,to{color:#baf7d5}10.42%{color:#a3f4c7}18.75%{color:#92ecbd}52.08%{color:#4ac197}66.67%{color:#23ad89}85.42%{color:#156b54}97.92%{color:#1c9577}99.99%{color:#1c9577}}
+.t95{color:#acf5cd;animation:t95 4s linear infinite}@keyframes t95{0%,to{color:#21ab88}18.75%{color:#156b54}37.5%{color:#23ad89}52.08%{color:#4ac197}70.83%{color:#72dbab}97.92%{color:#acf5cd}99.99%{color:#acf5cd}}
+.t96{color:#a9f5cb;animation:t96 4s linear infinite}@keyframes t96{0%,to{color:#25ad8a}2.08%{color:#20a986}18.75%{color:#166e56}20.83%{color:#166d56}37.5%{color:#20a886}41.67%{color:#2cb18c}68.75%{color:#6bd7a7}97.92%{color:#a9f5cb}99.99%{color:#a9f5cb}}
+.t97{color:#a6f5c9;animation:t97 4s linear infinite}@keyframes t97{0%,to{color:#2ab08b}4.17%{color:#20a684}20.83%{color:#156b54}22.92%{color:#166f57}39.58%{color:#21ab88}56.25%{color:#4dc399}97.92%{color:#a6f5c9}99.99%{color:#a6f5c9}}
+.t98{color:#a0f3c5;animation:t98 4s linear infinite}@keyframes t98{0%,to{color:#32b48e}6.25%{color:#20a986}22.92%{color:#166e56}25%{color:#166d55}43.75%{color:#24ad8a}58.33%{color:#4bc298}97.92%{color:#a0f3c5}99.99%{color:#a0f3c5}}
+.t99{color:#9df2c4;animation:t99 4s linear infinite}@keyframes t99{0%,to{color:#37b690}8.33%{color:#20a785}25%{color:#156c55}27.08%{color:#166f57}39.58%{color:#1d9c7c}45.83%{color:#27ae8b}56.25%{color:#43bd95}81.25%{color:#79deae}97.92%{color:#9df2c4}99.99%{color:#9df2c4}}
+.t100{color:#99f0c2;animation:t100 4s linear infinite}@keyframes t100{0%,to{color:#3ab891}8.33%{color:#21ab89}27.08%{color:#156a53}45.83%{color:#21ac89}60.42%{color:#49c197}97.92%{color:#99f0c2}99.99%{color:#99f0c2}}
+.t101{color:#97efc0;animation:t101 4s linear infinite}@keyframes t101{0%,to{color:#3dba92}10.42%{color:#20a987}27.08%{color:#166f57}29.17%{color:#166d55}47.92%{color:#23ad8a}58.33%{color:#41bc94}97.92%{color:#97efc0}99.99%{color:#97efc0}}
+.t102{color:#94edbe;animation:t102 4s linear infinite}@keyframes t102{0%,to{color:#41bc94}10.42%{color:#23ad8a}29.17%{color:#166d55}31.25%{color:#166f57}41.67%{color:#1b9376}47.92%{color:#20a987}50%{color:#26ae8a}66.67%{color:#51c59a}97.92%{color:#94edbe}99.99%{color:#94edbe}}
+.t103{color:#8ee9ba;animation:t103 4s linear infinite}@keyframes t103{0%,to{color:#47c096}14.58%{color:#21aa87}31.25%{color:#166f57}33.33%{color:#156c55}52.08%{color:#23ad8a}62.5%{color:#41bc94}97.92%{color:#8ee9ba}99.99%{color:#8ee9ba}}
+.t104{color:#8be8b9;animation:t104 4s linear infinite}@keyframes t104{0%,to{color:#4bc298}16.67%{color:#20a785}33.33%{color:#166d55}35.42%{color:#166e56}45.83%{color:#1b9376}54.17%{color:#25ae8a}68.75%{color:#4cc298}97.92%{color:#8be8b9}99.99%{color:#8be8b9}}
+.t105{color:#87e6b7;animation:t105 4s linear infinite}@keyframes t105{0%,to{color:#4ec499}10.42%{color:#36b58f}16.67%{color:#22ac89}35.42%{color:#156b54}54.17%{color:#21ab89}66.67%{color:#44be95}97.92%{color:#87e6b7}99.99%{color:#87e6b7}}
+.t106{color:#81e3b3;animation:t106 4s linear infinite}@keyframes t106{0%,to{color:#54c89c}12.5%{color:#38b690}20.83%{color:#20a886}37.5%{color:#166d56}39.58%{color:#166e56}56.25%{color:#20a986}68.75%{color:#42bd94}97.92%{color:#81e3b3}}
+.t107{color:#7ee1b1;animation:t107 4s linear infinite}@keyframes t107{0%,to{color:#57ca9d}14.58%{color:#36b58f}20.83%{color:#23ad89}39.58%{color:#156b54}58.33%{color:#21ab88}66.67%{color:#3ab891}97.92%{color:#7ee1b1}}
+.t108{color:#7bdfaf;animation:t108 4s linear infinite}@keyframes t108{0%,to{color:#5acc9f}14.58%{color:#3ab891}22.92%{color:#21ab88}41.67%{color:#156b54}60.42%{color:#22ac89}75%{color:#4ac197}97.92%{color:#7bdfaf}}
+.t109{color:#78deae;animation:t109 4s linear infinite}@keyframes t109{0%,to{color:#5dcfa0}16.67%{color:#38b690}25%{color:#20a986}41.67%{color:#166e56}43.75%{color:#166d56}58.33%{color:#1ea080}62.5%{color:#25ad8a}72.92%{color:#42bc94}97.92%{color:#78deae}}
+.t110{color:#75dcac;animation:t110 4s linear infinite}@keyframes t110{0%,to{color:#60d1a2}18.75%{color:#36b68f}25%{color:#23ad89}43.75%{color:#156b54}58.33%{color:#1d9c7c}64.58%{color:#27ae8b}79.17%{color:#4dc399}97.92%{color:#75dcac}}
+.t111{color:#72dbab;animation:t111 4s linear infinite}@keyframes t111{0%,to{color:#63d2a3}20.83%{color:#35b58f}27.08%{color:#21ab89}45.83%{color:#156b54}64.58%{color:#22ac89}70.83%{color:#36b58f}97.92%{color:#72dbab}}
+.t112{color:#6bd7a7;animation:t112 4s linear infinite}@keyframes t112{0%,to{color:#6ad6a6}22.92%{color:#37b690}29.17%{color:#23ad8a}47.92%{color:#156c55}50%{color:#166f57}66.67%{color:#21aa87}85.42%{color:#51c59a}97.92%{color:#6bd7a7}}
+.t113{color:#69d5a6;animation:t113 4s linear infinite}@keyframes t113{0%,to{color:#6dd8a8}25%{color:#35b58f}31.25%{color:#21ac89}50%{color:#156a53}68.75%{color:#21ac89}75%{color:#35b58f}}
+.t114{color:#65d4a4;animation:t114 4s linear infinite}@keyframes t114{0%,to{color:#70daaa}25%{color:#39b790}33.33%{color:#20a987}50%{color:#166f57}52.08%{color:#166d55}70.83%{color:#23ad8a}77.08%{color:#37b690}97.92%{color:#65d4a4}}
+.t115{color:#5fd0a1;animation:t115 4s linear infinite}@keyframes t115{0%,to{color:#76ddad}22.92%{color:#44be95}31.25%{color:#30b28d}35.42%{color:#21ac89}54.17%{color:#156a53}72.92%{color:#21ab89}79.17%{color:#35b58f}97.92%{color:#5fd0a1}}
+.t116{color:#59cb9e;animation:t116 4s linear infinite}@keyframes t116{0%,to{color:#7ce0b0}22.92%{color:#4bc298}37.5%{color:#24ad8a}56.25%{color:#166d55}58.33%{color:#166e56}75%{color:#20a986}83.33%{color:#38b790}97.92%{color:#59cb9e}}
+.t117{color:#56c99d;animation:t117 4s linear infinite}@keyframes t117{0%,to{color:#7fe2b2}27.08%{color:#45be95}39.58%{color:#22ac89}58.33%{color:#156b54}77.08%{color:#21ab89}83.33%{color:#35b58f}97.92%{color:#56c99d}}
+.t118{color:#53c79b;animation:t118 4s linear infinite}@keyframes t118{0%,to{color:#83e3b4}25%{color:#4dc399}41.67%{color:#21ab88}58.33%{color:#166f57}60.42%{color:#156b54}79.17%{color:#23ad89}97.92%{color:#53c79b}}
+.t119{color:#50c59a;animation:t119 4s linear infinite}@keyframes t119{0%,to{color:#86e5b6}31.25%{color:#42bc94}41.67%{color:#25ad8a}50%{color:#1b9274}60.42%{color:#166d56}62.5%{color:#166e56}79.17%{color:#20a986}97.92%{color:#50c59a}}
+.t120{color:#4ac197;animation:t120 4s linear infinite}@keyframes t120{0%,to{color:#8ce8b9}35.42%{color:#3fbb93}45.83%{color:#21ab88}64.58%{color:#156b54}83.33%{color:#22ac89}97.92%{color:#4ac197}99.99%{color:#4ac197}}
+.t121{color:#46bf96;animation:t121 4s linear infinite}@keyframes t121{0%,to{color:#8feabb}35.42%{color:#42bd94}45.83%{color:#25ae8a}54.17%{color:#1b9375}64.58%{color:#166e56}66.67%{color:#166d56}83.33%{color:#20a886}97.92%{color:#46bf96}99.99%{color:#46bf96}}
+.t122{color:#43bd95;animation:t122 4s linear infinite}@keyframes t122{0%,to{color:#92ecbd}37.5%{color:#41bc94}47.92%{color:#23ad89}66.67%{color:#156b54}85.42%{color:#21aa87}97.92%{color:#43bd95}99.99%{color:#43bd95}}
+.t123{color:#40bb93;animation:t123 4s linear infinite}@keyframes t123{0%,to{color:#94eebf}37.5%{color:#44be95}47.92%{color:#28af8b}52.08%{color:#1fa483}68.75%{color:#156b54}87.5%{color:#22ac89}97.92%{color:#40bb93}99.99%{color:#40bb93}}
+.t124{color:#3cb992;animation:t124 4s linear infinite}@keyframes t124{0%,to{color:#98efc1}35.42%{color:#4cc298}50%{color:#25ae8a}52.08%{color:#20a987}68.75%{color:#166e56}70.83%{color:#166d55}87.5%{color:#20a785}97.92%{color:#3cb992}99.99%{color:#3cb992}}
+.t125{color:#39b790;animation:t125 4s linear infinite}@keyframes t125{0%,to{color:#9bf1c2}41.67%{color:#41bc94}52.08%{color:#23ad8a}70.83%{color:#156c55}72.92%{color:#166f57}89.58%{color:#21aa87}97.92%{color:#39b790}99.99%{color:#39b790}}
+.t126{color:#31b38e;animation:t126 4s linear infinite}@keyframes t126{0%,to{color:#a1f3c6}22.92%{color:#70daaa}37.5%{color:#51c59a}54.17%{color:#26ae8a}56.25%{color:#20a987}72.92%{color:#166f57}75%{color:#156c55}91.67%{color:#20a785}97.92%{color:#31b38e}99.99%{color:#31b38e}}
+.t127{color:#2db18c;animation:t127 4s linear infinite}@keyframes t127{0%,to{color:#a4f4c8}29.17%{color:#65d4a4}43.75%{color:#46bf96}56.25%{color:#24ad8a}75%{color:#166d55}77.08%{color:#166f57}93.75%{color:#20a987}97.92%{color:#2db18c}99.99%{color:#2db18c}}
+.t128{color:#28af8b;animation:t128 4s linear infinite}@keyframes t128{0%,to{color:#a7f5ca}25%{color:#72dbab}47.92%{color:#40bb93}58.33%{color:#21ac89}77.08%{color:#156b54}93.75%{color:#1fa583}97.92%{color:#28af8b}99.99%{color:#28af8b}}
+.t129{color:#20a986;animation:t129 4s linear infinite}@keyframes t129{0%,to{color:#adf6cd}10.42%{color:#97efc0}50%{color:#42bc94}60.42%{color:#24ad8a}79.17%{color:#166d56}81.25%{color:#166e56}97.92%{color:#20a986}99.99%{color:#20a986}}
+.t130{color:#1fa483;animation:t130 4s linear infinite}@keyframes t130{0%,to{color:#b0f6cf}6.25%{color:#a2f4c7}29.17%{color:#72dbab}56.25%{color:#36b58f}62.5%{color:#22ac89}81.25%{color:#156b54}97.92%{color:#1fa483}99.99%{color:#1fa483}}
+.t131{color:#1d997b;animation:t131 4s linear infinite}@keyframes t131{0%,to{color:#b7f6d3}16.67%{color:#93edbe}37.5%{color:#66d4a4}62.5%{color:#2cb18c}66.67%{color:#20a886}83.33%{color:#166d56}85.42%{color:#166d56}97.92%{color:#1d997b}99.99%{color:#1d997b}}
+.t132{color:#1c9577;animation:t132 4s linear infinite}@keyframes t132{0%,to{color:#b9f7d5}10.42%{color:#a3f4c7}18.75%{color:#92ecbd}52.08%{color:#4ac197}66.67%{color:#23ad89}85.42%{color:#156b54}97.92%{color:#1c9577}99.99%{color:#1c9577}}
+.t133{color:#1b9073;animation:t133 4s linear infinite}@keyframes t133{0%,to{color:#bdf7d7}18.75%{color:#94eebf}58.33%{color:#3fbb93}66.67%{color:#28af8b}70.83%{color:#1fa483}87.5%{color:#156b54}97.92%{color:#1b9073}99.99%{color:#1b9073}}
+.t134{color:#19856a;animation:t134 4s linear infinite}@keyframes t134{0%,to{color:#c3f8db}20.83%{color:#96efc0}60.42%{color:#41bc94}70.83%{color:#23ad89}89.58%{color:#156c55}91.67%{color:#166f57}97.92%{color:#19856a}99.99%{color:#19856a}}
+.t135{color:#188166;animation:t135 4s linear infinite}@keyframes t135{0%,to{color:#c6f8dd}14.58%{color:#a6f5c9}22.92%{color:#95eebf}58.33%{color:#49c197}72.92%{color:#21ab89}91.67%{color:#156b54}97.92%{color:#188166}99.99%{color:#188166}}
+.t136{color:#a6f5c9;animation:t136 4s linear infinite}@keyframes t136{0%,to{color:#2aaf8b}4.17%{color:#20a684}20.83%{color:#156b54}39.58%{color:#21ab88}56.25%{color:#4dc399}97.92%{color:#a6f5c9}99.99%{color:#a6f5c9}}
+.t137{color:#a3f4c7;animation:t137 4s linear infinite}@keyframes t137{0%,to{color:#2eb28d}4.17%{color:#21ab89}22.92%{color:#156b54}41.67%{color:#22ac89}56.25%{color:#4ac197}70.83%{color:#69d6a6}97.92%{color:#a3f4c7}99.99%{color:#a3f4c7}}
+.t138{color:#a0f3c5;animation:t138 4s linear infinite}@keyframes t138{0%,to{color:#32b48e}6.25%{color:#20a986}22.92%{color:#166e56}25%{color:#166d56}43.75%{color:#24ad8a}54.17%{color:#42bc94}70.83%{color:#66d4a4}97.92%{color:#a0f3c5}99.99%{color:#a0f3c5}}
+.t139{color:#9df2c4;animation:t139 4s linear infinite}@keyframes t139{0%,to{color:#36b68f}8.33%{color:#20a785}25%{color:#156c55}27.08%{color:#166f57}39.58%{color:#1d9c7c}45.83%{color:#27ae8b}58.33%{color:#48c097}81.25%{color:#79deae}97.92%{color:#9df2c4}99.99%{color:#9df2c4}}
+.t140{color:#9af0c2;animation:t140 4s linear infinite}@keyframes t140{0%,to{color:#3ab891}8.33%{color:#21ab89}27.08%{color:#156b54}45.83%{color:#21ac89}56.25%{color:#40bb93}97.92%{color:#9af0c2}99.99%{color:#9af0c2}}
+.t141{color:#97efc0;animation:t141 4s linear infinite}@keyframes t141{0%,to{color:#3dba92}10.42%{color:#20a987}27.08%{color:#166f57}29.17%{color:#166d55}47.92%{color:#24ad8a}60.42%{color:#46bf96}97.92%{color:#97efc0}99.99%{color:#97efc0}}
+.t142{color:#94edbe;animation:t142 4s linear infinite}@keyframes t142{0%,to{color:#41bc94}10.42%{color:#23ad8a}29.17%{color:#156c55}31.25%{color:#166f57}47.92%{color:#20a987}50%{color:#26ae8a}58.33%{color:#3eba92}97.92%{color:#94edbe}99.99%{color:#94edbe}}
+.t143{color:#91ebbc;animation:t143 4s linear infinite}@keyframes t143{0%,to{color:#44be95}12.5%{color:#21ac89}31.25%{color:#156a53}50%{color:#21ac89}64.58%{color:#49c197}97.92%{color:#91ebbc}99.99%{color:#91ebbc}}
+.t144{color:#8be8b9;animation:t144 4s linear infinite}@keyframes t144{0%,to{color:#4ac298}14.58%{color:#24ad8a}33.33%{color:#166d55}35.42%{color:#166f57}45.83%{color:#1b9376}54.17%{color:#25ae8a}70.83%{color:#51c59a}97.92%{color:#8be8b9}99.99%{color:#8be8b9}}
+.t145{color:#88e6b7;animation:t145 4s linear infinite}@keyframes t145{0%,to{color:#4ec499}16.67%{color:#22ac89}35.42%{color:#156b54}54.17%{color:#21ab89}68.75%{color:#49c197}97.92%{color:#88e6b7}99.99%{color:#88e6b7}}
+.t146{color:#84e4b5;animation:t146 4s linear infinite}@keyframes t146{0%,to{color:#51c59a}18.75%{color:#21aa87}35.42%{color:#166f57}37.5%{color:#156c55}56.25%{color:#23ad89}66.67%{color:#41bc94}97.92%{color:#84e4b5}}
+.t147{color:#7ee1b1;animation:t147 4s linear infinite}@keyframes t147{0%,to{color:#57ca9d}14.58%{color:#36b58f}20.83%{color:#22ac89}39.58%{color:#156b54}58.33%{color:#21ab88}68.75%{color:#3fbb93}97.92%{color:#7ee1b1}}
+.t148{color:#7bdfaf;animation:t148 4s linear infinite}@keyframes t148{0%,to{color:#5acc9f}14.58%{color:#3ab891}22.92%{color:#21ab88}41.67%{color:#156b54}60.42%{color:#23ad89}75%{color:#4ac197}97.92%{color:#7bdfaf}}
+.t149{color:#78deae;animation:t149 4s linear infinite}@keyframes t149{0%,to{color:#5dcea0}16.67%{color:#38b690}25%{color:#20a986}41.67%{color:#166d56}43.75%{color:#166d56}60.42%{color:#20a886}64.58%{color:#2cb18c}97.92%{color:#78deae}}
+.t150{color:#75dcac;animation:t150 4s linear infinite}@keyframes t150{0%,to{color:#60d1a2}18.75%{color:#36b68f}25%{color:#23ad89}43.75%{color:#156b54}62.5%{color:#21ab88}79.17%{color:#4dc399}97.92%{color:#75dcac}}
+.t151{color:#72dbab;animation:t151 4s linear infinite}@keyframes t151{0%,to{color:#63d2a3}20.83%{color:#35b58f}27.08%{color:#21ab89}45.83%{color:#156b54}64.58%{color:#22ac89}70.83%{color:#36b58f}97.92%{color:#72dbab}}
+.t152{color:#6fd9a9;animation:t152 4s linear infinite}@keyframes t152{0%,to{color:#66d4a5}16.67%{color:#42bd94}29.17%{color:#20a986}45.83%{color:#166e56}47.92%{color:#166d56}66.67%{color:#24ad8a}77.08%{color:#42bc94}97.92%{color:#6fd9a9}}
+.t153{color:#6cd7a7;animation:t153 4s linear infinite}@keyframes t153{0%,to{color:#6ad6a6}22.92%{color:#37b690}29.17%{color:#23ad8a}47.92%{color:#156c55}50%{color:#166f57}66.67%{color:#21aa87}81.25%{color:#48c097}97.92%{color:#6cd7a7}}
+.t154{color:#69d5a6;animation:t154 4s linear infinite}@keyframes t154{0%,to{color:#6dd8a8}25%{color:#35b58f}31.25%{color:#21ab89}50%{color:#156b54}68.75%{color:#21ac89}79.17%{color:#40bb93}}
+.t155{color:#65d4a4;animation:t155 4s linear infinite}@keyframes t155{0%,to{color:#70d9a9}25%{color:#39b790}33.33%{color:#20a987}50%{color:#166f57}52.08%{color:#166d55}70.83%{color:#24ad8a}77.08%{color:#37b690}97.92%{color:#65d4a4}}
+.t156{color:#62d2a3;animation:t156 4s linear infinite}@keyframes t156{0%,to{color:#73dbab}22.92%{color:#41bc94}33.33%{color:#23ad8a}52.08%{color:#156c55}54.17%{color:#166f57}70.83%{color:#20a987}79.17%{color:#39b790}97.92%{color:#62d2a3}}
+.t157{color:#5ccea0;animation:t157 4s linear infinite}@keyframes t157{0%,to{color:#79deae}25%{color:#43bd95}37.5%{color:#21aa87}54.17%{color:#166f57}56.25%{color:#156c55}75%{color:#23ad8a}81.25%{color:#37b690}97.92%{color:#5ccea0}}
+.t158{color:#56c99d;animation:t158 4s linear infinite}@keyframes t158{0%,to{color:#7fe2b2}27.08%{color:#45be95}39.58%{color:#22ac89}58.33%{color:#156b54}77.08%{color:#21ab89}83.33%{color:#35b58f}97.92%{color:#56c99d}}
+.t159{color:#53c79b;animation:t159 4s linear infinite}@keyframes t159{0%,to{color:#82e3b4}25%{color:#4dc399}41.67%{color:#21aa87}58.33%{color:#166f57}60.42%{color:#156b54}79.17%{color:#23ad89}83.33%{color:#31b38e}97.92%{color:#53c79b}}
+.t160{color:#50c59a;animation:t160 4s linear infinite}@keyframes t160{0%,to{color:#86e5b6}31.25%{color:#42bc94}41.67%{color:#25ad8a}45.83%{color:#1ea080}60.42%{color:#166d56}62.5%{color:#166e56}79.17%{color:#20a986}97.92%{color:#50c59a}}
+.t161{color:#4dc399;animation:t161 4s linear infinite}@keyframes t161{0%,to{color:#89e6b7}29.17%{color:#4ac197}43.75%{color:#22ac89}62.5%{color:#156b54}81.25%{color:#21ab88}97.92%{color:#4dc399}99.99%{color:#4dc399}}
+.t162{color:#46bf96;animation:t162 4s linear infinite}@keyframes t162{0%,to{color:#8feabb}35.42%{color:#42bd94}43.75%{color:#2cb18c}47.92%{color:#20a986}64.58%{color:#166e56}66.67%{color:#166d56}83.33%{color:#20a886}97.92%{color:#46bf96}99.99%{color:#46bf96}}
+.t163{color:#43bd95;animation:t163 4s linear infinite}@keyframes t163{0%,to{color:#92ecbd}33.33%{color:#4ac198}47.92%{color:#23ad89}66.67%{color:#156b54}68.75%{color:#166f57}85.42%{color:#21ab88}97.92%{color:#43bd95}99.99%{color:#43bd95}}
+.t164{color:#40bb93;animation:t164 4s linear infinite}@keyframes t164{0%,to{color:#94eebf}37.5%{color:#44be95}47.92%{color:#28af8b}52.08%{color:#1fa483}68.75%{color:#156b54}87.5%{color:#22ac89}97.92%{color:#40bb93}99.99%{color:#40bb93}}
+.t165{color:#3cb992;animation:t165 4s linear infinite}@keyframes t165{0%,to{color:#98efc1}35.42%{color:#4cc298}50%{color:#25ae8a}52.08%{color:#20a986}68.75%{color:#166e56}70.83%{color:#166d55}87.5%{color:#20a886}97.92%{color:#3cb992}99.99%{color:#3cb992}}
+.t166{color:#39b790;animation:t166 4s linear infinite}@keyframes t166{0%,to{color:#9bf1c2}41.67%{color:#41bc94}52.08%{color:#23ad8a}70.83%{color:#156c55}72.92%{color:#166f57}89.58%{color:#21aa87}97.92%{color:#39b790}99.99%{color:#39b790}}
+.t167{color:#35b58f;animation:t167 4s linear infinite}@keyframes t167{0%,to{color:#9df2c4}39.58%{color:#49c197}52.08%{color:#28af8b}56.25%{color:#1fa583}72.92%{color:#156a53}91.67%{color:#21ac89}97.92%{color:#35b58f}99.99%{color:#35b58f}}
+.t168{color:#31b38e;animation:t168 4s linear infinite}@keyframes t168{0%,to{color:#a1f3c6}37.5%{color:#51c59a}54.17%{color:#26ae8a}56.25%{color:#20a987}62.5%{color:#1b9376}72.92%{color:#166f57}75%{color:#166d55}91.67%{color:#20a785}97.92%{color:#31b38e}99.99%{color:#31b38e}}
+.t169{color:#2db18c;animation:t169 4s linear infinite}@keyframes t169{0%,to{color:#a4f4c8}29.17%{color:#65d4a4}45.83%{color:#41bc94}56.25%{color:#23ad8a}75%{color:#166d55}77.08%{color:#166f57}93.75%{color:#20a987}97.92%{color:#2db18c}99.99%{color:#2db18c}}
+.t170{color:#28af8b;animation:t170 4s linear infinite}@keyframes t170{0%,to{color:#a7f5ca}22.92%{color:#76ddad}43.75%{color:#49c197}58.33%{color:#21ac89}77.08%{color:#156a53}93.75%{color:#1fa583}97.92%{color:#28af8b}99.99%{color:#28af8b}}
+.t171{color:#23ad8a;animation:t171 4s linear infinite}@keyframes t171{0%,to{color:#aaf5cc}6.25%{color:#9df2c4}31.25%{color:#67d5a5}52.08%{color:#39b790}58.33%{color:#26ae8a}64.58%{color:#1d9b7c}77.08%{color:#166f57}79.17%{color:#156c55}97.92%{color:#23ad8a}99.99%{color:#23ad8a}}
+.t172{color:#20a987;animation:t172 4s linear infinite}@keyframes t172{0%,to{color:#adf6cd}10.42%{color:#97efc0}33.33%{color:#65d4a4}45.83%{color:#4bc298}60.42%{color:#24ad8a}79.17%{color:#166d55}81.25%{color:#166e56}97.92%{color:#20a987}99.99%{color:#20a987}}
+.t173{color:#1fa483;animation:t173 4s linear infinite}@keyframes t173{0%,to{color:#b0f6cf}6.25%{color:#a2f4c7}29.17%{color:#72dbab}56.25%{color:#36b58f}62.5%{color:#22ac89}81.25%{color:#156b54}97.92%{color:#1fa483}99.99%{color:#1fa483}}
+.t174{color:#1e9f7f;animation:t174 4s linear infinite}@keyframes t174{0%,to{color:#b3f6d1}12.5%{color:#99f0c1}47.92%{color:#4dc399}62.5%{color:#27ae8b}68.75%{color:#1d9c7c}83.33%{color:#156b54}97.92%{color:#1e9f7f}99.99%{color:#1e9f7f}}
+.t175{color:#1d9a7b;animation:t175 4s linear infinite}@keyframes t175{0%,to{color:#b7f6d3}16.67%{color:#93edbe}54.17%{color:#42bc94}64.58%{color:#25ad8a}68.75%{color:#1ea080}83.33%{color:#166d56}85.42%{color:#166e56}97.92%{color:#1d9a7b}99.99%{color:#1d9a7b}}
+.t176{color:#1c9577;animation:t176 4s linear infinite}@keyframes t176{0%,to{color:#b9f7d5}10.42%{color:#a3f4c7}18.75%{color:#91ecbd}62.5%{color:#30b38d}66.67%{color:#22ac89}85.42%{color:#156b54}97.92%{color:#1c9577}99.99%{color:#1c9577}}
+.t177{color:#1b9073;animation:t177 4s linear infinite}@keyframes t177{0%,to{color:#bcf7d6}18.75%{color:#94eebf}52.08%{color:#4dc399}66.67%{color:#28af8b}70.83%{color:#1fa382}87.5%{color:#156b54}97.92%{color:#1b9073}99.99%{color:#1b9073}}
+.t178{color:#1a8b6f;animation:t178 4s linear infinite}@keyframes t178{0%,to{color:#c0f7d9}20.83%{color:#93edbe}58.33%{color:#42bd94}66.67%{color:#2cb18c}70.83%{color:#20a986}87.5%{color:#166e56}89.58%{color:#166d56}97.92%{color:#1a8b6f}99.99%{color:#1a8b6f}}
+.t179{color:#19856a;animation:t179 4s linear infinite}@keyframes t179{0%,to{color:#c3f8db}20.83%{color:#96efc0}56.25%{color:#4ac198}70.83%{color:#23ad89}89.58%{color:#156b54}97.92%{color:#19856a}99.99%{color:#19856a}}
+.t180{color:#188166;animation:t180 4s linear infinite}@keyframes t180{0%,to{color:#c6f8dd}14.58%{color:#a6f5c9}22.92%{color:#94eebf}60.42%{color:#44be95}72.92%{color:#21ab89}91.67%{color:#156b54}97.92%{color:#188166}99.99%{color:#188166}}
+.t181{color:#177c62;animation:t181 4s linear infinite}@keyframes t181{0%,to{color:#c9f9df}25%{color:#93edbe}58.33%{color:#4cc298}75%{color:#20a987}91.67%{color:#166e56}93.75%{color:#166d55}97.92%{color:#177c62}99.99%{color:#177c62}}
+.t182{color:#17765d;animation:t182 4s linear infinite}@keyframes t182{0%,to{color:#ccf9e1}25%{color:#96efc0}64.58%{color:#41bc94}75%{color:#23ad8a}93.75%{color:#156c55}97.92%{color:#17765d}99.99%{color:#17765d}}
+.t183{color:#167259;animation:t183 4s linear infinite}@keyframes t183{0%,to{color:#cffae2}20.83%{color:#a2f4c7}50%{color:#64d3a3}70.83%{color:#35b58f}77.08%{color:#21ac89}95.83%{color:#156a53}97.92%{color:#167259}99.99%{color:#167259}}
+.t184{color:#a0f3c5;animation:t184 4s linear infinite}@keyframes t184{0%,to{color:#32b48e}6.25%{color:#20a986}22.92%{color:#166e56}25%{color:#166d56}39.58%{color:#1ea080}43.75%{color:#25ad8a}54.17%{color:#42bc94}72.92%{color:#6bd7a7}97.92%{color:#a0f3c5}99.99%{color:#a0f3c5}}
+.t185{color:#9df2c4;animation:t185 4s linear infinite}@keyframes t185{0%,to{color:#36b68f}8.33%{color:#20a785}25%{color:#156b54}39.58%{color:#1d9c7c}45.83%{color:#27ae8b}60.42%{color:#4dc399}97.92%{color:#9df2c4}99.99%{color:#9df2c4}}
+.t186{color:#9af0c2;animation:t186 4s linear infinite}@keyframes t186{0%,to{color:#3ab891}8.33%{color:#21ab89}27.08%{color:#156b54}45.83%{color:#22ac89}58.33%{color:#45be95}97.92%{color:#9af0c2}99.99%{color:#9af0c2}}
+.t187{color:#97efc0;animation:t187 4s linear infinite}@keyframes t187{0%,to{color:#3dba92}10.42%{color:#20a987}27.08%{color:#166e56}29.17%{color:#166d55}47.92%{color:#24ad8a}62.5%{color:#4bc298}97.92%{color:#97efc0}99.99%{color:#97efc0}}
+.t188{color:#94edbe;animation:t188 4s linear infinite}@keyframes t188{0%,to{color:#41bc94}10.42%{color:#23ad8a}29.17%{color:#156c55}31.25%{color:#166f57}43.75%{color:#1d9b7c}50%{color:#26ae8a}60.42%{color:#43bd95}97.92%{color:#94edbe}99.99%{color:#94edbe}}
+.t189{color:#91ebbc;animation:t189 4s linear infinite}@keyframes t189{0%,to{color:#44be95}12.5%{color:#21ac89}31.25%{color:#156a53}50%{color:#21ac89}64.58%{color:#49c197}97.92%{color:#91ebbc}99.99%{color:#91ebbc}}
+.t190{color:#8eeabb;animation:t190 4s linear infinite}@keyframes t190{0%,to{color:#47c096}14.58%{color:#20a987}31.25%{color:#166f57}33.33%{color:#166d55}52.08%{color:#23ad8a}62.5%{color:#41bc94}97.92%{color:#8eeabb}99.99%{color:#8eeabb}}
+.t191{color:#8be8b9;animation:t191 4s linear infinite}@keyframes t191{0%,to{color:#4ac298}14.58%{color:#24ad8a}33.33%{color:#166d55}35.42%{color:#166f57}45.83%{color:#1b9376}52.08%{color:#20a987}54.17%{color:#26ae8a}60.42%{color:#39b790}97.92%{color:#8be8b9}99.99%{color:#8be8b9}}
+.t192{color:#88e6b7;animation:t192 4s linear infinite}@keyframes t192{0%,to{color:#4dc399}12.5%{color:#30b28d}16.67%{color:#21ac89}35.42%{color:#156a53}54.17%{color:#21ab89}68.75%{color:#49c197}97.92%{color:#88e6b7}99.99%{color:#88e6b7}}
+.t193{color:#85e4b5;animation:t193 4s linear infinite}@keyframes t193{0%,to{color:#51c59a}18.75%{color:#21aa87}35.42%{color:#166f57}37.5%{color:#156c55}56.25%{color:#23ad8a}66.67%{color:#41bc94}97.92%{color:#85e4b5}}
+.t194{color:#81e3b3;animation:t194 4s linear infinite}@keyframes t194{0%,to{color:#54c79c}8.33%{color:#42bc94}18.75%{color:#24ad8a}37.5%{color:#166d55}39.58%{color:#166e56}56.25%{color:#20a986}58.33%{color:#25ae8a}70.83%{color:#47c096}97.92%{color:#81e3b3}}
+.t195{color:#7ee1b1;animation:t195 4s linear infinite}@keyframes t195{0%,to{color:#57ca9d}14.58%{color:#36b58f}20.83%{color:#22ac89}39.58%{color:#156b54}58.33%{color:#21ab89}70.83%{color:#44be95}97.92%{color:#7ee1b1}}
+.t196{color:#7be0b0;animation:t196 4s linear infinite}@keyframes t196{0%,to{color:#5acc9f}16.67%{color:#34b48f}22.92%{color:#21ab88}41.67%{color:#156b54}60.42%{color:#23ad89}75%{color:#4ac197}97.92%{color:#7be0b0}}
+.t197{color:#78deae;animation:t197 4s linear infinite}@keyframes t197{0%,to{color:#5dcea0}16.67%{color:#38b690}22.92%{color:#25ad8a}25%{color:#20a886}41.67%{color:#166d56}43.75%{color:#166d56}60.42%{color:#20a986}64.58%{color:#2cb18c}97.92%{color:#78deae}}
+.t198{color:#75dcac;animation:t198 4s linear infinite}@keyframes t198{0%,to{color:#60d0a1}18.75%{color:#36b68f}25%{color:#23ad89}43.75%{color:#156b54}60.42%{color:#1fa382}64.58%{color:#28af8b}70.83%{color:#3ab891}97.92%{color:#75dcac}}
+.t199{color:#72dbab;animation:t199 4s linear infinite}@keyframes t199{0%,to{color:#63d2a3}18.75%{color:#3ab891}27.08%{color:#21ab88}45.83%{color:#156b54}64.58%{color:#22ac89}70.83%{color:#36b58f}97.92%{color:#72dbab}}
+.t200{color:#6fd9a9;animation:t200 4s linear infinite}@keyframes t200{0%,to{color:#66d4a5}16.67%{color:#42bd94}29.17%{color:#20a986}45.83%{color:#166e56}47.92%{color:#166d56}62.5%{color:#1ea080}66.67%{color:#25ad8a}72.92%{color:#38b690}95.83%{color:#6bd7a7}97.92%{color:#6fd9a9}}
+.t201{color:#6cd7a7;animation:t201 4s linear infinite}@keyframes t201{0%,to{color:#69d6a6}18.75%{color:#41bc94}29.17%{color:#23ad89}47.92%{color:#156c55}50%{color:#166f57}66.67%{color:#21aa87}81.25%{color:#48c097}97.92%{color:#6cd7a7}}
+.t202{color:#69d6a6;animation:t202 4s linear infinite}@keyframes t202{0%,to{color:#6dd8a8}25%{color:#35b58f}31.25%{color:#21ab89}50%{color:#156b54}68.75%{color:#22ac89}75%{color:#36b58f}}
+.t203{color:#65d4a4;animation:t203 4s linear infinite}@keyframes t203{0%,to{color:#70d9a9}16.67%{color:#4cc298}33.33%{color:#20a987}50%{color:#166f57}52.08%{color:#166d55}70.83%{color:#24ad8a}77.08%{color:#37b690}97.92%{color:#65d4a4}}
+.t204{color:#62d2a3;animation:t204 4s linear infinite}@keyframes t204{0%,to{color:#73dbab}22.92%{color:#41bc94}33.33%{color:#23ad8a}52.08%{color:#156c55}54.17%{color:#166f57}70.83%{color:#21aa87}79.17%{color:#39b790}97.92%{color:#62d2a3}}
+.t205{color:#5fd0a1;animation:t205 4s linear infinite}@keyframes t205{0%,to{color:#76ddad}22.92%{color:#44be95}35.42%{color:#21ac89}54.17%{color:#156a53}72.92%{color:#21ac89}79.17%{color:#35b58f}97.92%{color:#5fd0a1}}
+.t206{color:#53c79b;animation:t206 4s linear infinite}@keyframes t206{0%,to{color:#82e3b4}27.08%{color:#48c097}41.67%{color:#21aa87}58.33%{color:#166f57}60.42%{color:#156c55}79.17%{color:#23ad8a}83.33%{color:#31b38e}97.92%{color:#53c79b}}
+.t207{color:#50c59a;animation:t207 4s linear infinite}@keyframes t207{0%,to{color:#85e5b5}31.25%{color:#42bc94}41.67%{color:#24ad8a}60.42%{color:#166d56}62.5%{color:#166e56}79.17%{color:#20a986}97.92%{color:#50c59a}}
+.t208{color:#4dc399;animation:t208 4s linear infinite}@keyframes t208{0%,to{color:#89e6b7}29.17%{color:#4ac197}43.75%{color:#22ac89}62.5%{color:#156b54}81.25%{color:#21ab89}97.92%{color:#4dc399}99.99%{color:#4dc399}}
+.t209{color:#4ac197;animation:t209 4s linear infinite}@keyframes t209{0%,to{color:#8ce8b9}29.17%{color:#4dc399}45.83%{color:#21ab88}64.58%{color:#156b54}83.33%{color:#23ad89}97.92%{color:#4ac197}99.99%{color:#4ac197}}
+.t210{color:#46bf96;animation:t210 4s linear infinite}@keyframes t210{0%,to{color:#8eeabb}35.42%{color:#42bc94}45.83%{color:#25ad8a}54.17%{color:#1b9375}64.58%{color:#166d56}66.67%{color:#166d56}83.33%{color:#20a986}97.92%{color:#46bf96}99.99%{color:#46bf96}}
+.t211{color:#43be95;animation:t211 4s linear infinite}@keyframes t211{0%,to{color:#92ecbd}33.33%{color:#4ac197}47.92%{color:#23ad89}66.67%{color:#156b54}85.42%{color:#21ab88}97.92%{color:#43be95}99.99%{color:#43be95}}
+.t212{color:#40bb93;animation:t212 4s linear infinite}@keyframes t212{0%,to{color:#94eebf}39.58%{color:#3fbb93}47.92%{color:#28af8b}52.08%{color:#1fa483}68.75%{color:#156b54}87.5%{color:#22ac89}97.92%{color:#40bb93}99.99%{color:#40bb93}}
+.t213{color:#3cb992;animation:t213 4s linear infinite}@keyframes t213{0%,to{color:#97efc0}37.5%{color:#47c096}50%{color:#25ae8a}52.08%{color:#20a986}68.75%{color:#166e56}70.83%{color:#166d56}87.5%{color:#20a886}97.92%{color:#3cb992}99.99%{color:#3cb992}}
+.t214{color:#39b791;animation:t214 4s linear infinite}@keyframes t214{0%,to{color:#9bf1c2}41.67%{color:#41bc94}52.08%{color:#23ad89}70.83%{color:#156c55}72.92%{color:#166f57}89.58%{color:#21aa87}97.92%{color:#39b791}99.99%{color:#39b791}}
+.t215{color:#35b58f;animation:t215 4s linear infinite}@keyframes t215{0%,to{color:#9df2c4}39.58%{color:#49c197}52.08%{color:#28af8b}56.25%{color:#1fa583}72.92%{color:#156b54}91.67%{color:#21ac89}97.92%{color:#35b58f}99.99%{color:#35b58f}}
+.t216{color:#31b38e;animation:t216 4s linear infinite}@keyframes t216{0%,to{color:#a0f3c6}37.5%{color:#51c59a}54.17%{color:#25ae8a}56.25%{color:#20a987}72.92%{color:#166f57}75%{color:#166d55}91.67%{color:#20a785}97.92%{color:#31b38e}99.99%{color:#31b38e}}
+.t217{color:#2db18c;animation:t217 4s linear infinite}@keyframes t217{0%,to{color:#a4f4c8}29.17%{color:#65d4a4}45.83%{color:#41bc94}56.25%{color:#23ad8a}75%{color:#156c55}77.08%{color:#166f57}93.75%{color:#20a987}97.92%{color:#2db18c}99.99%{color:#2db18c}}
+.t218{color:#28af8b;animation:t218 4s linear infinite}@keyframes t218{0%,to{color:#a7f5ca}22.92%{color:#76ddad}43.75%{color:#49c197}58.33%{color:#21ac89}77.08%{color:#156a53}93.75%{color:#1fa583}97.92%{color:#28af8b}99.99%{color:#28af8b}}
+.t219{color:#23ad8a;animation:t219 4s linear infinite}@keyframes t219{0%,to{color:#aaf5cb}31.25%{color:#67d5a5}52.08%{color:#39b790}58.33%{color:#26ae8a}64.58%{color:#1d9b7c}77.08%{color:#166f57}79.17%{color:#156c55}97.92%{color:#23ad8a}99.99%{color:#23ad8a}}
+.t220{color:#20a987;animation:t220 4s linear infinite}@keyframes t220{0%,to{color:#adf6cd}10.42%{color:#97efc0}33.33%{color:#65d4a4}52.08%{color:#3cb992}60.42%{color:#24ad8a}79.17%{color:#166d55}81.25%{color:#166f57}97.92%{color:#20a987}99.99%{color:#20a987}}
+.t221{color:#1fa483;animation:t221 4s linear infinite}@keyframes t221{0%,to{color:#b0f6cf}6.25%{color:#a2f4c7}29.17%{color:#72dbab}52.08%{color:#40bb93}62.5%{color:#22ac89}81.25%{color:#156b54}97.92%{color:#1fa483}99.99%{color:#1fa483}}
+.t222{color:#1e9f7f;animation:t222 4s linear infinite}@keyframes t222{0%,to{color:#b3f6d1}8.33%{color:#a1f4c6}16.67%{color:#90ebbc}50%{color:#48c097}62.5%{color:#27ae8b}68.75%{color:#1d9c7c}81.25%{color:#166f57}83.33%{color:#156c55}97.92%{color:#1e9f7f}99.99%{color:#1e9f7f}}
+.t223{color:#1d9a7b;animation:t223 4s linear infinite}@keyframes t223{0%,to{color:#b7f6d3}14.58%{color:#97efc0}54.17%{color:#42bc94}64.58%{color:#25ad8a}68.75%{color:#1ea080}83.33%{color:#166d56}85.42%{color:#166e56}97.92%{color:#1d9a7b}99.99%{color:#1d9a7b}}
+.t224{color:#1c9577;animation:t224 4s linear infinite}@keyframes t224{0%,to{color:#b9f7d5}10.42%{color:#a3f4c7}18.75%{color:#91ecbd}52.08%{color:#4ac197}66.67%{color:#22ac89}85.42%{color:#156b54}97.92%{color:#1c9577}99.99%{color:#1c9577}}
+.t225{color:#1b9073;animation:t225 4s linear infinite}@keyframes t225{0%,to{color:#bcf7d6}16.67%{color:#99f0c1}52.08%{color:#4dc399}66.67%{color:#28af8b}70.83%{color:#1fa382}87.5%{color:#156b54}97.92%{color:#1b9073}99.99%{color:#1b9073}}
+.t226{color:#1a8b6f;animation:t226 4s linear infinite}@keyframes t226{0%,to{color:#c0f7d9}20.83%{color:#93edbe}58.33%{color:#42bc94}66.67%{color:#2cb18c}70.83%{color:#20a986}87.5%{color:#166d56}89.58%{color:#166d56}97.92%{color:#1a8b6f}99.99%{color:#1a8b6f}}
+.t227{color:#19866a;animation:t227 4s linear infinite}@keyframes t227{0%,to{color:#c3f8db}14.58%{color:#a3f4c7}22.92%{color:#92ecbd}56.25%{color:#4ac197}70.83%{color:#23ad89}89.58%{color:#156b54}97.92%{color:#19866a}99.99%{color:#19866a}}
+.t228{color:#188166;animation:t228 4s linear infinite}@keyframes t228{0%,to{color:#c6f8dd}14.58%{color:#a6f5c9}22.92%{color:#94eebf}62.5%{color:#3fbb93}72.92%{color:#21ab89}91.67%{color:#156b54}97.92%{color:#188166}99.99%{color:#188166}}
+.t229{color:#177c62;animation:t229 4s linear infinite}@keyframes t229{0%,to{color:#c9f9df}25%{color:#93edbe}60.42%{color:#47c096}75%{color:#20a986}91.67%{color:#166e56}93.75%{color:#166d56}97.92%{color:#177c62}99.99%{color:#177c62}}
+.t230{color:#17775e;animation:t230 4s linear infinite}@keyframes t230{0%,to{color:#ccf9e1}25%{color:#96efc0}64.58%{color:#41bc94}75%{color:#23ad8a}93.75%{color:#156c55}97.92%{color:#17775e}99.99%{color:#17775e}}
+.t231{color:#167259;animation:t231 4s linear infinite}@keyframes t231{0%,to{color:#cffae2}20.83%{color:#a2f4c7}50%{color:#64d3a3}70.83%{color:#35b58f}77.08%{color:#21ab89}95.83%{color:#156b54}97.92%{color:#167259}99.99%{color:#167259}}
+.t232{color:#166d55;animation:t232 4s linear infinite}@keyframes t232{0%,to{color:#d1fae4}22.92%{color:#a0f3c6}52.08%{color:#62d2a2}70.83%{color:#39b790}79.17%{color:#20a987}95.83%{color:#166f57}97.92%{color:#166d55}99.99%{color:#166d55}}
+.t233{color:#156c55;animation:t233 4s linear infinite}@keyframes t233{0%,to{color:#d4fbe6}29.17%{color:#97efc0}68.75%{color:#41bc94}79.17%{color:#23ad8a}97.92%{color:#156c55}99.99%{color:#156c55}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="100%" height="100%" rx="8" fill="#0d0d14"/>
+<text class="t1" x="184" y="37">_</text>
+<text class="t2" x="192" y="37">_</text>
+<text class="t3" x="200" y="37">_</text>
+<text class="t4" x="208" y="37">_</text>
+<text class="t5" x="216" y="37">_</text>
+<text class="t6" x="224" y="37">_</text>
+<text class="t7" x="384" y="37">_</text>
+<text class="t8" x="392" y="37">_</text>
+<text class="t9" x="504" y="37">_</text>
+<text class="t10" x="512" y="37">_</text>
+<text class="t11" x="520" y="37">_</text>
+<text class="t12" x="560" y="37">_</text>
+<text class="t13" x="568" y="37">_</text>
+<text class="t14" x="576" y="37">_</text>
+<text class="t15" x="176" y="53">/</text>
+<text class="t16" x="184" y="53">\</text>
+<text class="t17" x="192" y="53">_</text>
+<text class="t18" x="200" y="53">_</text>
+<text class="t19" x="224" y="53">_</text>
+<text class="t20" x="232" y="53">\</text>
+<text class="t21" x="376" y="53">/</text>
+<text class="t22" x="384" y="53">\</text>
+<text class="t23" x="400" y="53">\</text>
+<text class="t24" x="408" y="53">_</text>
+<text class="t25" x="416" y="53">_</text>
+<text class="t26" x="496" y="53">/</text>
+<text class="t27" x="504" y="53">\</text>
+<text class="t28" x="512" y="53">_</text>
+<text class="t29" x="528" y="53">\</text>
+<text class="t30" x="552" y="53">/</text>
+<text class="t31" x="560" y="53">\</text>
+<text class="t32" x="568" y="53">_</text>
+<text class="t33" x="584" y="53">\</text>
+<text class="t34" x="176" y="69">\</text>
+<text class="t35" x="184" y="69">/</text>
+<text class="t36" x="192" y="69">_</text>
+<text class="t37" x="200" y="69">/</text>
+<text class="t38" x="208" y="69">\</text>
+<text class="t39" x="224" y="69">\</text>
+<text class="t40" x="232" y="69">/</text>
+<text class="t41" x="280" y="69">_</text>
+<text class="t42" x="288" y="69">_</text>
+<text class="t43" x="296" y="69">_</text>
+<text class="t44" x="344" y="69">_</text>
+<text class="t45" x="352" y="69">_</text>
+<text class="t46" x="360" y="69">_</text>
+<text class="t47" x="368" y="69">_</text>
+<text class="t48" x="376" y="69">\</text>
+<text class="t49" x="392" y="69">\</text>
+<text class="t50" x="408" y="69">,</text>
+<text class="t51" x="416" y="69">_</text>
+<text class="t52" x="424" y="69">\</text>
+<text class="t53" x="464" y="69">_</text>
+<text class="t54" x="472" y="69">_</text>
+<text class="t55" x="496" y="69">\</text>
+<text class="t56" x="504" y="69">/</text>
+<text class="t57" x="512" y="69">/</text>
+<text class="t58" x="520" y="69">\</text>
+<text class="t59" x="536" y="69">\</text>
+<text class="t60" x="552" y="69">\</text>
+<text class="t61" x="560" y="69">/</text>
+<text class="t62" x="568" y="69">/</text>
+<text class="t63" x="576" y="69">\</text>
+<text class="t64" x="592" y="69">\</text>
+<text class="t65" x="200" y="85">\</text>
+<text class="t66" x="216" y="85">\</text>
+<text class="t67" x="232" y="85">\</text>
+<text class="t68" x="264" y="85">/</text>
+<text class="t69" x="272" y="85">'</text>
+<text class="t70" x="288" y="85">_</text>
+<text class="t71" x="304" y="85">`</text>
+<text class="t72" x="312" y="85">\</text>
+<text class="t73" x="336" y="85">/</text>
+<text class="t74" x="344" y="85">'</text>
+<text class="t75" x="352" y="85">,</text>
+<text class="t76" x="360" y="85">_</text>
+<text class="t77" x="368" y="85">_</text>
+<text class="t78" x="376" y="85">\</text>
+<text class="t79" x="384" y="85">\</text>
+<text class="t80" x="400" y="85">\</text>
+<text class="t81" x="416" y="85">\</text>
+<text class="t82" x="424" y="85">/</text>
+<text class="t83" x="448" y="85">/</text>
+<text class="t84" x="456" y="85">'</text>
+<text class="t85" x="464" y="85">_</text>
+<text class="t86" x="472" y="85">_</text>
+<text class="t87" x="480" y="85">`</text>
+<text class="t88" x="488" y="85">\</text>
+<text class="t89" x="512" y="85">\</text>
+<text class="t90" x="528" y="85">\</text>
+<text class="t91" x="544" y="85">\</text>
+<text class="t92" x="568" y="85">\</text>
+<text class="t93" x="584" y="85">\</text>
+<text class="t94" x="600" y="85">\</text>
+<text class="t95" x="208" y="101">\</text>
+<text class="t96" x="216" y="101">_</text>
+<text class="t97" x="224" y="101">\</text>
+<text class="t98" x="240" y="101">\</text>
+<text class="t99" x="248" y="101">_</text>
+<text class="t100" x="256" y="101">_</text>
+<text class="t101" x="264" y="101">/</text>
+<text class="t102" x="272" y="101">\</text>
+<text class="t103" x="288" y="101">\</text>
+<text class="t104" x="296" y="101">/</text>
+<text class="t105" x="304" y="101">\</text>
+<text class="t106" x="320" y="101">\</text>
+<text class="t107" x="328" y="101">/</text>
+<text class="t108" x="336" y="101">\</text>
+<text class="t109" x="344" y="101">_</text>
+<text class="t110" x="352" y="101">_</text>
+<text class="t111" x="360" y="101">,</text>
+<text class="t112" x="376" y="101">`</text>
+<text class="t113" x="384" y="101">\</text>
+<text class="t114" x="392" y="101">\</text>
+<text class="t115" x="408" y="101">\</text>
+<text class="t116" x="424" y="101">\</text>
+<text class="t117" x="432" y="101">_</text>
+<text class="t118" x="440" y="101">/</text>
+<text class="t119" x="448" y="101">\</text>
+<text class="t120" x="464" y="101">\</text>
+<text class="t121" x="472" y="101">L</text>
+<text class="t122" x="480" y="101">\</text>
+<text class="t123" x="488" y="101">.</text>
+<text class="t124" x="496" y="101">\</text>
+<text class="t125" x="504" y="101">_</text>
+<text class="t126" x="520" y="101">\</text>
+<text class="t127" x="528" y="101">_</text>
+<text class="t128" x="536" y="101">\</text>
+<text class="t129" x="552" y="101">\</text>
+<text class="t130" x="560" y="101">_</text>
+<text class="t131" x="576" y="101">\</text>
+<text class="t132" x="584" y="101">_</text>
+<text class="t133" x="592" y="101">\</text>
+<text class="t134" x="608" y="101">\</text>
+<text class="t135" x="616" y="101">_</text>
+<text class="t136" x="208" y="117">/</text>
+<text class="t137" x="216" y="117">\</text>
+<text class="t138" x="224" y="117">_</text>
+<text class="t139" x="232" y="117">_</text>
+<text class="t140" x="240" y="117">_</text>
+<text class="t141" x="248" y="117">_</text>
+<text class="t142" x="256" y="117">_</text>
+<text class="t143" x="264" y="117">\</text>
+<text class="t144" x="280" y="117">\</text>
+<text class="t145" x="288" y="117">_</text>
+<text class="t146" x="296" y="117">\</text>
+<text class="t147" x="312" y="117">\</text>
+<text class="t148" x="320" y="117">_</text>
+<text class="t149" x="328" y="117">\</text>
+<text class="t150" x="336" y="117">/</text>
+<text class="t151" x="344" y="117">\</text>
+<text class="t152" x="352" y="117">_</text>
+<text class="t153" x="360" y="117">_</text>
+<text class="t154" x="368" y="117">_</text>
+<text class="t155" x="376" y="117">_</text>
+<text class="t156" x="384" y="117">/</text>
+<text class="t157" x="400" y="117">\</text>
+<text class="t158" x="416" y="117">\</text>
+<text class="t159" x="424" y="117">_</text>
+<text class="t160" x="432" y="117">_</text>
+<text class="t161" x="440" y="117">\</text>
+<text class="t162" x="456" y="117">\</text>
+<text class="t163" x="464" y="117">_</text>
+<text class="t164" x="472" y="117">_</text>
+<text class="t165" x="480" y="117">/</text>
+<text class="t166" x="488" y="117">.</text>
+<text class="t167" x="496" y="117">\</text>
+<text class="t168" x="504" y="117">_</text>
+<text class="t169" x="512" y="117">\</text>
+<text class="t170" x="520" y="117">/</text>
+<text class="t171" x="528" y="117">\</text>
+<text class="t172" x="536" y="117">_</text>
+<text class="t173" x="544" y="117">_</text>
+<text class="t174" x="552" y="117">_</text>
+<text class="t175" x="560" y="117">_</text>
+<text class="t176" x="568" y="117">\</text>
+<text class="t177" x="576" y="117">/</text>
+<text class="t178" x="584" y="117">\</text>
+<text class="t179" x="592" y="117">_</text>
+<text class="t180" x="600" y="117">_</text>
+<text class="t181" x="608" y="117">_</text>
+<text class="t182" x="616" y="117">_</text>
+<text class="t183" x="624" y="117">\</text>
+<text class="t184" x="208" y="133">\</text>
+<text class="t185" x="216" y="133">/</text>
+<text class="t186" x="224" y="133">_</text>
+<text class="t187" x="232" y="133">_</text>
+<text class="t188" x="240" y="133">_</text>
+<text class="t189" x="248" y="133">_</text>
+<text class="t190" x="256" y="133">_</text>
+<text class="t191" x="264" y="133">/</text>
+<text class="t192" x="272" y="133">\</text>
+<text class="t193" x="280" y="133">/</text>
+<text class="t194" x="288" y="133">_</text>
+<text class="t195" x="296" y="133">/</text>
+<text class="t196" x="304" y="133">\</text>
+<text class="t197" x="312" y="133">/</text>
+<text class="t198" x="320" y="133">_</text>
+<text class="t199" x="328" y="133">/</text>
+<text class="t200" x="336" y="133">\</text>
+<text class="t201" x="344" y="133">/</text>
+<text class="t202" x="352" y="133">_</text>
+<text class="t203" x="360" y="133">_</text>
+<text class="t204" x="368" y="133">_</text>
+<text class="t205" x="376" y="133">/</text>
+<text class="t206" x="408" y="133">\</text>
+<text class="t207" x="416" y="133">/</text>
+<text class="t208" x="424" y="133">_</text>
+<text class="t209" x="432" y="133">_</text>
+<text class="t210" x="440" y="133">/</text>
+<text class="t211" x="448" y="133">\</text>
+<text class="t212" x="456" y="133">/</text>
+<text class="t213" x="464" y="133">_</text>
+<text class="t214" x="472" y="133">_</text>
+<text class="t215" x="480" y="133">/</text>
+<text class="t216" x="488" y="133">\</text>
+<text class="t217" x="496" y="133">/</text>
+<text class="t218" x="504" y="133">_</text>
+<text class="t219" x="512" y="133">/</text>
+<text class="t220" x="520" y="133">\</text>
+<text class="t221" x="528" y="133">/</text>
+<text class="t222" x="536" y="133">_</text>
+<text class="t223" x="544" y="133">_</text>
+<text class="t224" x="552" y="133">_</text>
+<text class="t225" x="560" y="133">_</text>
+<text class="t226" x="568" y="133">/</text>
+<text class="t227" x="576" y="133">\</text>
+<text class="t228" x="584" y="133">/</text>
+<text class="t229" x="592" y="133">_</text>
+<text class="t230" x="600" y="133">_</text>
+<text class="t231" x="608" y="133">_</text>
+<text class="t232" x="616" y="133">_</text>
+<text class="t233" x="624" y="133">/</text>
+<rect x=".5" y=".5" width="815" height="159" rx="7.5" fill="none" stroke="#2c2c40"/>
+</svg>

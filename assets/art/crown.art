@@ -1,0 +1,19 @@
+title: Crown
+group: fantasy
+base #fff3a0,#ffc42e,#c98a1c vertical
+body #5a3f0a,#3f2c06 vertical
+chars "@" #ff3c6a
+chars "O" #5ad0ff
+chars "*" #ffffff
+---
+      *        *        *
+     (@)      (@)      (@)
+     / \      / \      / \
+*   /   \    /   \    /   \   *
+(O)/     \  /     \  /     \(O)
+|  \      \/       \/      /  |
+|   \                     /   |
+|    `-------------------'    |
+|  @    O    @    O    @    O |
+|_____________________________|
+\_____________________________/

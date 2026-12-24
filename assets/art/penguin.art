@@ -1,0 +1,28 @@
+title: Penguin
+group: animals
+base #9fb0d0,#4f5f88 vertical
+body #10141f,#0a0d15 vertical
+fill oval 11 11 6 5 #d8dfec
+oval 11 11 6 5 #f4f8ff
+charsin 5 3 14 3 "o" #ffffff
+charsin 8 3 6 3 "<'`-" #ffb52e
+rect 4 17 16 2 #ff9a2e
+---
+        .---.
+       /     \
+      |  o o  |
+      |   <   |
+      |  `-'  |
+     /`.     .'\
+    /  .-"""-.  \
+   /  /       \  \
+  /  |         |  \
+ |  |           |  |
+ |  |           |  |
+ |  |           |  |
+  \ |           | /
+   \|           |/
+     \         /
+      `-.___.-'
+     __|  | |  |__
+    (____/   \____)

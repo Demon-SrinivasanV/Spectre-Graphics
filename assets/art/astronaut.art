@@ -1,0 +1,27 @@
+title: Astronaut
+group: space
+base #ffffff,#b8c4d8 vertical
+body #2c3242,#1c202c vertical
+oval 12 5 7 3 #ffcf6a,#ff7a3c,#7a3fd0 diagonal
+fill oval 12 5 6 2 #2a1a4a
+charsin 7 10 14 4 "#" #ff5a5a
+charsin 7 10 14 4 "=o" #5ad0ff
+---
+        _.----._
+      .'        `.
+     /  .------.  \
+    |  / /      \  |
+    | | /        | |
+    | |          | |
+    |  \        /  |
+     \  `------'  /
+   ___`-.____.-'___
+  /   |  #  = |    \
+ /  / |  #  o | \   \
+|  /  |_______|  \   |
+| |   |  ___  |   |  |
+(_)   | |   | |   (_)
+      | |   | |
+      | |   | |
+     _| |   | |_
+    (___|   |___)

@@ -1,0 +1,11 @@
+{
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#C9A227",
+    "titleBar.activeForeground": "#000000",
+    "titleBar.inactiveBackground": "#9E7B16",
+    "activityBar.background": "#C9A227",
+    "activityBar.foreground": "#000000",
+    "statusBar.background": "#C9A227",
+    "statusBar.foreground": "#000000"
+  }
+}

@@ -1,0 +1,28 @@
+title: Christmas Tree
+group: seasons
+base #a8f08a,#3fb04a,#1a6a33 vertical
+body #0f3a1c,#0a2612 vertical
+rect 9 0 5 2 #fff27a
+chars "o" #ff4a5a
+chars "@" #ffd84a
+chars "O" #5ac8ff
+chars "&" #ff8ad8
+rect 8 14 8 3 #b07a3f,#6a4520 vertical
+---
+           *
+          /_\
+         /o  \
+        / @  O\
+       /_&___o_\
+        /  o  \
+       / O  & @\
+      /@   o    \
+     /__&_____O__\
+       / o   @ \
+      /  &  o   \
+     / O    @  & \
+    / @  o   O  o \
+   /_______________\
+          |  |
+          |  |
+        __|__|__
