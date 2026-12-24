@@ -139,6 +139,28 @@ func TestExport(t *testing.T) {
 	}
 }
 
+// Older programs read a file without a mark, or without anything beyond ASCII, in whatever
+// encoding the computer is set to.
+func TestPlainSource(t *testing.T) {
+	ps := string(save(t, "ps1", shot(5)))
+	if !strings.HasPrefix(ps, "\ufeff#") {
+		t.Errorf("ps1 begins with %.20q", ps)
+	}
+	if n := strings.Count(ps, "${e}[K"); n != 5*4 {
+		t.Errorf("ps1: %d lines wipe what was there before, want %d", n, 5*4)
+	}
+	for _, want := range []string{"m`\"hi`\"${e}", "m`$5${e}", "m``${e}"} {
+		if !strings.Contains(ps, want) {
+			t.Errorf("ps1: %q is missing from\n%s", want, ps)
+		}
+	}
+	for _, name := range []string{"cs", "java", "c"} {
+		if s := string(save(t, name, shot(1))); strings.IndexFunc(s, func(r rune) bool { return r > 126 }) >= 0 {
+			t.Errorf("%s is more than ASCII:\n%s", name, s)
+		}
+	}
+}
+
 func abs(v int) int { return max(v, -v) }
 
 // Broken files must give errors, never panics or endless loops.

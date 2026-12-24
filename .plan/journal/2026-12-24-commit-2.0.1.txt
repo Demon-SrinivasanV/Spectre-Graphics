@@ -1,0 +1,67 @@
+[Spectre Graphics] ==> [2.0.1: Windows Fixes]
+
+Owner, 12-24: "make it thorough enough that no edge case is missed please it should work on all three major operating systems flawlessly". GitHub's test on Windows failed with 2.0.0 while Linux and macOS passed. The failing test was a small matter, but behind it stood real mistakes, most of them on Windows only.
+
+Windows, the studio. Ctrl-Z froze it: Go takes that key for the end of the input, as DOS did. The program asks the console for keys now, not for text. Ctrl-Z undoes there too, é and emoji arrive whole, Shift-Tab and characters typed with Alt and digits work, and a key pressed right at the start does not wait for Enter. Ctrl-V pastes where the window does not do it, Ctrl-K puts the command on the clipboard, and afterwards the console is set as it was before, the selecting with the mouse included. In Git Bash, Ctrl-C closed the studio without leaving the picture behind; now it stays.
+
+Windows, starting. After a double-click the window stays open until a key is pressed; before, it took the result with it. A picture, font or text file dropped on the program opens. The windows of Git Bash, MSYS2 and Cygwin count as terminals, with colour and their real size. A console that does not follow escape codes gets plain text instead of codes.
+
+Windows, the rest. clock --zone works; Windows has no list of time zones, so the program carries one. The commands that studio and random show are quoted for the shell in use: cmd, PowerShell 5 and PowerShell 7 each have rules of their own. A few texts cannot be given to a program as one word in PowerShell 5 at all; they are written as several, which makes the same picture. PowerShell takes -s1.5 apart into two words; the program puts them together again. *.png works in cmd. Saving as con or nul becomes spectre-con. spin starts ./build.cmd too, and when Windows cannot start a script by itself, it says what to write instead. The PowerShell export keeps its characters in version 5, leaves the encoding as it was, and plays a film at its real speed; one of 5 seconds took 7 before. The C# export needs nothing beyond ASCII.
+
+Everywhere. A file is written beside its old version and takes its place when it is complete, so a full disk or a stop in the middle destroys nothing; links and permissions stay. A failure while printing ends with an error. spectre fonts | head ends quietly. Text, settings and fonts are read in UTF-8 with or without a mark and in UTF-16. Where art and recordings wipe a part of the screen, the background colour stays, as in a terminal. Pasting several lines into the studio does not close it any more. Tab completion works in the bash that comes with macOS, after --font= and after an opening quote too, and in a plain zsh; the lines for it in README.md have changed. TERM=dumb gets no codes.
+
+Everywhere, spin. A long label stays on one line, and one with line breaks does too. A stop reaches the command, and pressing Ctrl-C three times ends a command that will not listen. When a command cannot start, the message says what to write instead.
+
+Checked 12-25: all tests pass on a real Windows 11 computer and on a Mac, there as an Apple silicon and as an Intel program and with Go 1.21; the two comparisons with figlet and tdfiglet ran on the Mac only. A copy with Windows line ends passes on Windows as well. On Ubuntu all tests passed on 12-24, and those of the three packages that changed after that passed again with the final code. 53 sessions in which a script types, pastes, changes the size and interrupts pass on the Mac and on Ubuntu, and the settings of the terminal are the same afterwards; the race detector finds nothing. The program compiles for all 41 systems.
+
+Checked on Windows by use: the studio shows the same as on the Mac, compared cell by cell. Some 20 of the 53 sessions ran in the Windows console and in the window of MSYS2, which Git Bash uses as well; the few that the script called bad came from the script, which has no patience for the slow start there and sees no exit codes through ssh. 1,521 words full of special characters came through cmd, PowerShell 5.1 and PowerShell 7 unchanged, as they had through bash, zsh, dash and ksh. Files with odd names, long paths, locked and read-only files, three code pages, the clipboard, the exports for PowerShell and C#, and the lines from README.md were tried too. Completion was tried in PowerShell 5.1 and 7, bash 3.2 and 5.3, zsh and fish, in fish not after an opening quote.
+
+Not tried: Windows 10, and Windows on ARM, for which the program only compiles.
+
+>> .plan > journal > 2026-12-24-commit-2.0.1.txt
+New. This text.
+
+>> README.md
+What to do about the Windows warning for unknown programs and about strange letters in files from PowerShell; the new lines for tab completion; the version; version 1 is by Demon-SrinivasanV.
+
+>> internal > app > app.go
+Version 2.0.1. Dropped files, *.png in Windows, words that PowerShell took apart, the wait before a window closes, errors while printing, and settings in any encoding.
+
+>> internal > app > app_test.go, files_test.go, shell_test.go
+Tests for saving, encodings, file names, plain terminals, spin, quoting, completion and the line PowerShell takes apart. The last two files are new.
+
+>> internal > app > cmd_more.go
+spin as described above, the command that random shows, settings that keep their line ends, and doctor says why nothing moves.
+
+>> internal > app > cmd_show.go
+Time zones, *.png in image and view, and view - takes files byte by byte.
+
+>> internal > app > console_windows_test.go
+New. The program in a real Windows console, key by key.
+
+>> internal > app > help.go
+Completion for bash, zsh and PowerShell, written anew.
+
+>> internal > app > options.go
+Quoting for cmd and PowerShell, and one place that writes the commands shown to people.
+
+>> internal > app > play.go
+Saving beside the old file.
+
+>> internal > app > studio.go
+Pasting, the clipboard, ~/ and device names in Save as.
+
+>> internal > font > fig.go, registry.go
+Fonts in any encoding, and the user's own fonts next to a settings file that was moved.
+
+>> internal > grid > text.go
+New. Turns UTF-16 and marked UTF-8 into plain UTF-8.
+
+>> internal > pix > ansi.go, export.go, export_test.go, reel_test.go
+Text files in any encoding, the background of wiped cells, and the exports for PowerShell and C#, with tests.
+
+>> internal > term > detect.go, screen.go, term_test.go
+Which shell and which kind of window this is, the clipboard, one reader for all keys, pasting, Ctrl-C that arrives as a signal, and an end when the terminal is gone.
+
+>> internal > term > stty.go, tty_other.go, tty_unix.go, tty_windows.go, tty_windows_test.go
+The part that differs from system to system. tty_windows.go is written anew, and stty.go is new: it serves Git Bash and rare systems. The new test hands over the key events of a Windows console one by one.

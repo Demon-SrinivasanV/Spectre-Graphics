@@ -1,7 +1,9 @@
 package app
 
 import (
+	"errors"
 	"fmt"
+	"io"
 	"math"
 	"os"
 	"path/filepath"
@@ -62,17 +64,17 @@ func (c *ctx) clip(p *piece, title string) *clip {
 	case saving && room > 0:
 		x = 4
 		cl.w += 8
-	case !saving && c.tty && !s.full && s.scene == "" && c.w > cl.w: // let things fly in from the edge of the window
+	case !saving && c.codes && !s.full && s.scene == "" && c.w > cl.w: // let things fly in from the edge of the window
 		if s.center {
 			x = (c.w - cl.w) / 2
 		}
 		cl.w = c.w
 	}
-	if max := c.h - 1; !saving && c.tty && !s.full && cl.h > max && first.H <= max {
+	if max := c.h - 1; !saving && c.codes && !s.full && cl.h > max && first.H <= max {
 		room = (max - first.H) / 2
 		cl.h = first.H + 2*room
 	}
-	if !saving && c.tty && s.full { // the whole window is the stage
+	if !saving && c.codes && s.full { // the whole window is the stage
 		cl.w, cl.h = max(cl.w, c.w), max(cl.h, c.h)
 		x, room = (cl.w-first.W)/2, (cl.h-first.H)/2
 	}
@@ -96,7 +98,7 @@ func (c *ctx) show(cl *clip) error {
 	switch {
 	case s.out != "" || s.as != "":
 		return c.save(cl)
-	case !c.tty || cl.still && !s.full:
+	case !c.codes || cl.still && !s.full:
 		if cl.w == 0 {
 			cl.w, cl.h = c.w, c.h-1
 		}
@@ -135,8 +137,11 @@ func (c *ctx) print(g *grid.Grid) error {
 	if c.set.center && c.tty && g.W < c.w {
 		g = g.Pad((c.w-g.W)/2, 0, 0, 0)
 	}
+	if c.tty && !c.codes && g.W > c.w {
+		g = g.Sub(0, 0, c.w-1, g.H)
+	}
 	b := c.enc().Append(nil, g)
-	if c.tty && g.W > c.w { // crop rather than wrap into a mess
+	if c.codes && g.W > c.w { // crop rather than wrap into a mess
 		b = append(append([]byte("\x1b[?7l"), b...), "\x1b[?7h"...)
 	}
 	_, err := c.out.Write(b)
@@ -144,7 +149,7 @@ func (c *ctx) print(g *grid.Grid) error {
 }
 
 func (c *ctx) enc() grid.Enc {
-	return grid.Enc{Depth: c.depth, ASCII: c.ascii, NoAttr: c.depth == col.Mono && !c.tty}
+	return grid.Enc{Depth: c.depth, ASCII: c.ascii, NoAttr: c.depth == col.Mono && !c.codes}
 }
 
 func (c *ctx) rate() float64 {
@@ -242,6 +247,7 @@ func (c *ctx) playFull(n int, get func(i int) *clip) error {
 	if err != nil {
 		return err
 	}
+	c.gone = true
 	defer sc.Close()
 	s := c.set
 	at := 0
@@ -378,6 +384,85 @@ func overlay(g *grid.Grid, ls []string) {
 	}
 }
 
+// replace writes a file next to the one it is to become and moves it into place when it is
+// complete, so a failure cannot destroy what was there.
+func replace(name string, program bool, write func(io.Writer) error) error {
+	mode := os.FileMode(0o666) // less what the user does not want to grant to others
+	if program {
+		mode = 0o777
+	}
+	device := strings.HasPrefix(name, "/dev/")
+	if p, err := filepath.EvalSymlinks(name); err == nil && !device {
+		name = p // a link stays a link
+	}
+	old, _ := os.Stat(name)
+	inPlace := func(write func(io.Writer) error) error {
+		how := os.O_WRONLY
+		if old == nil || old.Mode().IsRegular() {
+			how |= os.O_CREATE | os.O_TRUNC
+		}
+		f, err := os.OpenFile(name, how, mode)
+		if err != nil {
+			return err
+		}
+		return firstErr(write(f), f.Close())
+	}
+	if st, err := os.Lstat(name); old == nil && err == nil && st.Mode()&os.ModeSymlink != 0 {
+		return inPlace(write) // the link is there, the file it names not yet
+	}
+	if old != nil {
+		if old.IsDir() {
+			return fmt.Errorf("%s is a folder", name)
+		}
+		if device || !old.Mode().IsRegular() {
+			return inPlace(write)
+		}
+		f, err := os.OpenFile(name, os.O_WRONLY, 0) // what is protected stays as it is
+		if err != nil {
+			return err
+		}
+		f.Close()
+	}
+	var tmp *os.File
+	var err error
+	for i := 0; i < 100; i++ {
+		n := filepath.Join(filepath.Dir(name), fmt.Sprintf(".spectre-%d-%d", os.Getpid(), i))
+		if tmp, err = os.OpenFile(n, os.O_CREATE|os.O_EXCL|os.O_WRONLY, mode); !os.IsExist(err) {
+			break
+		}
+	}
+	var pe *os.PathError
+	switch {
+	case err != nil && old != nil: // the file may be changed, its folder not
+		return inPlace(write)
+	case os.IsNotExist(err):
+		return fmt.Errorf("there is no folder %s", filepath.Dir(name))
+	case errors.As(err, &pe):
+		return fmt.Errorf("%s: %w", name, pe.Err)
+	case err != nil:
+		return err
+	}
+	defer os.Remove(tmp.Name())
+	err = write(tmp)
+	if st, e := tmp.Stat(); err == nil && e == nil && old != nil {
+		err = tmp.Chmod(old.Mode().Perm() | st.Mode().Perm()&0o111)
+	}
+	if err = firstErr(err, tmp.Close()); err != nil {
+		return err
+	}
+	if err = os.Rename(tmp.Name(), name); err != nil && old != nil { // it is open in another program, or mounted by itself
+		if in, e := os.Open(tmp.Name()); e == nil {
+			defer in.Close()
+			err = inPlace(func(w io.Writer) error { _, err := io.Copy(w, in); return err })
+		}
+	}
+	var le *os.LinkError
+	if errors.As(err, &le) {
+		err = fmt.Errorf("%s: %w", name, le.Err)
+	}
+	return err
+}
+
 // snapshot saves the current frame as a picture in the working folder.
 func (c *ctx) snapshot(g *grid.Grid, title string) (string, error) {
 	base := "spectre-" + strings.Map(func(r rune) rune {
@@ -475,27 +560,7 @@ func (c *ctx) save(cl *clip) error {
 	if s.out == "" || s.out == "-" {
 		return f.Write(c.out, shot)
 	}
-	// Write next to the target and move into place, so a failure cannot destroy
-	// an existing file.
-	tmp, err := os.CreateTemp(filepath.Dir(s.out), ".spectre-*")
-	if err != nil {
-		return err
-	}
-	defer os.Remove(tmp.Name())
-	err = f.Write(tmp, shot)
-	mode := os.FileMode(0o644)
-	if f.Name == "sh" {
-		mode = 0o755
-	}
-	if err == nil {
-		err = tmp.Chmod(mode)
-	}
-	if e := tmp.Close(); err == nil {
-		err = e
-	}
-	if err == nil {
-		err = os.Rename(tmp.Name(), s.out)
-	}
+	err := replace(s.out, f.Name == "sh", func(w io.Writer) error { return f.Write(w, shot) })
 	if err == nil && !s.quiet {
 		size := int64(0)
 		if st, e := os.Stat(s.out); e == nil {

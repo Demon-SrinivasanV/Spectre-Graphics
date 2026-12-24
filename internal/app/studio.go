@@ -1,9 +1,10 @@
 package app
 
 import (
-	"encoding/base64"
 	"fmt"
 	"os"
+	"path/filepath"
+	"regexp"
 	"strings"
 	"time"
 
@@ -224,7 +225,7 @@ type studio struct {
 }
 
 func (c *ctx) cmdStudio(args []string) error {
-	if f, ok := c.in.(*os.File); !c.tty || !ok || !term.IsTTY(f) {
+	if f, ok := c.in.(*os.File); !c.codes || !ok || !term.IsTTY(f) {
 		return fmt.Errorf("the studio needs a terminal")
 	}
 	s := &studio{c: c, rows: studioRows(), text: []rune(strings.Join(args, " "))}
@@ -318,22 +319,16 @@ func (s *studio) args() []string {
 
 // command is the same as people would type it.
 func (s *studio) command() string {
-	o := []string{"spectre"}
+	var o []string
 	for _, a := range s.args() {
 		n, v, has := strings.Cut(strings.TrimPrefix(a, "--"), "=")
 		if p := findOpt(n, false); p != nil && p.short != "" && has && !p.optional() {
-			o = append(o, "-"+p.short, quote(v))
+			o = append(o, "-"+p.short, s.c.quote(v))
 		} else {
-			o = append(o, quote(a))
+			o = append(o, s.c.quote(a))
 		}
 	}
-	t := string(s.text)
-	if strings.HasPrefix(t, "-") {
-		o = append(o, "--")
-	} else if f := strings.Fields(t); len(f) > 0 && findCommand(f[0]) != nil {
-		o = append(o[:1], append([]string{"text"}, o[1:]...)...)
-	}
-	return strings.Join(append(o, quote(t)), " ")
+	return s.c.line(o, string(s.text))
 }
 
 func (s *studio) snap() snap {
@@ -484,6 +479,7 @@ func (s *studio) run() error {
 // finish leaves the result and the command in the scrollback.
 func (s *studio) finish() error {
 	if strings.TrimSpace(string(s.text)) == "" {
+		s.c.gone = true
 		return nil
 	}
 	d, err := s.child()
@@ -505,6 +501,19 @@ func (s *studio) finish() error {
 
 // press handles one key and reports whether the studio should close.
 func (s *studio) press(k term.Key) bool {
+	if k.Name == "ctrl-v" { // for windows that leave pasting to the programs in them
+		for _, r := range strings.ReplaceAll(term.Paste(), "\r\n", "\n") {
+			switch {
+			case r == '\n':
+				s.press(term.Key{Name: "newline"})
+			case r == '\t':
+				s.press(term.Key{R: ' '})
+			case r > ' ' || r == ' ':
+				s.press(term.Key{R: r})
+			}
+		}
+		return false
+	}
 	switch {
 	case s.ask != "":
 		s.pressAsk(k)
@@ -554,8 +563,11 @@ func (s *studio) press(k term.Key) bool {
 		s.extra = nil
 		s.changed()
 	case "ctrl-k":
-		os.Stdout.WriteString("\x1b]52;c;" + base64.StdEncoding.EncodeToString([]byte(s.command())) + "\a")
-		s.say("command sent to the clipboard, if this terminal allows it")
+		if term.Copy(s.command()) {
+			s.say("the command is on the clipboard")
+		} else {
+			s.say("command sent to the clipboard, if this terminal allows it")
+		}
 	case "ctrl-s":
 		s.question("Save as", s.fileName(), s.save)
 	case "ctrl-l":
@@ -600,7 +612,7 @@ func (s *studio) pressText(k term.Key) {
 	case k.Name == "enter":
 		s.at = 1
 		return
-	case k.Name == "alt-enter": // a new line
+	case k.Name == "alt-enter" || k.Name == "newline": // the second one comes with pasted text
 		s.text = append(s.text[:s.cursor], append([]rune(`\n`), s.text[s.cursor:]...)...)
 		s.cursor += 2
 	case k.Name == "left":
@@ -807,10 +819,16 @@ func (s *studio) pressAsk(k term.Key) {
 	}
 }
 
+// device matches names that belong to devices in Windows, whatever their ending.
+var device = regexp.MustCompile(`^(con|prn|aux|nul|com\d|lpt\d)$`)
+
 func (s *studio) fileName() string {
 	n := strings.Trim(font.Slug(string(s.text)), "-")
-	if n == "" {
+	switch {
+	case n == "":
 		n = "spectre"
+	case device.MatchString(n):
+		n = "spectre-" + n
 	}
 	ext := ".png"
 	if s.cl != nil && !s.cl.still {
@@ -821,6 +839,15 @@ func (s *studio) fileName() string {
 
 // save writes the piece to a file; the ending decides the format.
 func (s *studio) save(name string) string {
+	if len(name) > 1 && name[0] == '~' && os.IsPathSeparator(name[1]) { // no shell does it for us here
+		h := os.Getenv("HOME") // Git Bash has it too, and there it need not be the folder that Windows means
+		if h == "" {
+			h, _ = os.UserHomeDir()
+		}
+		if h != "" {
+			name = filepath.Join(h, name[2:])
+		}
+	}
 	if pix.FormatFor(name) == nil {
 		return "what format is that? end the name with ." + strings.Join(formatNames(), " .")
 	}

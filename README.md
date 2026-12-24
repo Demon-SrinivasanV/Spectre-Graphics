@@ -110,14 +110,25 @@ for 41 systems, among them FreeBSD, OpenBSD, NetBSD, Android, Solaris, AIX, Plan
 <br>
 
 - **macOS will not open a copy you downloaded with a browser.** Run `xattr -d com.apple.quarantine spectre` once.
+- **Windows warns of an unknown program** when a browser fetched it. Choose *More info*, then *Run anyway*. The commands
+  above avoid the warning.
 - **Boxes or question marks instead of letters?** Run `spectre doctor`. It shows what your terminal can do and what to
   change. `--ascii` keeps to the characters every terminal has.
-- **Tab completion** for bash, zsh, fish and PowerShell comes from `spectre completion SHELL`:
+- **Strange letters in files that PowerShell wrote?** It reads what programs print in an old encoding. Save with
+  `-o hello.txt` instead of `>`, or give it this line first, which mends `|` as well:
+  `$OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new()`
+- **Tab completion** for bash, zsh and fish. The first two lines belong into `~/.bashrc` and `~/.zshrc`:
 
   ```sh
-  source <(spectre completion bash)             # put this line into ~/.bashrc
-  spectre completion zsh > ~/.zfunc/_spectre    # any folder of your fpath will do
+  eval "$(spectre completion bash)"
+  eval "$(spectre completion zsh)"
   spectre completion fish > ~/.config/fish/completions/spectre.fish
+  ```
+
+  For PowerShell, this line belongs into the file that `$PROFILE` names:
+
+  ```powershell
+  spectre completion powershell | Out-String | Invoke-Expression
   ```
 
 </details>
@@ -1003,7 +1014,7 @@ spectre config set font slant                        # your favourite becomes th
 ╔═╗╔═╗╔═╗╔═╗╔╦╗╦═╗╔═╗
 ╚═╗╠═╝║╣ ║   ║ ╠╦╝║╣
 ╚═╝╩  ╚═╝╚═╝ ╩ ╩╚═╚═╝
-Graphics 2.0.0 · text, art and animation for the terminal
+Graphics 2.0.1 · text, art and animation for the terminal
 
   spectre TEXT…  [options]
   spectre COMMAND …
@@ -1353,8 +1364,8 @@ go run ./tools/release                    # build for all 41 systems, into dist/
 A tag such as `v2.0.0` publishes a release. Fonts, art and scenes are welcome; please say who made them and under
 which terms they may be shared.
 
-**Version 1** was called Console Graphics, a single Java file by CheeniUchiha with a hand-made font and a set of ASCII
-drawings. It is kept as [`Console_Graphics_v1.java`](Console_Graphics_v1.java), still runs with
+**Version 1** was called Console Graphics, a single Java file by Demon-SrinivasanV with a hand-made font and a set of
+ASCII drawings. It is kept as [`Console_Graphics_v1.java`](Console_Graphics_v1.java), still runs with
 `java Console_Graphics_v1.java` (Java 11 or newer), and
 [its README](https://github.com/Demon-SrinivasanV/Spectre-Graphics/blob/a748162/README.md) is in the history. The font
 lives on as `spectre -f classic Hello`, and the drawings, now in colour, as `spectre art originals`.

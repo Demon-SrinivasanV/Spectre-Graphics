@@ -284,8 +284,8 @@ func tryAll(t *testing.T, all []string) {
 		if a, _, ok := strings.Cut(line, " > "); ok {
 			line = a
 		}
-		if strings.HasPrefix(line, "source <(") {
-			line = strings.TrimSuffix(strings.TrimPrefix(line, "source <("), ")")
+		if strings.HasPrefix(line, `eval "$(`) {
+			line = strings.TrimSuffix(strings.TrimPrefix(line, `eval "$(`), `)"`)
 		}
 		w := split(line)
 		if len(w) == 0 || w[0] != "spectre" {
@@ -375,7 +375,7 @@ func TestReadme(t *testing.T) {
 		}
 		if block != "" {
 			l, _, _ = strings.Cut(l, "  #")
-			if l = strings.TrimSpace(l); strings.HasPrefix(l, "spectre") || strings.Contains(l, "| spectre ") || strings.HasPrefix(l, "source <(spectre ") {
+			if l = strings.TrimSpace(l); strings.HasPrefix(l, "spectre") || strings.Contains(l, "| spectre ") || strings.HasPrefix(l, `eval "$(spectre `) {
 				all = append(all, l)
 			}
 			continue

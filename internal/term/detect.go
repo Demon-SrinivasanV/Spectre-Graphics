@@ -3,10 +3,13 @@
 package term
 
 import (
+	"encoding/base64"
 	"os"
 	"runtime"
 	"strconv"
 	"strings"
+	"sync"
+	"unicode/utf8"
 
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
 )
@@ -32,6 +35,59 @@ func Size() (w, h int) {
 
 // IsTTY reports whether f is an interactive terminal.
 func IsTTY(f *os.File) bool { return isTTY(f) }
+
+// Escapes reports whether the terminal understands the codes that move the cursor and set
+// colours. The Windows console can be told not to, and TERM=dumb says so by itself.
+func Escapes() bool { return os.Getenv("TERM") != "dumb" && escapes() }
+
+// Shell names the shell that this program was typed into, where that makes a difference:
+// "powershell" (version 5), "pwsh" (6 and later) and, in Windows, also "cmd", "bash" and so
+// on, or "explorer" after a double-click. Otherwise it is empty.
+func Shell() string {
+	shellOnce.Do(func() { shellName = shell() })
+	return shellName
+}
+
+var (
+	shellOnce sync.Once
+	shellName string
+)
+
+// Alone reports whether the window was opened for this program and will close with it, as
+// happens after a double-click in Windows.
+func Alone() bool { return alone() }
+
+// PipeClosed reports whether err only says that nobody reads our output any more.
+func PipeClosed(err error) bool { return pipeClosed(err) }
+
+// Copy puts s on the clipboard and reports whether that is certain. From another computer,
+// and where nothing else is at hand, the terminal is asked to do it.
+func Copy(s string) bool {
+	if os.Getenv("SSH_CONNECTION") == "" && copyText(s) {
+		return true
+	}
+	os.Stdout.WriteString("\x1b]52;c;" + base64.StdEncoding.EncodeToString([]byte(s)) + "\a")
+	return false
+}
+
+// Paste returns the text on the clipboard where the terminal does not paste by itself.
+func Paste() string { return pasteText() }
+
+// Legible turns what another program has printed into UTF-8, where programs still print in
+// older encodings.
+func Legible(b []byte) []byte {
+	if utf8.Valid(b) {
+		return b
+	}
+	return legible(b)
+}
+
+// namedPty recognises the pipes that stand for a terminal in Git Bash, MSYS2 and Cygwin.
+func namedPty(name string) bool {
+	p := strings.Split(name, "-")
+	return len(p) >= 5 && (p[0] == `\msys` || p[0] == `\cygwin`) && p[1] != "" && strings.HasPrefix(p[2], "pty") &&
+		(p[3] == "from" || p[3] == "to") && p[4] == "master"
+}
 
 // Depth works out how many colours to use. The rules follow the common
 // conventions: NO_COLOR and FORCE_COLOR first, then what the terminal claims.
@@ -105,8 +161,8 @@ func claimed() col.Depth {
 	if v, _ := strconv.Atoi(os.Getenv("VTE_VERSION")); v >= 3600 {
 		return col.True
 	}
-	if runtime.GOOS == "windows" {
-		return windowsDepth()
+	if d := windowsDepth(); d != col.Mono {
+		return d
 	}
 	switch {
 	case t == "" || t == "dumb":

@@ -9,6 +9,7 @@ import (
 	"strconv"
 	"strings"
 	"time"
+	_ "time/tzdata" // Windows has no time zones that Go can read
 
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
@@ -27,7 +28,7 @@ import (
 // ---- text --------------------------------------------------------------------------------
 
 func (c *ctx) cmdText(args []string) error {
-	if len(args) == 0 && c.tty {
+	if len(args) == 0 && c.codes {
 		if f, ok := c.in.(*os.File); ok && term.IsTTY(f) {
 			return c.cmdStudio(nil)
 		}
@@ -437,7 +438,7 @@ func (c *ctx) cmdPlay(args []string) error {
 	if err != nil {
 		return err
 	}
-	if s.out != "" || s.as != "" || !c.tty {
+	if s.out != "" || s.as != "" || !c.codes {
 		return c.show(first)
 	}
 	return c.playFull(len(ds), func(i int) *clip { cl, _ := c.sceneClip(ds[i]); return cl })
@@ -495,7 +496,7 @@ func (c *ctx) cmdFx(args []string) error {
 }
 
 func (c *ctx) fxTour(text string) error {
-	if !c.tty || c.saved != nil {
+	if !c.codes || c.saved != nil {
 		return fmt.Errorf("the tour plays in the terminal; there is nothing to save")
 	}
 	all := fx.All()
@@ -554,7 +555,7 @@ func (c *ctx) cmdStyle(args []string) error {
 			if err != nil {
 				return err
 			}
-			c.p("%s\n", c.colourful(out))
+			fmt.Fprintf(c.out, "%s\n", c.colourful(out)) // these letters are what was asked for, even with --ascii
 			return nil
 		}
 	}
@@ -576,7 +577,7 @@ func (c *ctx) cmdStyle(args []string) error {
 			c.p("\n%s\n", c.ink(group, inkWarm))
 		}
 		out := s.F(text)
-		c.p("  %s %s\n", c.ink(pad(s.Name, 16), inkName), c.colourful(strings.ReplaceAll(out, "\n", "\n"+strings.Repeat(" ", 19))))
+		fmt.Fprintf(c.out, "  %s %s\n", c.ink(pad(s.Name, 16), inkName), c.colourful(strings.ReplaceAll(out, "\n", "\n"+strings.Repeat(" ", 19))))
 	}
 	return nil
 }
@@ -621,7 +622,7 @@ func (c *ctx) cmdImage(args []string) error {
 	if len(args) == 0 {
 		return fmt.Errorf("which picture? spectre image photo.jpg")
 	}
-	for i, a := range args {
+	for i, a := range expand(args) {
 		if i > 0 {
 			c.p("\n")
 		}
@@ -664,7 +665,7 @@ func (c *ctx) picture(path string) error {
 	if s.fill != nil {
 		st.Tint = s.fill
 	}
-	if s.hd && c.tty {
+	if s.hd && c.codes {
 		proto := s.proto
 		if proto == "" {
 			if proto = pix.Protocol(); proto == "" {
@@ -738,7 +739,7 @@ func (c *ctx) cmdView(args []string) error {
 	if len(args) == 0 {
 		return fmt.Errorf("which file? spectre view art.ans (also nfo, diz, asc, bin, xb, adf, tnd, pcb, cast)")
 	}
-	for _, a := range args {
+	for _, a := range expand(args) {
 		if err := c.view(a); err != nil {
 			return err
 		}
@@ -751,9 +752,7 @@ func (c *ctx) view(path string) error {
 	var b []byte
 	var err error
 	if path == "-" {
-		var t string
-		t, err = c.input([]string{"-"})
-		b = []byte(t)
+		b, err = c.piped()
 	} else {
 		b, err = os.ReadFile(path)
 	}
@@ -780,7 +779,7 @@ func (c *ctx) view(path string) error {
 		about = strings.Join(ps, " · ")
 	}
 	movie := len(r.Marks) > 0 || r.Sauce != nil && r.Sauce.Movie
-	if (movie || s.baud > 0) && (c.tty || s.out != "" || s.as != "") && r.Len() > 0 {
+	if (movie || s.baud > 0) && (c.codes || s.out != "" || s.as != "") && r.Len() > 0 {
 		return firstErr(c.show(c.reelClip(b, path, width, title)), c.about(about))
 	}
 	page, err := pix.OpenPage(b, path, width)
@@ -801,7 +800,7 @@ func (c *ctx) view(path string) error {
 	if s.fill != nil {
 		g = c.dress(g, nil).at(0)
 	}
-	if s.full && c.tty {
+	if s.full && c.codes {
 		return c.scroll(g, title)
 	}
 	return firstErr(c.show(stillClip(g, title)), c.about(about))
@@ -822,7 +821,7 @@ func (c *ctx) reelClip(b []byte, path string, width int, title string) *clip {
 		r, _ = pix.NewReel(b, path, width)
 		if r.Rows == 0 {
 			r.Rows = min(max(10, c.h-1), 60)
-			if !c.tty {
+			if !c.codes {
 				r.Rows = 25
 			}
 			r.G = grid.New(r.G.W, r.Rows)
@@ -1169,7 +1168,7 @@ func (c *ctx) cmdClock(args []string) error {
 		}
 		return n.Format(layout), date
 	}
-	if !c.tty || c.saved != nil {
+	if !c.codes || c.saved != nil {
 		big, _ := text(0)
 		return c.cmdText([]string{big})
 	}
@@ -1226,7 +1225,7 @@ func (c *ctx) cmdTimer(args []string) error {
 			msg = "Time is up"
 		}
 	}
-	if !c.tty {
+	if !c.codes {
 		time.Sleep(d)
 		c.p("%s\n", msg)
 		return nil
@@ -1253,7 +1252,7 @@ func (c *ctx) cmdTimer(args []string) error {
 }
 
 func (c *ctx) cmdStopwatch([]string) error {
-	if !c.tty {
+	if !c.codes {
 		return fmt.Errorf("the stopwatch needs a terminal")
 	}
 	start, held, running := time.Now(), time.Duration(0), true

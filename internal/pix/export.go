@@ -459,23 +459,68 @@ func writeSh(w *bufio.Writer, s *Shot) error {
 	return err
 }
 
+// psPlayer goes by a clock, for in Windows every sleep takes a little longer than asked for. It
+// does not hurry after it was held up, as by selecting text in the window.
+const psPlayer = `$d = @(%s)
+$n = %d
+$t = 0
+$w = [Diagnostics.Stopwatch]::StartNew()
+try {
+  Write-Host -NoNewline "$e[?25l"
+  do {
+    $i = 0
+    foreach ($x in $f) {
+      Write-Host $x
+      $t += $d[$i++ %% $d.Count]
+      $left = $t - $w.ElapsedMilliseconds
+      if ($left -gt 0) { Start-Sleep -Milliseconds $left } elseif ($left -lt -500) { $t -= $left }
+      Write-Host -NoNewline "$e[%dA"
+    }
+    $n--
+  } while ($n -ne 0)
+} finally { Write-Host "$e[%dB$e[?25h" }
+`
+
+// writePS begins with a mark that tells version 5 of PowerShell to read the file as UTF-8.
 func writePS(w *bufio.Writer, s *Shot) error {
-	w.WriteString("# Made with Spectre Graphics. Show it with: powershell -File this-file\n[Console]::OutputEncoding = [Text.Encoding]::UTF8\n$e = [char]27\n$f = @(\n")
+	w.WriteString("\ufeff# Made with Spectre Graphics. Show it with: powershell -ExecutionPolicy Bypass -File this-file\n")
+	w.WriteString("$old = [Console]::OutputEncoding\ntry { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }\n$e = [char]27\n$f = @(\n")
+	quote := strings.NewReplacer("`", "``", "$", "`$", "\"", "`\"", "“", "`“", "”", "`”", "„", "`„", "\x1b", "${e}")
+	moves := len(s.Frames) > 1
 	for i, g := range s.Frames {
 		if i > 0 {
 			w.WriteString(",\n")
 		}
-		t := string(s.enc().Append(nil, g))
-		t = strings.NewReplacer("`", "``", "$", "`$", "\"", "`\"", "“", "`“", "”", "`”", "„", "`„", "\x1b", "${e}").Replace(strings.TrimSuffix(t, "\n"))
-		w.WriteString("\"" + strings.ReplaceAll(t, "\n", "`n") + "\"")
+		w.WriteByte('"')
+		e := s.enc()
+		for y := 0; y < g.H; y++ {
+			if y > 0 {
+				w.WriteString("`n")
+			}
+			w.WriteString(quote.Replace(strings.TrimSuffix(string(e.Append(nil, g.Sub(0, y, g.W, 1))), "\n")))
+			if moves {
+				w.WriteString("${e}[K") // nothing may stay of the frame before
+			}
+		}
+		w.WriteByte('"')
 	}
 	w.WriteString("\n)\n")
-	if len(s.Frames) == 1 {
-		_, err := w.WriteString("Write-Host $f[0]\n")
-		return err
+	if moves {
+		var ms []string
+		same := true
+		for _, d := range s.Delay[:len(s.Frames)] {
+			ms = append(ms, strconv.FormatFloat(math.Round(d*1e4)/10, 'f', -1, 64))
+			same = same && ms[len(ms)-1] == ms[0]
+		}
+		if same {
+			ms = ms[:1]
+		}
+		h := s.last().H
+		fmt.Fprintf(w, psPlayer, strings.Join(ms, ", "), s.Loop, h, h)
+	} else {
+		w.WriteString("Write-Host $f[0]\n")
 	}
-	_, err := fmt.Fprintf(w, "try { Write-Host -NoNewline \"$e[?25l\"; $n = %d; do { foreach ($x in $f) { Write-Host $x; Start-Sleep -Milliseconds %d; Write-Host -NoNewline \"$e[%dA\" }; $n-- } while ($n -ne 0) } finally { Write-Host \"$e[%dB$e[?25h\" }\n",
-		s.Loop, int(1000*s.secs()/float64(len(s.Frames))), s.last().H, s.last().H)
+	_, err := w.WriteString("try { [Console]::OutputEncoding = $old } catch { }\n")
 	return err
 }
 
@@ -669,7 +714,7 @@ var langs = []lang{
 	{"js", "JavaScript and TypeScript", "export const banner =\n", "", "  \"", "\\n\" +\n", "\\n\";\n", `\x1b`, same},
 	{"py", "Python", "BANNER = (\n", ")\n", "    \"", "\\n\"\n", "\\n\"\n", `\x1b`, same},
 	{"rs", "Rust", "pub const BANNER: &str = concat!(\n", ");\n", "    \"", "\\n\",\n", "\\n\",\n", `\x1b`, same},
-	{"cs", "C#", "static class Banner {\n    public const string Text = \"\"\n", "}\n", "        + \"", "\\n\"\n", "\\n\";\n", `\u001b`, same},
+	{"cs", "C#", "static class Banner {\n    public const string Text = \"\"\n", "}\n", "        + \"", "\\n\"\n", "\\n\";\n", `\u001b`, utf16esc},
 	{"rb", "Ruby", "BANNER = [\n", "].join\n", "  \"", "\\n\",\n", "\\n\",\n", `\e`, same},
 }
 

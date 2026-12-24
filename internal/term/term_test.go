@@ -26,7 +26,8 @@ func TestKeys(t *testing.T) {
 		"aé日": {{R: 'a'}, {R: 'é'}, {R: '日'}}, "\r": {{Name: "enter"}}, "\t\x7f\x08": {{Name: "tab"}, {Name: "backspace"}, {Name: "backspace"}},
 		"\x1b[A\x1bOB": {{Name: "up"}, {Name: "down"}}, "\x1b[5~\x1b[3~": {{Name: "pgup"}, {Name: "delete"}}, "\x1b[1;5C": {{Name: "ctrl-right"}},
 		"\x1b": {{Name: "esc"}}, "\x1b\x1b": {{Name: "esc"}, {Name: "esc"}}, "\x1bx": {{Name: "alt-x"}}, "\x1b\r": {{Name: "alt-enter"}}, "\x1bOP\x1b[15~": {{Name: "f1"}, {Name: "f5"}},
-		"\x03\x12\x00": {{Name: "ctrl-c"}, {Name: "ctrl-r"}, {Name: "ctrl-space"}}, "\x1b[Z": {{Name: "shift-tab"}}, "\x1b[200~x": {{R: 'x'}}, "\x1b[": nil,
+		"\x03\x12\x00": {{Name: "ctrl-c"}, {Name: "ctrl-r"}, {Name: "ctrl-space"}}, "\x1b[Z": {{Name: "shift-tab"}}, "\x1b[99~x": {{R: 'x'}}, "\x1b[": nil,
+		"\x1b[200~x\x1b[201~": {{Name: "paste"}, {R: 'x'}, {Name: "paste-end"}}, "\x1a": {{Name: "ctrl-z"}},
 	} {
 		got := read(in)
 		if len(got) != len(want) {
@@ -45,7 +46,7 @@ func TestKeys(t *testing.T) {
 }
 
 func TestDepth(t *testing.T) {
-	all := []string{"SPECTRE_COLOR", "FORCE_COLOR", "CLICOLOR_FORCE", "NO_COLOR", "TERM", "COLORTERM", "WT_SESSION", "KONSOLE_VERSION", "KITTY_WINDOW_ID", "TERM_PROGRAM", "TERM_PROGRAM_VERSION", "VTE_VERSION"}
+	all := []string{"SPECTRE_COLOR", "FORCE_COLOR", "CLICOLOR_FORCE", "NO_COLOR", "TERM", "COLORTERM", "WT_SESSION", "KONSOLE_VERSION", "KITTY_WINDOW_ID", "TERM_PROGRAM", "TERM_PROGRAM_VERSION", "VTE_VERSION", "ConEmuANSI", "ANSICON"}
 	for _, k := range []struct {
 		env  map[string]string
 		tty  bool
@@ -81,6 +82,23 @@ func TestLight(t *testing.T) {
 		t.Setenv("COLORFGBG", k.b)
 		if Light() != k.want {
 			t.Errorf("%+v", k)
+		}
+	}
+}
+
+func TestNamedPty(t *testing.T) {
+	for name, want := range map[string]bool{
+		`\msys-dd50a72ab4668b33-pty0-to-master`:      true,
+		`\cygwin-e022582115c10879-pty12-from-master`: true,
+		`\msys-1888ae32e00d56aa-pty0-to-master-nat`:  true,
+		`\msys-1888ae32e00d56aa-pipe-0x20-0x3`:       false,
+		`\Winsock2\CatalogChangeListener-3b0-0`:      false,
+		`\msys-dd50a72ab4668b33-pty0-to`:             false,
+		`\LOCAL\mojo.12.34`:                          false,
+		"":                                           false,
+	} {
+		if namedPty(name) != want {
+			t.Errorf("%s: %v", name, !want)
 		}
 	}
 }

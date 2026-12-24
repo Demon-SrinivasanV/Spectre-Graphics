@@ -133,8 +133,11 @@ const maxCells = 3 << 20
 // that cannot be told from their contents. width 0 means the file's own width.
 func NewReel(b []byte, name string, width int) (*Reel, error) {
 	body, s := ReadSauce(b)
-	r := &Reel{Sauce: s, b: body, fg: 7}
 	ext := strings.ToLower(filepath.Ext(name))
+	if s == nil && ext != ".bin" {
+		body = grid.UTF8(body)
+	}
+	r := &Reel{Sauce: s, b: body, fg: 7}
 	if s != nil {
 		r.ice = s.Ice
 		if width <= 0 {
@@ -311,7 +314,7 @@ func (r *Reel) roll(top, end, n int) {
 		from, to = 0, k
 	}
 	for i := from; i < to; i++ {
-		a[i] = grid.Cell{}
+		a[i] = r.blank()
 	}
 }
 
@@ -390,6 +393,17 @@ func (r *Reel) put(v rune) {
 		r.x = 0
 		r.down()
 	}
+}
+
+// blank is a cell that was wiped. Terminals leave the colour there that is set for behind
+// the letters.
+func (r *Reel) blank() (c grid.Cell) {
+	if r.utf {
+		if c.BG = r.bgc; !c.BG.Ok() && r.bg != 0 {
+			c.BG = font.VGA[vga(r.bg)]
+		}
+	}
+	return c
 }
 
 // vga turns ANSI colour order into PC attribute order.
@@ -486,8 +500,12 @@ func (r *Reel) escape() {
 	}
 	g := r.G
 	wipe := func(from, to int) {
+		c := r.blank()
+		if c.BG.Ok() {
+			r.grow(r.y)
+		}
 		for i := max(0, from); i < min(to, len(g.C)); i++ {
-			g.C[i] = grid.Cell{}
+			g.C[i] = c
 		}
 	}
 	floor := 1 << 20

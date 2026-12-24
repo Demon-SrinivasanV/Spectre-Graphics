@@ -3,8 +3,10 @@ package app
 import (
 	"fmt"
 	"math"
+	"regexp"
 	"strconv"
 	"strings"
+	"unicode"
 
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
@@ -16,6 +18,7 @@ import (
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/scene"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/term"
 )
 
 // set is everything the options can change. One value of it describes a piece
@@ -959,9 +962,103 @@ func split(s string) (o []string) {
 	return o
 }
 
+// quote writes a word the way it has to be typed into the shell that started us.
+func (c *ctx) quote(a string) string {
+	if !c.person {
+		return quote(a)
+	}
+	return quoteFor(term.Shell(), a)
+}
+
+// special characters mean something to one shell or another.
+const special = " \t\n\"'\\$`!*?[]{}()<>|&;#~%^"
+
+var (
+	cmdMarks  = regexp.MustCompile(`[()%!^"<>&|]`)
+	psQuotes  = regexp.MustCompile(`['‘’‚‛]`)
+	backslash = regexp.MustCompile(`(\\*)"`)
+)
+
+// quoteFor knows the shells of Windows. All others are like the one that quote is for.
+func quoteFor(shell, a string) string {
+	if shell != "cmd" && !powershell(shell) {
+		if strings.Contains(a, "'") && strings.Contains(a, "!") { // in double quotes it recalls old commands
+			return "'" + strings.ReplaceAll(a, "'", `'\''`) + "'"
+		}
+		return quote(a)
+	}
+	if a != "" && a == strings.Trim(a, ",") && !strings.ContainsAny(a, special+"@‘’‚‛“”„") {
+		return a
+	}
+	// A program in Windows takes its line apart itself. There \" is a quote, and so
+	// backslashes in front of one count double.
+	inner := backslash.ReplaceAllString(a, `$1$1\"`)
+	double := inner + inner[len(strings.TrimRight(inner, `\`)):]
+	switch {
+	case shell == "cmd" && !strings.ContainsAny(a, `"%`):
+		return `"` + double + `"`
+	case shell == "cmd": // it would end its quotes at \", and it looks for %NAMES% inside them
+		return cmdMarks.ReplaceAllString(`"`+double+`"`, "^$0")
+	case shell == "pwsh":
+		inner = a // version 5 leaves quotes and backslashes to us, later ones do not
+	case a == "":
+		return `'""'`
+	case wraps(a):
+		inner = double
+	}
+	return "'" + psQuotes.ReplaceAllString(inner, "$0$0") + "'"
+}
+
+// wraps reports whether version 5 of PowerShell puts quotes around a word before it hands it
+// on. It should do so for every space, but does not see those after an odd number of quotes.
+func wraps(a string) bool {
+	odd := false
+	for _, r := range a {
+		if r == '"' {
+			odd = !odd
+		} else if unicode.IsSpace(r) && !odd {
+			return true
+		}
+	}
+	return false
+}
+
+// words is what a text has to be typed as. Nearly always that is one word; what PowerShell
+// would break at every space is given to it broken, for we join words with spaces.
+func words(shell, text string) []string {
+	if shell == "powershell" && !wraps(text) {
+		return strings.Split(text, " ")
+	}
+	return []string{text}
+}
+
+// line is the command that draws text with some options, which are quoted already.
+func (c *ctx) line(opts []string, text string) string {
+	o := []string{"spectre"}
+	first, _, _ := strings.Cut(strings.TrimSpace(text), " ")
+	if findCommand(first) != nil {
+		o = append(o, "text")
+	}
+	o = append(o, opts...)
+	w := []string{text}
+	if c.person {
+		w = words(term.Shell(), text)
+	}
+	for _, a := range w {
+		if strings.HasPrefix(a, "-") {
+			o = append(o, "--")
+			break
+		}
+	}
+	for _, a := range w {
+		o = append(o, c.quote(a))
+	}
+	return strings.Join(o, " ")
+}
+
 // quote is the reverse of split, for showing commands.
 func quote(a string) string {
-	if a != "" && !strings.ContainsAny(a, " \t\n\"'\\$`!*?[]{}()<>|&;#~%") {
+	if a != "" && a[0] != '=' && !strings.ContainsAny(a, special) { // zsh looks for programs after =
 		return a
 	}
 	if !strings.Contains(a, "'") {

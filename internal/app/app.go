@@ -11,6 +11,7 @@ import (
 	"math/rand"
 	"os"
 	"path/filepath"
+	"regexp"
 	"runtime"
 	"sort"
 	"strings"
@@ -18,13 +19,14 @@ import (
 	"time"
 
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/term"
 )
 
 // Version is set when a release is built.
-var Version = "2.0.0"
+var Version = "2.0.1"
 
 var dice = rand.New(rand.NewSource(time.Now().UnixNano()))
 
@@ -33,6 +35,9 @@ type ctx struct {
 	in       io.Reader
 	out, err io.Writer
 	tty      bool // out is a terminal
+	codes    bool // and one that understands escape codes, so things can move
+	person   bool // somebody typed this command, no other program calls us
+	gone     bool // what was shown last filled the window and left nothing behind
 	w, h     int
 	depth    col.Depth
 	ascii    bool
@@ -77,16 +82,103 @@ func findCommand(s string) *command {
 // Run executes one command line and returns the exit code.
 func Run(args []string) int {
 	defer term.Init()()
-	c := &ctx{in: os.Stdin, out: os.Stdout, err: os.Stderr, tty: term.IsTTY(os.Stdout)}
-	if err := c.run(args); err != nil {
+	out := &sink{f: os.Stdout}
+	c := &ctx{in: os.Stdin, out: out, err: os.Stderr, tty: term.IsTTY(os.Stdout), person: true}
+	c.codes = c.tty && term.Escapes()
+	alone := c.tty && term.IsTTY(os.Stdin) && term.Alone()
+	if alone && len(args) == 1 {
+		args = dropped(args[0])
+	}
+	err := c.run(mend(args, term.Shell))
+	if err == nil {
+		err = out.err
+	}
+	if err != nil {
 		var pe *os.PathError
-		if errors.As(err, &pe) && errors.Is(err, os.ErrNotExist) {
+		if errors.As(err, &pe) && (errors.Is(err, os.ErrNotExist) || runtime.GOOS == "windows" && strings.ContainsAny(pe.Path, "*?")) {
 			err = fmt.Errorf("%s: no such file", pe.Path)
 		}
 		fmt.Fprintf(c.err, "spectre: %v\n", err)
-		return 1
+		c.code = 1
+	}
+	if alone && (err != nil || !c.gone) { // after a double-click, the window would take the result with it
+		fmt.Fprint(c.err, "\nPress any key to close this window.")
+		term.Pause()
 	}
 	return c.code
+}
+
+// sink is standard output. It remembers when writing fails, for a full disk must not go
+// unnoticed, and ends the program quietly when nobody reads on, as in "spectre fonts | more".
+type sink struct {
+	f   *os.File
+	err error
+}
+
+func (s *sink) Write(b []byte) (int, error) {
+	n, err := s.f.Write(b)
+	if err != nil && s.err == nil {
+		if term.PipeClosed(err) {
+			os.Exit(1)
+		}
+		s.err = err
+	}
+	return n, err
+}
+
+// dropped is the command for a file that was dropped on the program in the Explorer.
+func dropped(path string) []string {
+	if st, err := os.Stat(path); err != nil || !st.Mode().IsRegular() {
+		return []string{path}
+	}
+	switch strings.ToLower(filepath.Ext(path)) {
+	case ".png", ".jpg", ".jpeg", ".gif", ".bmp", ".ico", ".tga", ".qoi", ".ff", ".pbm", ".pgm", ".ppm", ".pnm":
+		return []string{"image", path}
+	case ".flf", ".tlf", ".tdf", ".bdf", ".psf", ".jhf", ".ttf", ".otf", ".ttc", ".otc":
+		return []string{"studio", "--font=" + path}
+	}
+	return []string{"view", path}
+}
+
+var halves = regexp.MustCompile(`^-[A-Za-z][^. ]*\d \.\d+%?$`)
+
+// mend puts together what PowerShell takes apart: it passes -s1.5 as -s1 and .5, and
+// -oghost.png as -oghost and .png.
+func mend(args []string, shell func() string) []string {
+	for i := 1; i < len(args) && args[i-1] != "--"; i++ {
+		a, b := args[i-1], args[i]
+		file := len(a) > 2 && b != "" && b[0] == '.' && !strings.Contains(a, ".") &&
+			(a[:2] == "-o" && pix.FormatFor(b) != nil || a[:2] == "-f" && font.IsFile(b))
+		if (file || halves.MatchString(a+" "+b)) && powershell(shell()) {
+			return append(append(append([]string{}, args[:i-1]...), a+b), mend(args[i+1:], shell)...)
+		}
+	}
+	return args
+}
+
+func powershell(name string) bool { return name == "powershell" || name == "pwsh" }
+
+// expand does what the shells of Windows leave to the programs: it turns *.png into the
+// names of the files that are meant.
+func expand(args []string) []string {
+	if runtime.GOOS != "windows" {
+		return args
+	}
+	return glob(args)
+}
+
+func glob(args []string) (o []string) {
+	for _, a := range args {
+		var m []string
+		if strings.ContainsAny(a, "*?") {
+			m, _ = filepath.Glob(strings.ReplaceAll(a, "[", "[[]")) // a mere part of a name in Windows
+		}
+		if len(m) == 0 {
+			m = []string{a}
+		}
+		o = append(o, m...)
+	}
+	return o
 }
 
 // bare is set while the program is used as a library. Then neither the settings
@@ -141,7 +233,7 @@ func (c *ctx) run(args []string) error {
 		c.set.as = "svg"
 	}
 	if c.depth, c.ascii = col.True, false; !bare {
-		c.depth, c.ascii = term.Depth(c.tty), !term.UTF8()
+		c.depth, c.ascii = term.Depth(c.codes), !term.UTF8()
 	}
 	if c.set.depth >= 0 {
 		c.depth = col.Depth(c.set.depth)
@@ -229,14 +321,16 @@ func (c *ctx) input(args []string) (string, error) {
 		if f, ok := c.in.(*os.File); ok && term.IsTTY(f) && len(args) == 0 {
 			return "", errNoText
 		}
-		b, err := io.ReadAll(io.LimitReader(c.in, 1<<24))
+		b, err := c.piped()
 		if err != nil {
 			return "", err
 		}
-		return strings.TrimRight(string(b), "\r\n"), nil
+		return strings.TrimRight(strings.ReplaceAll(string(grid.UTF8(b)), "\r\n", "\n"), "\r\n"), nil
 	}
 	return strings.Join(args, " "), nil
 }
+
+func (c *ctx) piped() ([]byte, error) { return io.ReadAll(io.LimitReader(c.in, 1<<24)) }
 
 var errNoText = errors.New("nothing to write; add some text, or pipe it in")
 
@@ -264,7 +358,28 @@ func pad(s string, n int) string {
 	return s + strings.Repeat(" ", max(0, n-grid.StringWidth(s)))
 }
 
-func (c *ctx) p(f string, a ...any) { fmt.Fprintf(c.out, f, a...) }
+// cut takes off what goes beyond n columns.
+func cut(s string, n int) string {
+	for i, r := range s {
+		if n -= grid.RuneWidth(r); n < 0 {
+			return s[:i]
+		}
+	}
+	return s
+}
+
+func (c *ctx) p(f string, a ...any) {
+	s := fmt.Sprintf(f, a...)
+	if c.ascii {
+		s = strings.Map(func(r rune) rune {
+			if r > 126 {
+				return rune(grid.ToASCII(r))
+			}
+			return r
+		}, strings.ReplaceAll(s, "…", "..."))
+	}
+	io.WriteString(c.out, s)
+}
 
 func (c *ctx) heading(s string, note string) {
 	c.p("%s", c.ink(s, inkTitle, grid.Bold))
@@ -276,7 +391,7 @@ func (c *ctx) heading(s string, note string) {
 
 // hint tells people about something without disturbing pipelines.
 func (c *ctx) hint(f string, a ...any) {
-	if c.tty && !c.set.quiet {
+	if c.tty && !c.set.quiet && (!c.person || term.IsTTY(os.Stderr)) {
 		fmt.Fprintf(c.err, "%s\n", c.ink(fmt.Sprintf(f, a...), inkSoft))
 	}
 }
@@ -340,38 +455,23 @@ var (
 	cfg     settings
 )
 
-func configPath() string {
-	if p := os.Getenv("SPECTRE_CONFIG"); p != "" {
-		return p
-	}
-	if d := os.Getenv("XDG_CONFIG_HOME"); d != "" && runtime.GOOS != "windows" {
-		return filepath.Join(d, "spectre", "config")
-	}
-	d, err := os.UserConfigDir()
-	if err != nil {
-		return ""
-	}
-	return filepath.Join(d, "spectre", "config")
-}
-
 func config() *settings {
 	if bare {
-		return &settings{path: configPath()}
+		return &settings{path: font.SettingsFile()}
 	}
 	cfgOnce.Do(func() {
-		cfg.path = configPath()
+		cfg.path = font.SettingsFile()
 		if cfg.path == "" {
 			return
 		}
-		f, err := os.Open(cfg.path)
+		b, err := os.ReadFile(cfg.path)
 		if err != nil {
 			if !os.IsNotExist(err) {
 				cfg.err = err
 			}
 			return
 		}
-		defer f.Close()
-		cfg.err = cfg.read(f)
+		cfg.err = cfg.read(bytes.NewReader(grid.UTF8(b)))
 	})
 	return &cfg
 }
@@ -382,7 +482,7 @@ func (s *settings) read(r io.Reader) error {
 	var look *Look
 	sc := bufio.NewScanner(r)
 	for n := 1; sc.Scan(); n++ {
-		l := strings.TrimSpace(strings.TrimPrefix(sc.Text(), "\ufeff"))
+		l := strings.TrimSpace(sc.Text())
 		if l == "" || l[0] == '#' || l[0] == ';' {
 			continue
 		}

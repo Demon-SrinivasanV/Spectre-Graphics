@@ -73,7 +73,7 @@ func parseFIG(b []byte) (*fig, error) {
 	if err != nil {
 		return nil, err
 	}
-	b = bytes.TrimPrefix(b, []byte("\xef\xbb\xbf"))
+	b = grid.UTF8(b)
 	if len(b) < 8 || (string(b[:4]) != "flf2" && string(b[:4]) != "tlf2") {
 		return nil, errors.New("not a FIGlet font (missing flf2a/tlf2a header)")
 	}

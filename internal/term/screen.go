@@ -2,18 +2,25 @@ package term
 
 import (
 	"os"
+	"os/signal"
+	"runtime"
 	"strconv"
 	"strings"
 	"sync"
+	"sync/atomic"
 	"time"
 	"unicode/utf8"
 
 	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
-// Init prepares standard output (on Windows: UTF-8 and escape codes) and
-// returns a function that puts everything back.
+// Init prepares standard output (on Windows: for escape codes) and returns a function that
+// puts everything back.
 func Init() func() { return enableVT() }
+
+// Lend prepares the terminal for another program that we start: in Windows, printing UTF-8
+// is not a matter of course. The function it returns puts back what that has changed.
+func Lend() func() { return lend() }
 
 // Key is one keypress: a printable rune, or a named key with R == 0.
 type Key struct {
@@ -31,9 +38,12 @@ type Screen struct {
 	restore func()
 	once    sync.Once
 	sig     chan os.Signal
-	Quit    chan struct{} // closed when the process is asked to stop
+	Quit    chan struct{} // closed when the process is asked to stop, or the terminal is gone
+	leave   sync.Once
+	done    chan struct{} // closed when the screen is
 	checked time.Time
 	inline  bool
+	struck  atomic.Int64 // when Ctrl-C came as a signal, in ms
 }
 
 // Open switches to the alternate screen, hides the cursor and starts reading keys.
@@ -44,7 +54,7 @@ func Open(enc grid.Enc) (*Screen, error) { return start(enc, 0) }
 func Inline(enc grid.Enc, h int) (*Screen, error) { return start(enc, h) }
 
 func start(enc grid.Enc, rows int) (*Screen, error) {
-	s := &Screen{Enc: enc, Keys: make(chan Key, 64), Quit: make(chan struct{}), sig: make(chan os.Signal, 2), inline: rows > 0}
+	s := &Screen{Enc: enc, Keys: make(chan Key, 64), Quit: make(chan struct{}), done: make(chan struct{}), sig: make(chan os.Signal, 2), inline: rows > 0}
 	s.W, s.H = Size()
 	restore, err := rawMode()
 	if err != nil {
@@ -54,17 +64,38 @@ func start(enc grid.Enc, rows int) (*Screen, error) {
 	if s.inline {
 		os.Stdout.WriteString("\x1b[?25l\x1b[?7l" + strings.Repeat("\n", rows) + "\x1b[" + strconv.Itoa(rows) + "A")
 	} else {
-		os.Stdout.WriteString("\x1b[?1049h\x1b[?25l\x1b[?7l\x1b[0m\x1b[2J")
+		os.Stdout.WriteString("\x1b[?1049h\x1b[?25l\x1b[?7l\x1b[?2004h\x1b[0m\x1b[2J")
 	}
 	onSignal(s.sig)
-	go func() {
-		<-s.sig
-		close(s.Quit)
-	}()
+	go s.heed(err == nil)
 	if err == nil {
 		go s.read()
 	}
 	return s, nil
+}
+
+func (s *Screen) quit() { s.leave.Do(func() { close(s.Quit) }) }
+
+// heed waits for signals. In Windows some keys are signals: Ctrl-Break and, in the windows of
+// Git Bash, Ctrl-C, which then may or may not come as a key too.
+func (s *Screen) heed(keys bool) {
+	for {
+		select {
+		case sig := <-s.sig:
+			if !keys || sig != os.Interrupt || runtime.GOOS != "windows" {
+				s.quit()
+				return
+			}
+			s.struck.Store(time.Now().UnixMilli())
+			select {
+			case s.Keys <- Key{Name: "ctrl-c"}:
+			case <-s.done:
+				return
+			}
+		case <-s.done:
+			return
+		}
+	}
 }
 
 // Close puts the terminal back exactly as it was. Safe to call twice.
@@ -73,8 +104,10 @@ func (s *Screen) Close() {
 		if s.inline {
 			os.Stdout.WriteString("\r\x1b[0m\x1b[J\x1b[?7h\x1b[?25h")
 		} else {
-			os.Stdout.WriteString("\x1b[0m\x1b[?7h\x1b[?25h\x1b[?1049l")
+			os.Stdout.WriteString("\x1b[0m\x1b[?2004l\x1b[?7h\x1b[?25h\x1b[?1049l")
 		}
+		close(s.done)
+		signal.Stop(s.sig)
 		s.restore()
 	})
 }
@@ -109,7 +142,9 @@ func (s *Screen) Draw(g *grid.Grid) {
 		b = s.Enc.Diff(b, g, s.prev, 0, 0)
 	}
 	b = append(b, "\x1b[?2026l"...)
-	os.Stdout.Write(b)
+	if _, err := os.Stdout.Write(b); err != nil {
+		s.quit()
+	}
 	s.buf = b
 	if s.prev == nil || s.prev.W != g.W || s.prev.H != g.H {
 		s.prev = g.Clone()
@@ -121,46 +156,101 @@ func (s *Screen) Draw(g *grid.Grid) {
 // Redraw forces the next Draw to repaint everything.
 func (s *Screen) Redraw() { s.prev = nil }
 
+// typed is everything that is typed. One reader serves all screens of a run, one after the
+// other, since a read that waits for a key cannot be called off.
+var typed struct {
+	once sync.Once
+	in   chan []byte
+}
+
+func input() <-chan []byte {
+	typed.once.Do(func() {
+		typed.in = make(chan []byte)
+		go func() {
+			defer close(typed.in)
+			for {
+				t, err := readInput()
+				if len(t) > 0 {
+					typed.in <- t
+				}
+				if err != nil {
+					return
+				}
+			}
+		}()
+	})
+	return typed.in
+}
+
+func readBytes() ([]byte, error) {
+	t := make([]byte, 128)
+	n, err := os.Stdin.Read(t)
+	return t[:n], err
+}
+
+// Pause waits until something is typed. A key that was held a little too long before that
+// does not count.
+func Pause() {
+	restore, err := rawMode()
+	if err != nil {
+		return
+	}
+	defer restore()
+	for wait, ok := time.After(300*time.Millisecond), true; ok; {
+		select {
+		case _, ok = <-input():
+		case <-wait:
+			<-input()
+			return
+		}
+	}
+}
+
 func (s *Screen) read() {
 	b := make([]byte, 0, 256)
-	in := make(chan []byte)
-	go func() {
-		for {
-			t := make([]byte, 128)
-			n, err := os.Stdin.Read(t)
-			if n > 0 {
-				in <- t[:n]
-			}
-			if err != nil {
-				close(in)
-				return
-			}
+	in := input()
+	pasting := false
+	send := func(k Key) {
+		switch {
+		case k.Name == "paste":
+			pasting = true
+			return
+		case k.Name == "paste-end":
+			pasting = false
+			return
+		case pasting && k.Name == "enter":
+			k.Name = "newline"
+		case pasting && k.Name == "tab":
+			k = Key{R: ' '}
+		case k == (Key{}), k.Name == "ctrl-c" && time.Now().UnixMilli()-s.struck.Load() < 500:
+			return
 		}
-	}()
+		select {
+		case s.Keys <- k:
+		case <-s.done:
+		}
+	}
 	for {
 		var ok bool
 		var t []byte
+		var late <-chan time.Time
 		if len(b) > 0 && b[0] == 0x1b {
 			// A lone ESC and the start of a sequence look alike: wait briefly.
-			select {
-			case t, ok = <-in:
-				if !ok {
-					return
-				}
-				b = append(b, t...)
-			case <-time.After(30 * time.Millisecond):
-				k, n := parseKey(b, true)
-				b = b[n:]
-				if k != (Key{}) {
-					s.Keys <- k
-				}
-				continue
-			}
-		} else {
-			if t, ok = <-in; !ok {
+			late = time.After(30 * time.Millisecond)
+		}
+		select {
+		case <-s.done:
+			return
+		case t, ok = <-in:
+			if !ok {
+				s.quit()
 				return
 			}
 			b = append(b, t...)
+		case <-late:
+			k, n := parseKey(b, true)
+			b = b[n:]
+			send(k)
 		}
 		for len(b) > 0 {
 			k, n := parseKey(b, false)
@@ -168,9 +258,7 @@ func (s *Screen) read() {
 				break
 			}
 			b = b[n:]
-			if k != (Key{}) {
-				s.Keys <- k
-			}
+			send(k)
 		}
 	}
 }
@@ -182,6 +270,7 @@ var csiKeys = map[string]string{
 	"20~": "f9", "21~": "f10", "23~": "f11", "24~": "f12",
 	"1;5A": "ctrl-up", "1;5B": "ctrl-down", "1;5C": "ctrl-right", "1;5D": "ctrl-left",
 	"1;2A": "shift-up", "1;2B": "shift-down", "1;2C": "shift-right", "1;2D": "shift-left",
+	"200~": "paste", "201~": "paste-end",
 }
 
 // parseKey decodes one key from b and says how many bytes it used; 0 means more

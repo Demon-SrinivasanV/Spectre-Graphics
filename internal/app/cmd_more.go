@@ -5,6 +5,7 @@ import (
 	"bytes"
 	"errors"
 	"fmt"
+	"io"
 	"math"
 	"os"
 	"os/exec"
@@ -266,7 +267,7 @@ func (c *ctx) cmdRandom(args []string) error {
 		case 0:
 			return c.cmdArt([]string{"random"})
 		case 1:
-			if c.tty {
+			if c.codes {
 				return c.cmdPlay([]string{"random"})
 			}
 		}
@@ -274,7 +275,7 @@ func (c *ctx) cmdRandom(args []string) error {
 		text = words[dice.Intn(len(words))]
 	}
 	r := recipe(false)
-	if c.tty && c.set.show == nil && dice.Intn(2) == 0 {
+	if c.codes && c.set.show == nil && dice.Intn(2) == 0 {
 		all := fx.All()
 		r = append(r, "-x", all[dice.Intn(len(all))].Name)
 	}
@@ -296,14 +297,14 @@ func (c *ctx) cmdRandom(args []string) error {
 	}
 	var q []string
 	for _, a := range r {
-		q = append(q, quote(a))
+		q = append(q, c.quote(a))
 	}
-	c.hint("spectre %s %s", strings.Join(q, " "), quote(text))
+	c.hint("%s", c.line(q, text))
 	return nil
 }
 
 func (c *ctx) cmdDemo(args []string) error {
-	if !c.tty {
+	if !c.codes {
 		return fmt.Errorf("the demo needs a terminal")
 	}
 	name := strings.Join(args, " ")
@@ -569,12 +570,14 @@ func (c *ctx) cmdConfig(args []string) error {
 		return errors.New("this system has no folder for settings; set SPECTRE_CONFIG to a file name")
 	}
 	if len(args) == 0 {
-		b, err := os.ReadFile(cfg.path)
+		text, err := readConfig(cfg.path)
 		c.heading(cfg.path, "")
-		if err != nil {
+		if err == nil && text == "" {
 			c.p("%s\n", c.ink("does not exist yet; everything is at its default", inkSoft))
+		} else if err == nil {
+			c.p("%s\n", text)
 		} else {
-			c.p("%s\n", strings.TrimRight(string(b), "\n"))
+			return err
 		}
 		c.hint("spectre config set font slant · spectre config set color sunset · spectre config unset font")
 		return nil
@@ -611,8 +614,8 @@ func (c *ctx) cmdConfig(args []string) error {
 
 // editConfig changes one default, leaving the rest of the file as it is.
 func editConfig(path, name, value string, drop bool) error {
-	b, err := os.ReadFile(path)
-	if err != nil && !os.IsNotExist(err) {
+	text, err := readConfig(path)
+	if err != nil {
 		return err
 	}
 	line := name
@@ -621,7 +624,7 @@ func editConfig(path, name, value string, drop bool) error {
 	}
 	var out []string
 	done, inLook := drop, false
-	for _, l := range strings.Split(strings.TrimRight(string(b), "\n"), "\n") {
+	for _, l := range strings.Split(text, "\n") {
 		t := strings.TrimSpace(l)
 		if strings.HasPrefix(t, "[") && !inLook {
 			inLook = true
@@ -651,13 +654,13 @@ func editConfig(path, name, value string, drop bool) error {
 
 // saveLook adds or replaces a look in the settings file.
 func saveLook(path, name string, args []string) error {
-	b, err := os.ReadFile(path)
-	if err != nil && !os.IsNotExist(err) {
+	text, err := readConfig(path)
+	if err != nil {
 		return err
 	}
 	var out []string
 	skip := false
-	for _, l := range strings.Split(strings.TrimRight(string(b), "\n"), "\n") {
+	for _, l := range strings.Split(text, "\n") {
 		if t := strings.TrimSpace(l); strings.HasPrefix(t, "[") {
 			skip = strings.EqualFold(strings.Trim(t, "[] "), name)
 		}
@@ -680,15 +683,27 @@ func saveLook(path, name string, args []string) error {
 	return writeConfig(path, strings.TrimLeft(strings.Join(out, "\n"), "\n")+"\n")
 }
 
+// readConfig returns the settings file without its last line end, or nothing if there is
+// no such file yet.
+func readConfig(path string) (string, error) {
+	b, err := os.ReadFile(path)
+	if err != nil && !os.IsNotExist(err) {
+		return "", err
+	}
+	return strings.TrimRight(strings.ReplaceAll(string(grid.UTF8(b)), "\r\n", "\n"), "\n"), nil
+}
+
 func writeConfig(path, text string) error {
 	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
 		return err
 	}
-	tmp := path + ".new"
-	if err := os.WriteFile(tmp, []byte(text), 0o644); err != nil {
-		return err
+	if old, _ := os.ReadFile(path); bytes.Contains(old, []byte("\r\n")) { // lines end as they did
+		text = strings.ReplaceAll(text, "\n", "\r\n")
 	}
-	return os.Rename(tmp, path)
+	return replace(path, false, func(w io.Writer) error {
+		_, err := io.WriteString(w, text)
+		return err
+	})
 }
 
 // cmdDoctor shows what this terminal can do, in a form people can judge by eye.
@@ -701,8 +716,17 @@ func (c *ctx) cmdDoctor([]string) error {
 	if p := pix.Protocol(); p != "" {
 		row("pictures", p+"  (spectre image --hd)")
 	}
+	switch {
+	case c.codes:
+	case !c.tty:
+		row("movement", "none, since the output goes into a file or to another program")
+	case os.Getenv("TERM") == "dumb":
+		row("movement", "none, because of TERM=dumb")
+	default:
+		row("movement", "none; this window does not understand escape codes. Windows Terminal does")
+	}
 	var env []string
-	for _, k := range []string{"TERM", "COLORTERM", "TERM_PROGRAM", "TERM_PROGRAM_VERSION", "LANG", "LC_ALL", "NO_COLOR", "FORCE_COLOR", "TMUX", "WT_SESSION"} {
+	for _, k := range []string{"TERM", "COLORTERM", "TERM_PROGRAM", "TERM_PROGRAM_VERSION", "LANG", "LC_ALL", "NO_COLOR", "FORCE_COLOR", "TMUX", "WT_SESSION", "MSYSTEM", "ConEmuANSI"} {
 		if v := os.Getenv(k); v != "" {
 			if k == "TMUX" || k == "WT_SESSION" {
 				v = "yes"
@@ -749,7 +773,7 @@ func (c *ctx) cmdSpin(args []string) error {
 		cmd, args = args[c.dash:], args[:c.dash]
 	}
 	if len(args) == 0 && cmd == nil {
-		if s.list || !c.tty && c.saved == nil {
+		if s.list || !c.codes && c.saved == nil {
 			for _, sp := range spin.All() {
 				c.p("%s\n", sp.Name)
 			}
@@ -781,26 +805,36 @@ func (c *ctx) cmdSpin(args []string) error {
 		if label == "" {
 			label = sp.Name
 		}
-		return c.spinFor(sp, label, nil)
+		return c.spinFor(sp, label, nil, nil)
 	}
 	if label == "" {
 		label = strings.Join(cmd, " ")
 	}
+	label = strings.Map(func(r rune) rune {
+		if unicode.IsControl(r) {
+			return ' '
+		}
+		return r
+	}, label)
 	// The command's output is held back so it does not fight with the animation.
-	x := exec.Command(cmd[0], cmd[1:]...)
+	x := exec.Command(filepath.FromSlash(cmd[0]), cmd[1:]...)
 	var buf bytes.Buffer
 	x.Stdin, x.Stdout, x.Stderr = os.Stdin, &buf, &buf
-	if !c.tty { // someone is collecting the output: stay out of the way
+	if !c.codes { // someone is collecting the output: stay out of the way
 		x.Stdout, x.Stderr = c.out, c.err
+		if f, ok := c.out.(*sink); ok {
+			x.Stdout = f.f
+		}
 	}
+	defer term.Lend()()
 	if err := x.Start(); err != nil {
-		return err
+		return cannotStart(cmd[0], err)
 	}
 	done := make(chan error, 1)
 	go func() { done <- x.Wait() }()
 	begin := time.Now()
-	if term.IsTTY(os.Stderr) && c.tty {
-		if err := c.spinFor(sp, label, done); err != nil {
+	if term.IsTTY(os.Stderr) && c.codes {
+		if err := c.spinFor(sp, label, x.Process, done); err != nil {
 			var ee *exec.ExitError
 			if !errors.As(err, &ee) {
 				return err
@@ -814,7 +848,7 @@ func (c *ctx) cmdSpin(args []string) error {
 		}
 		c.code = max(1, ee.ExitCode())
 	}
-	if c.tty && !s.quiet {
+	if c.codes && !s.quiet {
 		mark, ink := "✓", inkGood
 		if c.code != 0 {
 			mark, ink = "✗", inkBad
@@ -825,13 +859,33 @@ func (c *ctx) cmdSpin(args []string) error {
 		}
 		fmt.Fprintf(to, "%s %s %s\n", c.ink(mark, ink, grid.Bold), label, c.ink(fmt.Sprintf("%.1fs", time.Since(begin).Seconds()), inkSoft))
 	}
-	_, err := c.out.Write(buf.Bytes())
+	_, err := c.out.Write(term.Legible(buf.Bytes()))
 	return err
 }
 
-// spinFor turns a spinner until the channel delivers, or until a key is pressed
-// when there is no channel.
-func (c *ctx) spinFor(sp *spin.Spinner, label string, done chan error) error {
+// cannotStart says what to do about a command that does not start.
+func cannotStart(name string, err error) error {
+	ext := strings.ToLower(filepath.Ext(name))
+	st, missing := os.Stat(name)
+	here := missing == nil && st.Mode().IsRegular()
+	switch {
+	case runtime.GOOS == "windows" && ext == ".ps1":
+		return fmt.Errorf("%s needs PowerShell; write \"powershell -File %[1]s\" after the two dashes", name)
+	case runtime.GOOS == "windows" && here && !strings.Contains(" .exe .com .bat .cmd ", " "+ext+" "):
+		return fmt.Errorf("Windows does not start %s by itself; write what runs it as well, such as \"sh %[1]s\" for a shell script", name)
+	case errors.Is(err, exec.ErrDot), errors.Is(err, exec.ErrNotFound) && here && !strings.Contains(name, "/"):
+		return fmt.Errorf("to run %s from this folder, write ./%[1]s", name)
+	case !errors.Is(err, exec.ErrNotFound):
+		return err
+	case runtime.GOOS == "windows" && strings.Contains(" assoc call cd copy date del dir echo erase for if md mkdir mklink move rd ren rename rmdir set start time title type ver vol ", " "+strings.ToLower(name)+" "):
+		return fmt.Errorf("%s is a part of cmd; write \"cmd /c %[1]s\" after the two dashes", name)
+	}
+	return fmt.Errorf("there is no program called %q", name)
+}
+
+// spinFor turns a spinner until the channel delivers how the process ended, or until a key
+// is pressed when there is no process.
+func (c *ctx) spinFor(sp *spin.Spinner, label string, ps *os.Process, done chan error) error {
 	fill := c.set.fill
 	if fill == nil {
 		fill = c.house()
@@ -841,13 +895,15 @@ func (c *ctx) spinFor(sp *spin.Spinner, label string, done chan error) error {
 		d := time.Duration(float64(time.Since(begin)) * c.set.speed)
 		f := pad(sp.At(d), sp.Width)
 		t := time.Since(begin).Seconds()
-		return "\r" + c.ink(f, fill.At(t*0.4)) + " " + label + " " + c.ink(hms(time.Since(begin)), inkSoft) + "\x1b[K"
+		at := hms(time.Since(begin))
+		w, _ := term.Size() // a line that wraps would leave a trail of itself
+		return "\r" + c.ink(f, fill.At(t*0.4)) + " " + cut(label, w-sp.Width-len(at)-3) + " " + c.ink(at, inkSoft) + "\x1b[K"
 	}
 	if done == nil {
 		if c.saved != nil {
 			return c.show(spinLoop(sp, label, fill, c.set.speed))
 		}
-		if !c.tty {
+		if !c.codes {
 			c.p("%s %s\n", sp.At(0), label)
 			return nil
 		}
@@ -860,7 +916,7 @@ func (c *ctx) spinFor(sp *spin.Spinner, label string, done chan error) error {
 		}
 		return c.playInline(cl)
 	}
-	stop := make(chan os.Signal, 1)
+	stop, stops := make(chan os.Signal, 1), 0
 	signal.Notify(stop, os.Interrupt, syscall.SIGTERM)
 	defer signal.Stop(stop)
 	fmt.Fprint(c.err, "\x1b[?25l\x1b[?7l")
@@ -868,16 +924,23 @@ func (c *ctx) spinFor(sp *spin.Spinner, label string, done chan error) error {
 	tick := time.NewTicker(max(16*time.Millisecond, min(sp.Step, 80*time.Millisecond)))
 	defer tick.Stop()
 	for {
+		term.Init() // the command may have told the console to ignore escape codes
 		fmt.Fprint(c.err, line())
 		select {
 		case err := <-done:
-			return err
-		case <-stop: // the command got the same signal; wait for it to finish
-			err := <-done
-			if err == nil {
+			if err == nil && stops > 0 {
 				err = errors.New("interrupted")
 			}
 			return err
+		case sig := <-stop:
+			// Ctrl-C reaches the command as well, and it may have things to finish. Whoever
+			// presses it three times has waited long enough.
+			if stops++; sig != os.Interrupt {
+				ps.Signal(sig)
+			} else if stops > 2 {
+				ps.Kill()
+				return errors.New("interrupted")
+			}
 		case <-tick.C:
 		}
 	}
@@ -1026,6 +1089,18 @@ func (c *ctx) paintLines() error {
 	span, fill := float64(max(20, c.w)), c.legible(s.fill)
 	e := c.enc()
 	e.NoAttr = false
+	// A mark at the beginning tells the encoding.
+	if b, _ := rd.Peek(1); len(b) > 0 && b[0] >= 0xef {
+		if b, _ = rd.Peek(3); string(b) == "\xef\xbb\xbf" {
+			rd.Discard(3)
+		} else if b[0] >= 0xfe {
+			all, err := io.ReadAll(rd)
+			if err != nil {
+				return err
+			}
+			rd = bufio.NewReader(bytes.NewReader(grid.UTF8(all)))
+		}
+	}
 	for y := 0; ; y++ {
 		line, err := rd.ReadString('\n')
 		if line != "" {
@@ -1166,9 +1241,13 @@ func (c *ctx) cmdConvert(args []string) error {
 		_, err := c.out.Write([]byte(b.String()))
 		return err
 	}
-	if err := os.WriteFile(name, []byte(b.String()), 0o644); err != nil {
+	err = replace(name, false, func(w io.Writer) error {
+		_, err := io.WriteString(w, b.String())
+		return err
+	})
+	if err != nil {
 		return err
 	}
-	c.hint("%s: %d rows high, %s; try spectre -f %s Hello", name, h, plural(len(codes)+len(extra), "character"), quote(name))
+	c.hint("%s: %d rows high, %s; try spectre -f %s Hello", name, h, plural(len(codes)+len(extra), "character"), c.quote(name))
 	return nil
 }

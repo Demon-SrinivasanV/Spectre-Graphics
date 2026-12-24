@@ -104,7 +104,7 @@ func load() {
 		fs, _ := os.ReadDir(d)
 		for _, e := range fs {
 			path := filepath.Join(d, e.Name())
-			if !isFontFile(path) {
+			if !IsFile(path) {
 				continue
 			}
 			n := &Info{ID: Slug(strings.TrimSuffix(e.Name(), filepath.Ext(e.Name()))), Name: e.Name(), Source: "your fonts", Path: path}
@@ -126,10 +126,26 @@ func load() {
 // UserDirs lists folders scanned for the user's own fonts.
 func UserDirs() []string {
 	d := filepath.SplitList(os.Getenv("SPECTRE_FONTS"))
-	if c, err := os.UserConfigDir(); err == nil {
-		d = append(d, filepath.Join(c, "spectre", "fonts"))
+	if p := SettingsFile(); p != "" {
+		d = append(d, filepath.Join(filepath.Dir(p), "fonts"))
 	}
 	return d
+}
+
+// SettingsFile is the file with the user's settings, or nothing on a system that has no
+// place for it. The user's own fonts are next to it.
+func SettingsFile() string {
+	if p := os.Getenv("SPECTRE_CONFIG"); p != "" {
+		return p
+	}
+	d := os.Getenv("XDG_CONFIG_HOME")
+	if d == "" || runtime.GOOS == "windows" {
+		var err error
+		if d, err = os.UserConfigDir(); err != nil {
+			return ""
+		}
+	}
+	return filepath.Join(d, "spectre", "config")
 }
 
 // All lists every font, bundled ones first.
@@ -163,7 +179,7 @@ func Find(q string) (*Info, error) {
 	if n, ok := byID[q]; ok {
 		return n, nil
 	}
-	if isFontFile(q) || strings.ContainsAny(q, "/\\") {
+	if IsFile(q) || strings.ContainsAny(q, "/\\") {
 		path, idx := q, 0
 		if i := strings.LastIndexByte(q, '#'); i > 0 { // file.tdf#3 picks the third font
 			fmt.Sscan(q[i+1:], &idx)
@@ -283,7 +299,8 @@ func RandomPick(r *rand.Rand) *Info {
 	return p[r.Intn(len(p))]
 }
 
-func isFontFile(p string) bool {
+// IsFile reports whether a name ends like that of a font file.
+func IsFile(p string) bool {
 	if i := strings.LastIndexByte(p, '#'); i > 0 {
 		p = p[:i]
 	}
@@ -415,6 +432,9 @@ func System() []*Info {
 	sysOnce.Do(func() {
 		seen := map[string]bool{}
 		for _, d := range systemDirs() {
+			if p, err := filepath.EvalSymlinks(d); err == nil { // it does not walk through a link
+				d = p
+			}
 			filepath.WalkDir(d, func(p string, e os.DirEntry, err error) error {
 				if err != nil || e.IsDir() {
 					return nil

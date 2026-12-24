@@ -64,7 +64,7 @@ func init() {
 			examples: []string{"spectre config set font slant", "spectre config set color sunset", "spectre config unset font"}},
 		{name: "doctor", args: "", about: "check what this terminal can show", group: "tools", opts: "", run: (*ctx).cmdDoctor, also: []string{"check"}},
 		{name: "completion", args: "SHELL", about: "tab completion for bash, zsh, fish or powershell", group: "tools", opts: "", run: (*ctx).cmdCompletion,
-			examples: []string{"source <(spectre completion bash)", "spectre completion zsh > ~/.zfunc/_spectre", "spectre completion fish > ~/.config/fish/completions/spectre.fish"}},
+			examples: []string{"eval \"$(spectre completion bash)\"", "eval \"$(spectre completion zsh)\"", "spectre completion fish > ~/.config/fish/completions/spectre.fish", "spectre completion powershell | Out-String | Invoke-Expression"}},
 		{name: "credits", args: "", about: "the people and licences behind the fonts and art", group: "tools", opts: "", run: (*ctx).cmdCredits, also: []string{"licenses", "licences"}},
 		{name: "version", args: "", about: "print the version", group: "tools", opts: "", run: (*ctx).cmdVersion},
 		{name: "help", args: "[COMMAND|options|colors|markup|files|fonts]", about: "explain a command or a topic", group: "tools", opts: "", run: (*ctx).help},
@@ -340,31 +340,46 @@ func (c *ctx) cmdCompletion(args []string) error {
 	return nil
 }
 
+// Bash 3, which macOS still has, joins the words when IFS is set too early. All versions
+// replace only what follows the sign in --font=slant.
 const bashCompletion = `_spectre() {
+  local me=spectre cur=${COMP_WORDS[COMP_CWORD]} out
+  command -v spectre >/dev/null || me=$1
+  out=$("$me" complete -- "${COMP_WORDS[@]:1:COMP_CWORD}" 2>/dev/null)
   local IFS=$'\n'
-  COMPREPLY=($(spectre complete -- "${COMP_WORDS[@]:1:COMP_CWORD}" 2>/dev/null))
-  [ ${#COMPREPLY[@]} -eq 0 ] && COMPREPLY=($(compgen -f -- "${COMP_WORDS[COMP_CWORD]}"))
+  COMPREPLY=(${out//"${cur%%=*}="/})
 }
-complete -o filenames -F _spectre spectre
+complete -o default -F _spectre spectre
 `
 
 const zshCompletion = `#compdef spectre
 _spectre() {
+  local me=spectre
   local -a out
-  out=("${(@f)$(spectre complete -- "${(@)words[2,CURRENT]}" 2>/dev/null)}")
+  (( $+commands[spectre] )) || me=${~words[1]}
+  out=("${(@f)$($me complete -- "${(@)words[2,CURRENT]}" 2>/dev/null)}")
   if [[ ${#out} -gt 0 && -n "${out[1]}" ]]; then compadd -a out; else _files; fi
 }
-if [ "$funcstack[1]" = "_spectre" ]; then _spectre "$@"; else compdef _spectre spectre; fi
+if [ "$funcstack[1]" = "_spectre" ]; then
+  _spectre "$@"
+else
+  (( $+functions[compdef] )) || { autoload -Uz compinit && compinit -i; }
+  compdef _spectre spectre
+fi
 `
 
 const fishCompletion = `complete -c spectre -a '(spectre complete -- (commandline -opc)[2..-1] (commandline -ct) 2>/dev/null)'
 `
 
+// Version 5 of PowerShell swallows empty words, hence the quotes.
 const psCompletion = `Register-ArgumentCompleter -Native -CommandName spectre -ScriptBlock {
   param($word, $ast, $cursor)
-  $words = @($ast.CommandElements | Select-Object -Skip 1 | ForEach-Object { "$_" })
-  if ($word -eq '') { $words += '' }
-  spectre complete -- @words 2>$null | ForEach-Object { [System.Management.Automation.CompletionResult]::new($_) }
+  $words = @($ast.CommandElements | Select-Object -Skip 1 | Where-Object { $_.Extent.StartOffset -lt $cursor } | ForEach-Object {
+    $w = if ($_ -is [System.Management.Automation.Language.StringConstantExpressionAst]) { $_.Value } else { "$_" }
+    if ($w) { $w } else { '""' }
+  })
+  if ($word -eq '') { $words += '""' }
+  & $ast.GetCommandName() complete -- @words 2>$null | ForEach-Object { [System.Management.Automation.CompletionResult]::new($_) }
 }
 `
 
@@ -374,75 +389,92 @@ func (c *ctx) cmdComplete(args []string) error {
 		args = []string{""}
 	}
 	cur, before := args[len(args)-1], args[:len(args)-1]
-	var from []string
 	prefix := ""
-	verb := (*command)(nil)
-	for i := 0; i < len(before) && verb == nil; i++ {
-		if !strings.HasPrefix(before[i], "-") {
-			verb = findCommand(before[i])
-			break
+	if k, _, has := strings.Cut(cur, "="); has && strings.HasPrefix(k, "--") {
+		prefix = k + "="
+	}
+	// An opening quote does not belong to the word.
+	if v := cur[len(prefix):]; strings.HasPrefix(v, `"`) || strings.HasPrefix(v, "'") {
+		cur = prefix + strings.Trim(v, v[:1])
+	}
+	for _, w := range before {
+		if w == "--" { // text, or the words of another program
+			return nil
 		}
 	}
-	valueOf := func(name string, short bool) *opt {
-		if o := findOpt(name, short); o != nil && o.arg != "" && o.vals != nil {
-			return o
+	find := func(word string) *opt {
+		name := strings.TrimLeft(word, "-")
+		if s := spelled[name]; s != "" {
+			name = s
 		}
-		return nil
+		return findOpt(name, len(word) == 2)
 	}
+	// What is being typed may be the value of an option. Bash hands over --font=sla as three
+	// words and wants back only what follows the sign.
+	n, name := len(before), strings.TrimSuffix(prefix, "=")
+	if name != "" {
+	} else if cur == "=" && n > 0 {
+		name, cur = before[n-1], ""
+	} else if n > 1 && before[n-1] == "=" {
+		name = before[n-2]
+	} else if n > 0 && strings.HasPrefix(before[n-1], "-") {
+		if o := find(before[n-1]); o != nil && o.arg != "" && !o.optional() {
+			name = before[n-1]
+		}
+	}
+	verb, first := (*command)(nil), true // whether the next word is the first one, apart from options
+	for i := 0; i < n && first; i++ {
+		o := find(before[i])
+		switch {
+		case !strings.HasPrefix(before[i], "-"):
+			verb, first = findCommand(before[i]), false
+		case i+1 < n && before[i+1] == "=":
+			i += 2
+		case o != nil && o.arg != "" && !o.optional():
+			i++
+		}
+	}
+	var from []string
 	switch {
-	case strings.HasPrefix(cur, "--") && strings.Contains(cur, "="):
-		k, _, _ := strings.Cut(cur[2:], "=")
-		if o := valueOf(k, false); o != nil {
-			from, prefix = o.vals(), "--"+k+"="
-		}
-	case len(before) > 0 && strings.HasPrefix(before[len(before)-1], "-"):
-		p := before[len(before)-1]
-		o := valueOf(strings.TrimPrefix(p, "--"), false)
-		if len(p) == 2 {
-			o = valueOf(p[1:], true)
-		}
-		if o != nil && !strings.HasPrefix(cur, "-") {
+	case name != "":
+		if o := find(name); o != nil && o.vals != nil {
 			from = o.vals()
 		}
-	}
-	if from == nil && strings.HasPrefix(cur, "-") && prefix == "" {
+	case strings.HasPrefix(cur, "-"):
 		for _, o := range options {
 			if verb != nil && verb.opts != "" && !strings.Contains(verb.opts+" output", o.group) {
 				continue
 			}
 			from = append(from, "--"+o.name)
 		}
-	}
-	if from == nil && !strings.HasPrefix(cur, "-") {
-		if verb == nil && len(before) == 0 {
-			from = commandNames()
-		} else if verb != nil {
-			switch verb.name {
-			case "art":
-				from = artNames()
-			case "play":
-				from = append(sceneNames(), "all", "random")
-			case "fx":
-				from = append(fxNames(), "all")
-			case "style":
-				from = styleNames()
-			case "spin":
-				from = spinNames()
-			case "looks":
-				from = lookNames()
-			case "colors":
-				from = gradientNames()
-			case "info", "convert":
-				from = fontNames()
-			case "help":
-				from = append(commandNames(), "options", "markup", "colors", "files", "fonts")
-			case "rule":
-				from = sorted(rules)
-			case "completion":
-				from = []string{"bash", "zsh", "fish", "powershell"}
-			case "config":
-				from = []string{"set", "unset", "path"}
-			}
+	case first:
+		from = commandNames()
+	case verb != nil:
+		switch verb.name {
+		case "art":
+			from = artNames()
+		case "play":
+			from = append(sceneNames(), "all", "random")
+		case "fx":
+			from = append(fxNames(), "all")
+		case "style":
+			from = styleNames()
+		case "spin":
+			from = spinNames()
+		case "looks":
+			from = lookNames()
+		case "colors":
+			from = gradientNames()
+		case "info", "convert":
+			from = fontNames()
+		case "help":
+			from = append(commandNames(), "options", "markup", "colors", "files", "fonts")
+		case "rule":
+			from = sorted(rules)
+		case "completion":
+			from = []string{"bash", "zsh", "fish", "powershell"}
+		case "config":
+			from = []string{"set", "unset", "path"}
 		}
 	}
 	var o []string
@@ -452,8 +484,10 @@ func (c *ctx) cmdComplete(args []string) error {
 		}
 	}
 	sort.Strings(o)
-	for _, l := range o {
-		c.p("%s\n", l)
+	for i, l := range o {
+		if i == 0 || l != o[i-1] {
+			c.p("%s\n", l)
+		}
 	}
 	return nil
 }
