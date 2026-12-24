@@ -15,7 +15,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
 )
 
 // Film is a still picture (one frame) or an animation.

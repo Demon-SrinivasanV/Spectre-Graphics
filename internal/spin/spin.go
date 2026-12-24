@@ -8,9 +8,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
 // Spinner is a loop of short frames.

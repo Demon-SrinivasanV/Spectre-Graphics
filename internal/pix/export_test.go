@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
 func sample(shift int) *grid.Grid {

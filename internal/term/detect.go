@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
 )
 
 // Size returns the terminal's columns and rows, falling back to the COLUMNS and

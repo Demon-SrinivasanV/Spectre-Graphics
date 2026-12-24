@@ -6,10 +6,10 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/art"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/fx"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/scene"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/fx"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/scene"
 )
 
 // doc is a page of the catalogue.

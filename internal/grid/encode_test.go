@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
 )
 
 // screen is a tiny terminal: enough to check what the encoder's output does.

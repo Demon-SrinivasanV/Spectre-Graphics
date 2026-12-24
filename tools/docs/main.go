@@ -26,10 +26,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/app"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/app"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
 )
 
 // The README is about 830 pixels wide, a cell of a picture 8.

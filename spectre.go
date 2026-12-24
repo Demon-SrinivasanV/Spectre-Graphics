@@ -15,8 +15,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/app"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/app"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
 )
 
 var mu sync.Mutex

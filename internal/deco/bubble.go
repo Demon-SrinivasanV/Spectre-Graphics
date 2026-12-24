@@ -1,8 +1,8 @@
 package deco
 
 import (
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
 // Bubbles lists the speech bubbles; every frame style works as one too.

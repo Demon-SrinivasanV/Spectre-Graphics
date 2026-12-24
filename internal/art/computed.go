@@ -7,11 +7,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/paint"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/raster"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/paint"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
 )
 
 // sheet is what computed pictures are drawn on: 4×8 square pixels per

@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/raster"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
 )
 
 func ink(g *grid.Grid) (n int) {

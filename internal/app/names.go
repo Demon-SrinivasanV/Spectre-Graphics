@@ -1,8 +1,8 @@
 package app
 
 import (
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/spin"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/style"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/spin"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/style"
 )
 
 func styleNames() []string {

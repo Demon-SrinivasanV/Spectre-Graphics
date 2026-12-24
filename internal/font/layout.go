@@ -4,8 +4,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/raster"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
 )
 
 // Text controls how a whole passage is set.

@@ -6,11 +6,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/art"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/paint"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/paint"
 )
 
 // piece is the drawing a scene should move around: the caller's, or a default.

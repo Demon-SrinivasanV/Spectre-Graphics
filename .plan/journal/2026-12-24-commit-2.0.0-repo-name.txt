@@ -1,0 +1,32 @@
+[Spectre Graphics] ==> [2.0.0: New Repo Name]
+
+Owner, 12-24: "The title is still called console graphics and not spectre graphics". The title on GitHub is the name of the repository. It becomes Spectre-Graphics, with a dash, because GitHub allows no spaces there. The renaming itself is done in the settings of the repository; this commit makes the files follow.
+
+Links and imports. Every address in README.md and the module path in go.mod say Spectre-Graphics now. GitHub forwards the old address, so old links and old clones keep working as long as no new repository takes the old name. What the program does has not changed, and the version stays 2.0.0, since nothing has been released yet.
+
+Order. First the new name on GitHub, then this commit, then the tag v2.0.0 on this commit. The tag has to come last: go install only accepts a release whose go.mod names the address it was fetched from.
+
+What keeps the old name. Version 1 was called Console Graphics, so Console_Graphics_v1.java, the credits and the history in README.md still say so.
+
+Checked 12-24: all 70 tests pass on the Mac, as an Apple silicon and as an Intel program, and with Go 1.21, the comparison with figlet and tdfiglet included. The program compiles for all 41 systems. go install was tried under the new address against a local copy of this commit: it fetches and builds the program, which then runs; under the old address it refuses, as described above. No link with the old name is left.
+
+>> .plan > journal > 2026-12-24-commit-2.0.0-repo-name.txt
+New. This text.
+
+>> README.md
+The addresses for downloading, installing, cloning and importing, for the releases page and for the README of version 1.
+
+>> cmd > spectre > main.go
+Import path.
+
+>> go.mod
+The module is github.com/Demon-SrinivasanV/Spectre-Graphics/v2.
+
+>> internal
+Import paths, in 71 files of 13 folders.
+
+>> spectre.go
+Import paths.
+
+>> tools
+Import paths, and the module name the release builder writes the version into.

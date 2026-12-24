@@ -7,16 +7,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/art"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/deco"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/fx"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/paint"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/scene"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/term"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/deco"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/fx"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/paint"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/scene"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/term"
 )
 
 // The studio is a full-screen designer. Every setting is a list of choices, and

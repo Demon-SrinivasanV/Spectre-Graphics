@@ -25,7 +25,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/app"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/app"
 )
 
 // The systems a plain Go toolchain can build for without a C compiler.
@@ -58,7 +58,7 @@ var alone = map[string]string{
 	"windows/arm64": "spectre-Windows-arm64.exe",
 }
 
-const module = "github.com/Demon-SrinivasanV/Console-Graphics/v2"
+const module = "github.com/Demon-SrinivasanV/Spectre-Graphics/v2"
 
 func main() {
 	version := flag.String("version", app.Version, "version to print in the program and in the file names")

@@ -68,7 +68,7 @@ Spectre is one program file with everything inside. Fetch it, run it, done. To r
 **macOS and Linux**
 
 ```sh
-repo=https://github.com/Demon-SrinivasanV/Console-Graphics
+repo=https://github.com/Demon-SrinivasanV/Spectre-Graphics
 curl -fLo spectre "$repo/releases/latest/download/spectre-$(uname -s)-$(uname -m)"
 chmod +x spectre
 ./spectre Hello
@@ -79,7 +79,7 @@ To use it from every folder, put it where your shell looks for programs: `sudo m
 **Windows**, in PowerShell
 
 ```powershell
-$repo = "https://github.com/Demon-SrinivasanV/Console-Graphics"
+$repo = "https://github.com/Demon-SrinivasanV/Spectre-Graphics"
 curl.exe -fLo spectre.exe "$repo/releases/latest/download/spectre-Windows-x86_64.exe"
 .\spectre.exe Hello
 ```
@@ -90,19 +90,19 @@ shows all colours and characters.
 **With Go** 1.21 or newer
 
 ```sh
-go install github.com/Demon-SrinivasanV/Console-Graphics/v2/cmd/spectre@latest
+go install github.com/Demon-SrinivasanV/Spectre-Graphics/v2/cmd/spectre@latest
 ```
 
 **From this repository**
 
 ```sh
-git clone https://github.com/Demon-SrinivasanV/Console-Graphics.git
-cd Console-Graphics
+git clone https://github.com/Demon-SrinivasanV/Spectre-Graphics.git
+cd Spectre-Graphics
 go build -o spectre ./cmd/spectre
 ./spectre Hello
 ```
 
-**Anything else:** the [releases page](https://github.com/Demon-SrinivasanV/Console-Graphics/releases) has archives
+**Anything else:** the [releases page](https://github.com/Demon-SrinivasanV/Spectre-Graphics/releases) has archives
 for 41 systems, among them FreeBSD, OpenBSD, NetBSD, Android, Solaris, AIX, Plan 9 and WebAssembly.
 
 <details>
@@ -1322,7 +1322,7 @@ next to it can be used by name.
 **In a Go program**
 
 ```go
-import spectre "github.com/Demon-SrinivasanV/Console-Graphics/v2"
+import spectre "github.com/Demon-SrinivasanV/Spectre-Graphics/v2"
 
 banner, err := spectre.Render("-f", "slant", "-c", "fire", "Hello") // text with colour codes
 code := spectre.Run("play", "donut", "--secs", "5")                 // straight to the terminal
@@ -1356,7 +1356,7 @@ which terms they may be shared.
 **Version 1** was called Console Graphics, a single Java file by CheeniUchiha with a hand-made font and a set of ASCII
 drawings. It is kept as [`Console_Graphics_v1.java`](Console_Graphics_v1.java), still runs with
 `java Console_Graphics_v1.java` (Java 11 or newer), and
-[its README](https://github.com/Demon-SrinivasanV/Console-Graphics/blob/a748162/README.md) is in the history. The font
+[its README](https://github.com/Demon-SrinivasanV/Spectre-Graphics/blob/a748162/README.md) is in the history. The font
 lives on as `spectre -f classic Hello`, and the drawings, now in colour, as `spectre art originals`.
 
 ## Credits

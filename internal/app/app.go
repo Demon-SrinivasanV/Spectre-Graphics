@@ -17,10 +17,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/term"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/term"
 )
 
 // Version is set when a release is built.

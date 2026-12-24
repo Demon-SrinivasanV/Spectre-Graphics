@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	_ "github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font" // supplies the letter shapes of the ascii mode
-	. "github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/raster"
+	_ "github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font" // supplies the letter shapes of the ascii mode
+	. "github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
 )
 
 func TestModes(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
 // unwoff checks the bookkeeping of a WOFF file and returns its tables.

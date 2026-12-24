@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
 )
 
 // busy maps the scenes being drawn right now to the moment their frame began.

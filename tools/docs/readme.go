@@ -6,12 +6,12 @@ import (
 	"math"
 	"strings"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/app"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/deco"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/spin"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/app"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/deco"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/spin"
 )
 
 // inFonts makes a tile for every "font|text|options" and names the font below it.

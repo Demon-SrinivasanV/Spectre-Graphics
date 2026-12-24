@@ -3,7 +3,7 @@ package term
 import (
 	"testing"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
 )
 
 func TestKeys(t *testing.T) {

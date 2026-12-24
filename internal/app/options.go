@@ -6,16 +6,16 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/art"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/col"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/deco"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/font"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/fx"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/grid"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/paint"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/pix"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/raster"
-	"github.com/Demon-SrinivasanV/Console-Graphics/v2/internal/scene"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/art"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/col"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/deco"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/font"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/fx"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/grid"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/paint"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/pix"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/raster"
+	"github.com/Demon-SrinivasanV/Spectre-Graphics/v2/internal/scene"
 )
 
 // set is everything the options can change. One value of it describes a piece
